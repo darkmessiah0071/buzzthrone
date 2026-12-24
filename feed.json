@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-24T12:50:11Z",
+  "updated": "2026-12-24T14:19:05Z",
   "people": [
     {
       "name": "Donald Trump",
@@ -9,28 +9,43 @@
     },
     {
       "name": "Shah Rukh Khan",
-      "buzz": 97,
-      "reason": "His film King, directed by Siddharth Anand, is in cinemas"
+      "buzz": 98,
+      "reason": "His film King, directed by Siddharth Anand, opened in cinemas on 24 December"
     },
     {
-      "name": "Bang Chan",
-      "buzz": 94,
-      "reason": "Appeared in Stray Kids' SKZ CODE Ep.108, released on 23 December"
-    },
-    {
-      "name": "Lisa (rapper)",
-      "buzz": 91,
-      "reason": "Her festive single Christmas Came Early is climbing the global charts"
-    },
-    {
-      "name": "Robert Downey Jr.",
-      "buzz": 88,
-      "reason": "Stars as Doctor Doom in Avengers: Doomsday, which passed $1 billion worldwide"
+      "name": "Javier Milei",
+      "buzz": 96,
+      "reason": "Appeared in a two-hour streamed interview on 23 December"
     },
     {
       "name": "Jisoo",
-      "buzz": 85,
-      "reason": "Announced her debut studio album blur, due on 2 April 2027"
+      "buzz": 94,
+      "reason": "Announced her debut studio album blur, scheduled for release in April 2027"
+    },
+    {
+      "name": "Lisa (rapper)",
+      "buzz": 92,
+      "reason": "Her single Christmas Came Early is climbing global music charts"
+    },
+    {
+      "name": "Robert Downey Jr.",
+      "buzz": 90,
+      "reason": "Stars in Avengers: Doomsday, which passed $1 billion worldwide"
+    },
+    {
+      "name": "Naravit Lertratkosum",
+      "buzz": 88,
+      "reason": "Appeared at the Siam Paragon holiday event in Bangkok"
+    },
+    {
+      "name": "Phuwin Tangsakyuen",
+      "buzz": 86,
+      "reason": "Appeared at the Siam Paragon holiday event in Bangkok"
+    },
+    {
+      "name": "Vinícius Júnior",
+      "buzz": 84,
+      "reason": ""
     },
     {
       "name": "Volodymyr Zelenskyy",
@@ -38,144 +53,204 @@
       "reason": "Signed a law regulating cryptocurrencies in Ukraine"
     },
     {
-      "name": "Vinícius Júnior",
-      "buzz": 79,
-      "reason": "Told AB Talks he would like to return to Flamengo one day"
+      "name": "Lee Know",
+      "buzz": 80,
+      "reason": "Released the tracklist and schedule for his solo debut album KNOW"
+    },
+    {
+      "name": "Bang Chan",
+      "buzz": 78,
+      "reason": "Featured in a Stray Kids holiday dance video released on 24 December"
+    },
+    {
+      "name": "Elon Musk",
+      "buzz": 76,
+      "reason": "Tesla delivered its first Cybercab to a customer in Austin on 23 December"
     },
     {
       "name": "Louis Tomlinson",
-      "buzz": 76,
-      "reason": "Celebrated his 35th birthday on Christmas Eve"
+      "buzz": 74,
+      "reason": "Celebrated his 35th birthday on 24 December"
     },
     {
-      "name": "Naravit Lertratkosum",
-      "buzz": 73,
-      "reason": "Appeared with Phuwin at the Siam Paragon holiday event in Bangkok"
-    },
-    {
-      "name": "Phuwin Tangsakyuen",
-      "buzz": 70,
-      "reason": "Appeared with Pond at the Siam Paragon holiday event and shared a behind-the-scenes video"
-    },
-    {
-      "name": "Javier Milei",
-      "buzz": 67,
-      "reason": "Gave a two-hour streamed interview from the Casa Rosada on 23 December"
-    },
-    {
-      "name": "Jayson Tatum",
-      "buzz": 64,
-      "reason": "Scored 26 points as the Celtics beat the Trail Blazers in overtime for a 10th straight win"
-    },
-    {
-      "name": "Mustafa Ali",
-      "buzz": 61,
-      "reason": "Made his AEW debut on Dynamite's Holiday Bash in Chicago"
+      "name": "JD Vance",
+      "buzz": 72,
+      "reason": ""
     },
     {
       "name": "Kairi Sane",
-      "buzz": 58,
-      "reason": "Announced her return to STARDOM for Natsupoi's retirement match on 3 January"
-    },
-    {
-      "name": "Anil Kapoor",
-      "buzz": 55,
-      "reason": "Celebrated his 70th birthday with a party in Mumbai on 23 December"
-    },
-    {
-      "name": "V (singer)",
-      "buzz": 52,
-      "reason": ""
-    },
-    {
-      "name": "Miguel Díaz-Canel",
-      "buzz": 49,
-      "reason": ""
-    },
-    {
-      "name": "Sky Ferreira",
-      "buzz": 46,
-      "reason": ""
-    },
-    {
-      "name": "Muhoozi Kainerugaba",
-      "buzz": 43,
-      "reason": "Endorsed by Uganda's NRM party as its presidential candidate for 2031"
-    },
-    {
-      "name": "Hoshi (South Korean singer)",
-      "buzz": 40,
-      "reason": "Starred in the HOSHI MAGAZINE 2026 HOLIDAY photoshoot released on Christmas Eve"
-    },
-    {
-      "name": "Daesung",
-      "buzz": 37,
-      "reason": "Released a comedic Christmas Eve video and announced a major donation"
+      "buzz": 70,
+      "reason": "Announced her return to STARDOM for an upcoming match on 3 January"
     },
     {
       "name": "Gadi Eisenkot",
-      "buzz": 34,
-      "reason": "Met President Trump and Turkey's President Erdogan in Palm Beach"
-    },
-    {
-      "name": "Recep Tayyip Erdoğan",
-      "buzz": 31,
-      "reason": "Met President Trump and Israeli Prime Minister Gadi Eisenkot in Palm Beach"
+      "buzz": 68,
+      "reason": "Met President Donald Trump at Mar-a-Lago"
     },
     {
       "name": "Benjamin Netanyahu",
-      "buzz": 28,
-      "reason": "Rallied supporters to protest Prime Minister Gadi Eisenkot's government"
-    },
-    {
-      "name": "Josh Allen",
-      "buzz": 25,
-      "reason": "Helped the Buffalo Bills beat the Chicago Bears 34-28 to clinch the AFC East"
-    },
-    {
-      "name": "Dylan Minnette",
-      "buzz": 22,
-      "reason": "His band Wallows shared clips teasing a possible fourth album"
-    },
-    {
-      "name": "Kim Seon-ho",
-      "buzz": 19,
-      "reason": "Reported to be in talks to lead the noir drama Gamblers"
-    },
-    {
-      "name": "Ranbir Kapoor",
-      "buzz": 16,
-      "reason": "Stars in Ramayana, which passed 1,955 crore at the box office on its 50th day"
-    },
-    {
-      "name": "Qazi Touqeer",
-      "buzz": 13,
-      "reason": "Finished as runner-up on Bigg Boss 20"
-    },
-    {
-      "name": "Han Seung-woo",
-      "buzz": 11,
-      "reason": "Fans marked his birthday on Christmas Eve"
-    },
-    {
-      "name": "Dave Portnoy",
-      "buzz": 9,
+      "buzz": 66,
       "reason": ""
     },
     {
-      "name": "Felipe Neto",
-      "buzz": 7,
+      "name": "Narendra Modi",
+      "buzz": 64,
+      "reason": "Honored by members of parliament following recent trade agreements"
+    },
+    {
+      "name": "Mustafa Ali",
+      "buzz": 62,
+      "reason": "Made his AEW debut on Dynamite's Holiday Bash in Chicago"
+    },
+    {
+      "name": "Daesung",
+      "buzz": 60,
+      "reason": "Released a Christmas Eve video and announced a major charitable donation"
+    },
+    {
+      "name": "Anil Kapoor",
+      "buzz": 58,
+      "reason": "Celebrated his 70th birthday on 24 December"
+    },
+    {
+      "name": "Muhoozi Kainerugaba",
+      "buzz": 56,
+      "reason": "Endorsed by Uganda's NRM party as its presidential candidate for 2031"
+    },
+    {
+      "name": "Shreyas Iyer",
+      "buzz": 54,
+      "reason": "Captained India in the second T20I against Sri Lanka on 24 December"
+    },
+    {
+      "name": "Tommy DeVito (American football)",
+      "buzz": 52,
+      "reason": "Named AFC Offensive Player of the Week after the Patriots' win over the Chiefs"
+    },
+    {
+      "name": "Rosé (singer)",
+      "buzz": 50,
+      "reason": "Marked the second anniversary of her album rosie with a fan event in Seoul"
+    },
+    {
+      "name": "Haechan",
+      "buzz": 48,
+      "reason": "Performed with NCT 127 at the 2026 SBS Gayo Daejeon"
+    },
+    {
+      "name": "Mingyu",
+      "buzz": 46,
+      "reason": "Announced a new photobook titled Dissonance"
+    },
+    {
+      "name": "Nayeon",
+      "buzz": 44,
+      "reason": "Appeared at the 30th SBS Gayo Daejeon in South Korea"
+    },
+    {
+      "name": "Brad Pitt",
+      "buzz": 42,
+      "reason": "Confirmed to reprise his role as Cliff Booth in a Netflix sequel"
+    },
+    {
+      "name": "Channing Tatum",
+      "buzz": 40,
+      "reason": "Discussed by the directors of Avengers: Doomsday in a New York Times interview"
+    },
+    {
+      "name": "Han (musician)",
+      "buzz": 38,
+      "reason": "Featured in the January 2027 issue of Esquire Korea"
+    },
+    {
+      "name": "IU (entertainer)",
+      "buzz": 36,
+      "reason": "Appeared in a Christmas reunion episode with Yoo Inna"
+    },
+    {
+      "name": "Donte DiVincenzo",
+      "buzz": 34,
+      "reason": "Scheduled to return to play for the Minnesota Timberwolves on 25 December"
+    },
+    {
+      "name": "Cooper Flagg",
+      "buzz": 32,
+      "reason": "Turned 20 on 21 December"
+    },
+    {
+      "name": "Bryce Young",
+      "buzz": 30,
+      "reason": "Leads fan voting in the NFL Man of the Year charity challenge"
+    },
+    {
+      "name": "CeeDee Lamb",
+      "buzz": 28,
+      "reason": ""
+    },
+    {
+      "name": "Anirudh Ravichander",
+      "buzz": 26,
+      "reason": "His Jailer 2 soundtrack passed 500 million streams"
+    },
+    {
+      "name": "Rajinikanth",
+      "buzz": 24,
+      "reason": "The soundtrack to his film Jailer 2 passed 500 million streams"
+    },
+    {
+      "name": "Krit Amnuaydechkorn",
+      "buzz": 22,
+      "reason": "Headlined his Runway Concert series in Bangkok"
+    },
+    {
+      "name": "Mark Carney",
+      "buzz": 20,
+      "reason": ""
+    },
+    {
+      "name": "Nayib Bukele",
+      "buzz": 18,
+      "reason": "Attended public Christmas events in El Salvador"
+    },
+    {
+      "name": "Ilham Aliyev",
+      "buzz": 16,
+      "reason": "Celebrated his 65th birthday on 24 December"
+    },
+    {
+      "name": "Qazi Touqeer",
+      "buzz": 14,
+      "reason": ""
+    },
+    {
+      "name": "Morgan Freeman",
+      "buzz": 12,
+      "reason": ""
+    },
+    {
+      "name": "Antonio Nusa",
+      "buzz": 10,
       "reason": ""
     },
     {
       "name": "Yoweri Museveni",
-      "buzz": 5,
-      "reason": "Scheduled to deliver an end-of-year address on 30 December"
+      "buzz": 8,
+      "reason": "Chaired the NRM meeting endorsing Muhoozi Kainerugaba for 2031"
     },
     {
-      "name": "Jaemin",
-      "buzz": 3,
-      "reason": "Fans rallied for his Christmas Eve radio show on InterFM in Tokyo"
+      "name": "Imran Khan (film actor)",
+      "buzz": 6,
+      "reason": "Set to appear in the Netflix film Adhure Hum Adhure Tum"
+    },
+    {
+      "name": "Anurag Kashyap",
+      "buzz": 4,
+      "reason": "Announced as part of the cast of Chiranjeevi's upcoming film Kaaka"
+    },
+    {
+      "name": "Michael Burry",
+      "buzz": 2,
+      "reason": ""
     }
   ],
   "hide": []
