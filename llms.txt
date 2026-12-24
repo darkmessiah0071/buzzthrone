@@ -1,0 +1,15 @@
+# BuzzThrone
+
+> A Chrome extension that ranks viral, trending and most famous public figures, updated daily, with the numbers behind every place.
+
+BuzzThrone has three leaderboards:
+- Viral: same-day buzz plus the latest day's Wikipedia views compared with the week before
+- Trending: average views over the last 7 days compared with the 3 weeks before
+- Most famous: total views over the last 30 days
+
+Only living adults with an English Wikipedia article are listed. People known mainly for crime are left out. The extension collects nothing about its users. It is independent and not affiliated with Wikipedia, the Wikimedia Foundation or X.
+
+## Links
+- [Website](https://darkmessiah0071.github.io/buzzthrone/)
+- [Chrome Web Store](https://chromewebstore.google.com/detail/gnecabeilenplflijefdhgcekdmgcdcb)
+- [Privacy policy](https://darkmessiah0071.github.io/buzzthrone/privacy.html)
