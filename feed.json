@@ -1,234 +1,234 @@
 {
   "version": 1,
-  "updated": "2026-12-24T17:17:10Z",
+  "updated": "2026-12-24T20:18:02Z",
   "people": [
     {
       "name": "Donald Trump",
       "buzz": 100,
-      "reason": "Signed the $1.4 trillion Farm, Food, and National Security Act of 2026 on 23 December"
-    },
-    {
-      "name": "Javier Milei",
-      "buzz": 98,
-      "reason": "Appeared in a two-hour streamed interview on 23 December"
-    },
-    {
-      "name": "Naravit Lertratkosum",
-      "buzz": 96,
-      "reason": "Appeared at the Siam Paragon holiday event in Bangkok"
-    },
-    {
-      "name": "Phuwin Tangsakyuen",
-      "buzz": 94,
-      "reason": "Appeared at the Siam Paragon holiday event in Bangkok"
+      "reason": "Issued executive order closing federal agencies on 24 December"
     },
     {
       "name": "Qazi Touqeer",
-      "buzz": 92,
+      "buzz": 98,
       "reason": ""
     },
     {
-      "name": "Lionel Messi",
-      "buzz": 90,
-      "reason": ""
-    },
-    {
-      "name": "Shah Rukh Khan",
-      "buzz": 88,
-      "reason": "His film King, directed by Siddharth Anand, opened in cinemas on 24 December"
-    },
-    {
-      "name": "Lee Know",
-      "buzz": 86,
-      "reason": "Released the tracklist for his debut solo album KNOW"
+      "name": "Javier Milei",
+      "buzz": 96,
+      "reason": "Appeared in a two-hour streamed interview from Casa Rosada on 23 December"
     },
     {
       "name": "Elon Musk",
-      "buzz": 84,
-      "reason": "Tesla delivered its first Cybercab to a customer in Austin on 23 December"
-    },
-    {
-      "name": "Benjamin Netanyahu",
-      "buzz": 82,
-      "reason": ""
-    },
-    {
-      "name": "Jimin",
-      "buzz": 80,
-      "reason": "Marked the sixth anniversary of his song Christmas Love"
-    },
-    {
-      "name": "Jung Kook",
-      "buzz": 78,
-      "reason": "Set a Billboard Global chart record with 19 charting songs"
-    },
-    {
-      "name": "LeBron James",
-      "buzz": 76,
-      "reason": ""
-    },
-    {
-      "name": "Volodymyr Zelenskyy",
-      "buzz": 74,
-      "reason": "Signed a law regulating cryptocurrencies in Ukraine"
-    },
-    {
-      "name": "Emmanuel Macron",
-      "buzz": 72,
-      "reason": "Spoke by phone with Iranian President Masoud Pezeshkian on 24 December"
-    },
-    {
-      "name": "Kylian Mbappé",
-      "buzz": 70,
-      "reason": ""
-    },
-    {
-      "name": "Vinícius Júnior",
-      "buzz": 68,
-      "reason": ""
-    },
-    {
-      "name": "Narendra Modi",
-      "buzz": 66,
-      "reason": ""
-    },
-    {
-      "name": "Christian Watson",
-      "buzz": 64,
-      "reason": "Featured in NFL Pro Bowl fan voting on X"
-    },
-    {
-      "name": "Luiz Inácio Lula da Silva",
-      "buzz": 62,
-      "reason": ""
-    },
-    {
-      "name": "Haechan",
-      "buzz": 60,
-      "reason": "Performed with NCT 127 at the 2026 SBS Gayo Daejeon"
-    },
-    {
-      "name": "Robert Downey Jr.",
-      "buzz": 58,
-      "reason": "Stars in Avengers: Doomsday, which passed $1 billion worldwide"
-    },
-    {
-      "name": "Ishan Kishan",
-      "buzz": 56,
-      "reason": "Scored 82 off 54 against Sri Lanka in the second T20I in Cuttack"
-    },
-    {
-      "name": "Beyoncé",
-      "buzz": 54,
-      "reason": ""
-    },
-    {
-      "name": "Shreyas Iyer",
-      "buzz": 52,
-      "reason": "Captained India in the second T20I against Sri Lanka in Cuttack"
-    },
-    {
-      "name": "Gadi Eisenkot",
-      "buzz": 50,
-      "reason": "Met President Donald Trump at Mar-a-Lago"
-    },
-    {
-      "name": "Victor Wembanyama",
-      "buzz": 48,
-      "reason": ""
-    },
-    {
-      "name": "Erling Haaland",
-      "buzz": 46,
+      "buzz": 94,
       "reason": ""
     },
     {
       "name": "Cristiano Ronaldo",
-      "buzz": 44,
+      "buzz": 92,
       "reason": "Scored his 992nd career goal as Al-Nassr won the Saudi Super Cup"
     },
     {
-      "name": "Giorgia Meloni",
-      "buzz": 42,
-      "reason": "Visited Italian troops in Bosnia and Herzegovina on 24 December"
+      "name": "Jimin",
+      "buzz": 90,
+      "reason": ""
     },
     {
-      "name": "Taylor Swift",
+      "name": "Luiz Inácio Lula da Silva",
+      "buzz": 88,
+      "reason": ""
+    },
+    {
+      "name": "Jung Kook",
+      "buzz": 86,
+      "reason": "Featured on Love is Blind, holding spots on Billboard Global charts"
+    },
+    {
+      "name": "Kevin Durant",
+      "buzz": 84,
+      "reason": "Exchanged posts on X with former NBA players on 24 December"
+    },
+    {
+      "name": "Lee Know",
+      "buzz": 82,
+      "reason": "Released the tracklist for his debut solo album KNOW"
+    },
+    {
+      "name": "Phuwin Tangsakyuen",
+      "buzz": 80,
+      "reason": "Appeared at the Siam Paragon holiday event in Bangkok"
+    },
+    {
+      "name": "Lionel Messi",
+      "buzz": 78,
+      "reason": ""
+    },
+    {
+      "name": "Shah Rukh Khan",
+      "buzz": 76,
+      "reason": ""
+    },
+    {
+      "name": "Haechan",
+      "buzz": 74,
+      "reason": ""
+    },
+    {
+      "name": "J. R. Smith",
+      "buzz": 72,
+      "reason": "Exchanged posts on X with Kevin Durant on 24 December"
+    },
+    {
+      "name": "Benjamin Netanyahu",
+      "buzz": 70,
+      "reason": ""
+    },
+    {
+      "name": "Naravit Lertratkosum",
+      "buzz": 68,
+      "reason": "Appeared at the Siam Paragon holiday event in Bangkok"
+    },
+    {
+      "name": "Recep Tayyip Erdoğan",
+      "buzz": 66,
+      "reason": ""
+    },
+    {
+      "name": "Jisoo",
+      "buzz": 64,
+      "reason": "Announced her debut solo album blur for April 2027"
+    },
+    {
+      "name": "Volodymyr Zelenskyy",
+      "buzz": 62,
+      "reason": "Ukraine received nearly 10 billion euros under an EU support loan"
+    },
+    {
+      "name": "LeBron James",
+      "buzz": 60,
+      "reason": ""
+    },
+    {
+      "name": "Han (musician)",
+      "buzz": 58,
+      "reason": "Featured on the tracklist for Lee Know's solo album KNOW"
+    },
+    {
+      "name": "Kevin Love",
+      "buzz": 56,
+      "reason": "Exchanged posts on X with Kevin Durant on 24 December"
+    },
+    {
+      "name": "Iman Shumpert",
+      "buzz": 54,
+      "reason": "Exchanged posts on X with Kevin Durant on 24 December"
+    },
+    {
+      "name": "Emmanuel Macron",
+      "buzz": 52,
+      "reason": "Held a phone call with Iranian President Masoud Pezeshkian"
+    },
+    {
+      "name": "Robert Downey Jr.",
+      "buzz": 50,
+      "reason": ""
+    },
+    {
+      "name": "Richard Jefferson",
+      "buzz": 48,
+      "reason": "Exchanged posts on X with Kevin Durant on 24 December"
+    },
+    {
+      "name": "Narendra Modi",
+      "buzz": 46,
+      "reason": ""
+    },
+    {
+      "name": "Vinícius Júnior",
+      "buzz": 44,
+      "reason": ""
+    },
+    {
+      "name": "Kylian Mbappé",
+      "buzz": 42,
+      "reason": ""
+    },
+    {
+      "name": "Nayeon",
       "buzz": 40,
       "reason": ""
     },
     {
-      "name": "Virat Kohli",
+      "name": "Christian Watson",
       "buzz": 38,
-      "reason": ""
+      "reason": "Included in NFL 2027 Pro Bowl fan voting"
     },
     {
-      "name": "Sam Altman",
+      "name": "Hoshi (South Korean singer)",
       "buzz": 36,
-      "reason": "Called for regulation and oversight of advanced AI"
-    },
-    {
-      "name": "Nayib Bukele",
-      "buzz": 34,
       "reason": ""
     },
     {
-      "name": "Mariah Carey",
-      "buzz": 32,
-      "reason": "All I Want for Christmas Is You reached 25 weeks at No. 1 and double-diamond status"
+      "name": "Ishan Kishan",
+      "buzz": 34,
+      "reason": "Scored 82 as India beat Sri Lanka by 30 runs in a T20I"
     },
     {
-      "name": "Arvell Reese",
+      "name": "Cédric Doumbé",
+      "buzz": 32,
+      "reason": "Set to face Jake Paul in a boxing event in Dubai on 24 December"
+    },
+    {
+      "name": "Taylor Swift",
       "buzz": 30,
-      "reason": "Featured in NFL Pro Bowl fan voting on X"
+      "reason": ""
+    },
+    {
+      "name": "Jake Paul",
+      "buzz": 28,
+      "reason": "Set to face Cédric Doumbé in a boxing event in Dubai on 24 December"
     },
     {
       "name": "Ariana Grande",
-      "buzz": 28,
-      "reason": ""
-    },
-    {
-      "name": "JD Vance",
       "buzz": 26,
       "reason": ""
     },
     {
-      "name": "Louis Tomlinson",
+      "name": "Gadi Eisenkot",
       "buzz": 24,
-      "reason": "Celebrated his 35th birthday on 24 December"
+      "reason": ""
     },
     {
-      "name": "Nayeon",
+      "name": "Beyoncé",
       "buzz": 22,
-      "reason": "Appeared at the 30th SBS Gayo Daejeon in South Korea"
+      "reason": ""
     },
     {
-      "name": "Nico Collins",
+      "name": "Louis Tomlinson",
       "buzz": 20,
-      "reason": "Featured in NFL Pro Bowl fan voting on X"
+      "reason": ""
     },
     {
-      "name": "Jisoo",
+      "name": "Sabrina Carpenter",
       "buzz": 18,
-      "reason": "Announced her debut studio album blur for April 2027"
+      "reason": ""
     },
     {
-      "name": "Cooper Flagg",
+      "name": "Mariah Carey",
       "buzz": 16,
-      "reason": "Turned 20 on 21 December"
+      "reason": ""
     },
     {
-      "name": "Mingyu",
+      "name": "Jihyo",
       "buzz": 14,
-      "reason": "Announced a new photobook titled Dissonance"
+      "reason": ""
     },
     {
-      "name": "Han (musician)",
+      "name": "Victor Wembanyama",
       "buzz": 12,
-      "reason": "Featured in the January 2027 issue of Esquire Korea"
+      "reason": ""
     },
     {
-      "name": "Mark Carney",
+      "name": "JD Vance",
       "buzz": 10,
       "reason": ""
     },
@@ -238,19 +238,19 @@
       "reason": ""
     },
     {
-      "name": "Natachai Boonprasert",
+      "name": "Giorgia Meloni",
       "buzz": 6,
       "reason": ""
     },
     {
-      "name": "The Weeknd",
+      "name": "Shreyas Iyer",
       "buzz": 4,
       "reason": ""
     },
     {
-      "name": "Mohamed Salah",
+      "name": "Patrick Mahomes",
       "buzz": 2,
-      "reason": ""
+      "reason": "Kansas City Chiefs fell to 9-5 after a 23-20 loss to the Patriots"
     }
   ],
   "hide": []
