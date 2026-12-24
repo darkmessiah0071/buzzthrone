@@ -1,1 +1,182 @@
-{ "version": 1, "updated": "2026-12-24T00:00:00Z", "people": [], "hide": [] }
+{
+  "version": 1,
+  "updated": "2026-12-24T12:50:11Z",
+  "people": [
+    {
+      "name": "Donald Trump",
+      "buzz": 100,
+      "reason": "Signed the $1.4 trillion Farm, Food, and National Security Act of 2026 on 23 December"
+    },
+    {
+      "name": "Shah Rukh Khan",
+      "buzz": 97,
+      "reason": "His film King, directed by Siddharth Anand, is in cinemas"
+    },
+    {
+      "name": "Bang Chan",
+      "buzz": 94,
+      "reason": "Appeared in Stray Kids' SKZ CODE Ep.108, released on 23 December"
+    },
+    {
+      "name": "Lisa (rapper)",
+      "buzz": 91,
+      "reason": "Her festive single Christmas Came Early is climbing the global charts"
+    },
+    {
+      "name": "Robert Downey Jr.",
+      "buzz": 88,
+      "reason": "Stars as Doctor Doom in Avengers: Doomsday, which passed $1 billion worldwide"
+    },
+    {
+      "name": "Jisoo",
+      "buzz": 85,
+      "reason": "Announced her debut studio album blur, due on 2 April 2027"
+    },
+    {
+      "name": "Volodymyr Zelenskyy",
+      "buzz": 82,
+      "reason": "Signed a law regulating cryptocurrencies in Ukraine"
+    },
+    {
+      "name": "Vinícius Júnior",
+      "buzz": 79,
+      "reason": "Told AB Talks he would like to return to Flamengo one day"
+    },
+    {
+      "name": "Louis Tomlinson",
+      "buzz": 76,
+      "reason": "Celebrated his 35th birthday on Christmas Eve"
+    },
+    {
+      "name": "Naravit Lertratkosum",
+      "buzz": 73,
+      "reason": "Appeared with Phuwin at the Siam Paragon holiday event in Bangkok"
+    },
+    {
+      "name": "Phuwin Tangsakyuen",
+      "buzz": 70,
+      "reason": "Appeared with Pond at the Siam Paragon holiday event and shared a behind-the-scenes video"
+    },
+    {
+      "name": "Javier Milei",
+      "buzz": 67,
+      "reason": "Gave a two-hour streamed interview from the Casa Rosada on 23 December"
+    },
+    {
+      "name": "Jayson Tatum",
+      "buzz": 64,
+      "reason": "Scored 26 points as the Celtics beat the Trail Blazers in overtime for a 10th straight win"
+    },
+    {
+      "name": "Mustafa Ali",
+      "buzz": 61,
+      "reason": "Made his AEW debut on Dynamite's Holiday Bash in Chicago"
+    },
+    {
+      "name": "Kairi Sane",
+      "buzz": 58,
+      "reason": "Announced her return to STARDOM for Natsupoi's retirement match on 3 January"
+    },
+    {
+      "name": "Anil Kapoor",
+      "buzz": 55,
+      "reason": "Celebrated his 70th birthday with a party in Mumbai on 23 December"
+    },
+    {
+      "name": "V (singer)",
+      "buzz": 52,
+      "reason": ""
+    },
+    {
+      "name": "Miguel Díaz-Canel",
+      "buzz": 49,
+      "reason": ""
+    },
+    {
+      "name": "Sky Ferreira",
+      "buzz": 46,
+      "reason": ""
+    },
+    {
+      "name": "Muhoozi Kainerugaba",
+      "buzz": 43,
+      "reason": "Endorsed by Uganda's NRM party as its presidential candidate for 2031"
+    },
+    {
+      "name": "Hoshi (South Korean singer)",
+      "buzz": 40,
+      "reason": "Starred in the HOSHI MAGAZINE 2026 HOLIDAY photoshoot released on Christmas Eve"
+    },
+    {
+      "name": "Daesung",
+      "buzz": 37,
+      "reason": "Released a comedic Christmas Eve video and announced a major donation"
+    },
+    {
+      "name": "Gadi Eisenkot",
+      "buzz": 34,
+      "reason": "Met President Trump and Turkey's President Erdogan in Palm Beach"
+    },
+    {
+      "name": "Recep Tayyip Erdoğan",
+      "buzz": 31,
+      "reason": "Met President Trump and Israeli Prime Minister Gadi Eisenkot in Palm Beach"
+    },
+    {
+      "name": "Benjamin Netanyahu",
+      "buzz": 28,
+      "reason": "Rallied supporters to protest Prime Minister Gadi Eisenkot's government"
+    },
+    {
+      "name": "Josh Allen",
+      "buzz": 25,
+      "reason": "Helped the Buffalo Bills beat the Chicago Bears 34-28 to clinch the AFC East"
+    },
+    {
+      "name": "Dylan Minnette",
+      "buzz": 22,
+      "reason": "His band Wallows shared clips teasing a possible fourth album"
+    },
+    {
+      "name": "Kim Seon-ho",
+      "buzz": 19,
+      "reason": "Reported to be in talks to lead the noir drama Gamblers"
+    },
+    {
+      "name": "Ranbir Kapoor",
+      "buzz": 16,
+      "reason": "Stars in Ramayana, which passed 1,955 crore at the box office on its 50th day"
+    },
+    {
+      "name": "Qazi Touqeer",
+      "buzz": 13,
+      "reason": "Finished as runner-up on Bigg Boss 20"
+    },
+    {
+      "name": "Han Seung-woo",
+      "buzz": 11,
+      "reason": "Fans marked his birthday on Christmas Eve"
+    },
+    {
+      "name": "Dave Portnoy",
+      "buzz": 9,
+      "reason": ""
+    },
+    {
+      "name": "Felipe Neto",
+      "buzz": 7,
+      "reason": ""
+    },
+    {
+      "name": "Yoweri Museveni",
+      "buzz": 5,
+      "reason": "Scheduled to deliver an end-of-year address on 30 December"
+    },
+    {
+      "name": "Jaemin",
+      "buzz": 3,
+      "reason": "Fans rallied for his Christmas Eve radio show on InterFM in Tokyo"
+    }
+  ],
+  "hide": []
+}
