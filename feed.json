@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-25T05:02:03Z",
+  "updated": "2026-12-25T14:02:56Z",
   "people": [
     {
       "name": "Donald Trump",
@@ -8,249 +8,249 @@
       "reason": "Joined annual NORAD calls on 24 December"
     },
     {
+      "name": "Jisoo",
+      "buzz": 71,
+      "reason": "Announced her debut solo studio album blur, due on 2 April 2027"
+    },
+    {
       "name": "Javier Milei",
-      "buzz": 77,
+      "buzz": 70,
+      "reason": ""
+    },
+    {
+      "name": "Sanae Takaichi",
+      "buzz": 65,
+      "reason": "Announced she will retain Defense Minister Shinjirō Koizumi"
+    },
+    {
+      "name": "V (singer)",
+      "buzz": 64,
+      "reason": "Appeared with BTS and Kaká in Run BTS in São Paulo"
+    },
+    {
+      "name": "Jimin",
+      "buzz": 62,
+      "reason": "Appeared with BTS and Kaká in Run BTS in São Paulo"
+    },
+    {
+      "name": "Jung Kook",
+      "buzz": 62,
+      "reason": "Reached 12 billion Spotify streams and appeared in Run BTS in São Paulo"
+    },
+    {
+      "name": "Jake Paul",
+      "buzz": 61,
+      "reason": "Fought Cédric Doumbé in a cruiserweight boxing bout in Dubai"
+    },
+    {
+      "name": "Cédric Doumbé",
+      "buzz": 58,
+      "reason": "Defeated Jake Paul by sixth-round knockout in Dubai"
+    },
+    {
+      "name": "Wizkid",
+      "buzz": 58,
+      "reason": ""
+    },
+    {
+      "name": "Bola Tinubu",
+      "buzz": 53,
       "reason": ""
     },
     {
       "name": "Cristiano Ronaldo",
-      "buzz": 66,
+      "buzz": 51,
       "reason": "Scored as Al-Nassr won the Saudi Super Cup 3-1 over Al-Ahli"
     },
     {
-      "name": "Jimin",
-      "buzz": 64,
-      "reason": ""
-    },
-    {
-      "name": "Jung Kook",
-      "buzz": 61,
-      "reason": "Reached 12 billion Spotify streams and held top chart spots"
-    },
-    {
-      "name": "Luiz Inácio Lula da Silva",
-      "buzz": 59,
-      "reason": ""
-    },
-    {
-      "name": "Jake Paul",
-      "buzz": 59,
-      "reason": "Fought Cédric Doumbé in a cruiserweight boxing bout in Dubai"
-    },
-    {
-      "name": "Bola Tinubu",
-      "buzz": 58,
-      "reason": "Arrived in Lagos for the year-end break"
-    },
-    {
-      "name": "Cédric Doumbé",
-      "buzz": 57,
-      "reason": "Defeated Jake Paul by sixth-round knockout in Dubai"
-    },
-    {
-      "name": "V (singer)",
-      "buzz": 56,
-      "reason": ""
+      "name": "Lee Know",
+      "buzz": 49,
+      "reason": "Performed with Stray Kids at the 2026 SBS Gayo Daejeon"
     },
     {
       "name": "Elon Musk",
-      "buzz": 53,
-      "reason": ""
+      "buzz": 49,
+      "reason": "SpaceX caught both Starship Flight 16 stages on 21 December"
     },
     {
-      "name": "Wizkid",
-      "buzz": 53,
-      "reason": ""
+      "name": "RM (musician)",
+      "buzz": 45,
+      "reason": "Appeared with BTS and Kaká in Run BTS in São Paulo"
     },
     {
       "name": "Peter Obi",
-      "buzz": 52,
+      "buzz": 45,
       "reason": ""
     },
     {
       "name": "Lionel Messi",
-      "buzz": 51,
-      "reason": ""
-    },
-    {
-      "name": "Lee Know",
-      "buzz": 50,
-      "reason": "Released solo debut album material"
-    },
-    {
-      "name": "Shah Rukh Khan",
-      "buzz": 50,
-      "reason": "Starred in King, which opened in cinemas on Christmas Eve"
-    },
-    {
-      "name": "Haechan",
-      "buzz": 49,
-      "reason": "Appeared at the 2026 SBS Gayo Daejeon show"
-    },
-    {
-      "name": "Vladimir Putin",
-      "buzz": 47,
-      "reason": ""
-    },
-    {
-      "name": "RM (musician)",
       "buzz": 44,
       "reason": ""
     },
     {
-      "name": "Davido",
-      "buzz": 43,
+      "name": "Haechan",
+      "buzz": 44,
       "reason": ""
     },
     {
-      "name": "Jisoo",
-      "buzz": 41,
+      "name": "Vladimir Putin",
+      "buzz": 42,
       "reason": ""
+    },
+    {
+      "name": "Shah Rukh Khan",
+      "buzz": 39,
+      "reason": "His film King, directed by Siddharth Anand, is in cinemas"
     },
     {
       "name": "Benjamin Netanyahu",
-      "buzz": 41,
-      "reason": ""
-    },
-    {
-      "name": "Volodymyr Zelenskyy",
       "buzz": 36,
       "reason": ""
     },
     {
-      "name": "Recep Tayyip Erdoğan",
+      "name": "Kaká",
       "buzz": 35,
-      "reason": ""
+      "reason": "Appeared with BTS in a Run BTS futsal episode in São Paulo"
     },
     {
-      "name": "Phuwin Tangsakyuen",
+      "name": "Luiz Inácio Lula da Silva",
       "buzz": 33,
       "reason": ""
     },
     {
-      "name": "Qazi Touqeer",
+      "name": "Volodymyr Zelenskyy",
       "buzz": 31,
       "reason": ""
     },
     {
-      "name": "Nayeon",
-      "buzz": 30,
-      "reason": ""
-    },
-    {
-      "name": "LeBron James",
-      "buzz": 30,
-      "reason": ""
-    },
-    {
-      "name": "Narendra Modi",
-      "buzz": 30,
-      "reason": ""
-    },
-    {
-      "name": "Emmanuel Macron",
-      "buzz": 29,
-      "reason": ""
-    },
-    {
       "name": "Jang Won-young",
-      "buzz": 28,
-      "reason": "Appeared at the 2026 SBS Gayo Daejeon show"
+      "buzz": 30,
+      "reason": ""
+    },
+    {
+      "name": "Shinjirō Koizumi",
+      "buzz": 26,
+      "reason": "Retained as Japan's defense minister"
+    },
+    {
+      "name": "Phuwin Tangsakyuen",
+      "buzz": 26,
+      "reason": ""
     },
     {
       "name": "Vinícius Júnior",
-      "buzz": 24,
-      "reason": ""
-    },
-    {
-      "name": "Kylian Mbappé",
-      "buzz": 23,
-      "reason": ""
-    },
-    {
-      "name": "Taylor Swift",
-      "buzz": 22,
-      "reason": ""
-    },
-    {
-      "name": "Gadi Eisenkot",
-      "buzz": 19,
-      "reason": ""
-    },
-    {
-      "name": "Beyoncé",
-      "buzz": 17,
-      "reason": ""
-    },
-    {
-      "name": "Rihanna",
-      "buzz": 17,
-      "reason": ""
-    },
-    {
-      "name": "Ariana Grande",
-      "buzz": 17,
-      "reason": "Reached top streaming charts with seasonal single Santa Tell Me"
-    },
-    {
-      "name": "Lamine Yamal",
-      "buzz": 15,
-      "reason": ""
-    },
-    {
-      "name": "Jin (singer)",
-      "buzz": 15,
-      "reason": ""
-    },
-    {
-      "name": "Mariah Carey",
-      "buzz": 13,
-      "reason": ""
-    },
-    {
-      "name": "Raphinha",
-      "buzz": 13,
+      "buzz": 25,
       "reason": ""
     },
     {
       "name": "J-Hope",
+      "buzz": 25,
+      "reason": "Appeared with BTS and Kaká in Run BTS in São Paulo"
+    },
+    {
+      "name": "Davido",
+      "buzz": 23,
+      "reason": ""
+    },
+    {
+      "name": "Qazi Touqeer",
+      "buzz": 23,
+      "reason": ""
+    },
+    {
+      "name": "LeBron James",
+      "buzz": 22,
+      "reason": ""
+    },
+    {
+      "name": "Robert Downey Jr.",
+      "buzz": 22,
+      "reason": "Stars in Avengers: Doomsday, which passed $1 billion worldwide"
+    },
+    {
+      "name": "Narendra Modi",
+      "buzz": 22,
+      "reason": "Scheduled to chair a national conference in Delhi on 26–27 December"
+    },
+    {
+      "name": "Recep Tayyip Erdoğan",
+      "buzz": 22,
+      "reason": ""
+    },
+    {
+      "name": "Nayeon",
+      "buzz": 17,
+      "reason": ""
+    },
+    {
+      "name": "Emmanuel Macron",
+      "buzz": 17,
+      "reason": ""
+    },
+    {
+      "name": "Jin (singer)",
+      "buzz": 17,
+      "reason": "Appeared with BTS and Kaká in Run BTS in São Paulo"
+    },
+    {
+      "name": "Kylian Mbappé",
+      "buzz": 13,
+      "reason": ""
+    },
+    {
+      "name": "Taylor Swift",
       "buzz": 12,
       "reason": ""
     },
     {
-      "name": "Sabrina Carpenter",
-      "buzz": 10,
+      "name": "Mohamed Salah",
+      "buzz": 11,
       "reason": ""
     },
     {
-      "name": "Jihyo",
-      "buzz": 7,
+      "name": "Beyoncé",
+      "buzz": 9,
       "reason": ""
     },
     {
-      "name": "Nicki Minaj",
+      "name": "Lamine Yamal",
+      "buzz": 9,
+      "reason": ""
+    },
+    {
+      "name": "Raphinha",
+      "buzz": 9,
+      "reason": ""
+    },
+    {
+      "name": "Gadi Eisenkot",
       "buzz": 6,
       "reason": ""
     },
     {
-      "name": "Victor Wembanyama",
+      "name": "Pope Leo XIV",
       "buzz": 5,
-      "reason": "Posted 25 points and 16 rebounds as the Spurs beat the Nets"
+      "reason": ""
     },
     {
-      "name": "JD Vance",
+      "name": "Ariana Grande",
+      "buzz": 5,
+      "reason": ""
+    },
+    {
+      "name": "Rihanna",
+      "buzz": 4,
+      "reason": ""
+    },
+    {
+      "name": "Marco Rubio",
       "buzz": 3,
       "reason": ""
     },
     {
-      "name": "Kanye West",
-      "buzz": 2,
-      "reason": ""
-    },
-    {
-      "name": "Giorgia Meloni",
-      "buzz": 2,
-      "reason": ""
+      "name": "Mariah Carey",
+      "buzz": 3,
+      "reason": "Her holiday single climbed global streaming charts"
     }
   ],
   "hide": []
