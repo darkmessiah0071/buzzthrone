@@ -1,256 +1,256 @@
 {
   "version": 1,
-  "updated": "2026-12-24T20:18:02Z",
+  "updated": "2026-12-25T05:02:03Z",
   "people": [
     {
       "name": "Donald Trump",
       "buzz": 100,
-      "reason": "Issued executive order closing federal agencies on 24 December"
-    },
-    {
-      "name": "Qazi Touqeer",
-      "buzz": 98,
-      "reason": ""
+      "reason": "Joined annual NORAD calls on 24 December"
     },
     {
       "name": "Javier Milei",
-      "buzz": 96,
-      "reason": "Appeared in a two-hour streamed interview from Casa Rosada on 23 December"
-    },
-    {
-      "name": "Elon Musk",
-      "buzz": 94,
+      "buzz": 77,
       "reason": ""
     },
     {
       "name": "Cristiano Ronaldo",
-      "buzz": 92,
-      "reason": "Scored his 992nd career goal as Al-Nassr won the Saudi Super Cup"
+      "buzz": 66,
+      "reason": "Scored as Al-Nassr won the Saudi Super Cup 3-1 over Al-Ahli"
     },
     {
       "name": "Jimin",
-      "buzz": 90,
-      "reason": ""
-    },
-    {
-      "name": "Luiz Inácio Lula da Silva",
-      "buzz": 88,
+      "buzz": 64,
       "reason": ""
     },
     {
       "name": "Jung Kook",
-      "buzz": 86,
-      "reason": "Featured on Love is Blind, holding spots on Billboard Global charts"
+      "buzz": 61,
+      "reason": "Reached 12 billion Spotify streams and held top chart spots"
     },
     {
-      "name": "Kevin Durant",
-      "buzz": 84,
-      "reason": "Exchanged posts on X with former NBA players on 24 December"
-    },
-    {
-      "name": "Lee Know",
-      "buzz": 82,
-      "reason": "Released the tracklist for his debut solo album KNOW"
-    },
-    {
-      "name": "Phuwin Tangsakyuen",
-      "buzz": 80,
-      "reason": "Appeared at the Siam Paragon holiday event in Bangkok"
-    },
-    {
-      "name": "Lionel Messi",
-      "buzz": 78,
-      "reason": ""
-    },
-    {
-      "name": "Shah Rukh Khan",
-      "buzz": 76,
-      "reason": ""
-    },
-    {
-      "name": "Haechan",
-      "buzz": 74,
-      "reason": ""
-    },
-    {
-      "name": "J. R. Smith",
-      "buzz": 72,
-      "reason": "Exchanged posts on X with Kevin Durant on 24 December"
-    },
-    {
-      "name": "Benjamin Netanyahu",
-      "buzz": 70,
-      "reason": ""
-    },
-    {
-      "name": "Naravit Lertratkosum",
-      "buzz": 68,
-      "reason": "Appeared at the Siam Paragon holiday event in Bangkok"
-    },
-    {
-      "name": "Recep Tayyip Erdoğan",
-      "buzz": 66,
-      "reason": ""
-    },
-    {
-      "name": "Jisoo",
-      "buzz": 64,
-      "reason": "Announced her debut solo album blur for April 2027"
-    },
-    {
-      "name": "Volodymyr Zelenskyy",
-      "buzz": 62,
-      "reason": "Ukraine received nearly 10 billion euros under an EU support loan"
-    },
-    {
-      "name": "LeBron James",
-      "buzz": 60,
-      "reason": ""
-    },
-    {
-      "name": "Han (musician)",
-      "buzz": 58,
-      "reason": "Featured on the tracklist for Lee Know's solo album KNOW"
-    },
-    {
-      "name": "Kevin Love",
-      "buzz": 56,
-      "reason": "Exchanged posts on X with Kevin Durant on 24 December"
-    },
-    {
-      "name": "Iman Shumpert",
-      "buzz": 54,
-      "reason": "Exchanged posts on X with Kevin Durant on 24 December"
-    },
-    {
-      "name": "Emmanuel Macron",
-      "buzz": 52,
-      "reason": "Held a phone call with Iranian President Masoud Pezeshkian"
-    },
-    {
-      "name": "Robert Downey Jr.",
-      "buzz": 50,
-      "reason": ""
-    },
-    {
-      "name": "Richard Jefferson",
-      "buzz": 48,
-      "reason": "Exchanged posts on X with Kevin Durant on 24 December"
-    },
-    {
-      "name": "Narendra Modi",
-      "buzz": 46,
-      "reason": ""
-    },
-    {
-      "name": "Vinícius Júnior",
-      "buzz": 44,
-      "reason": ""
-    },
-    {
-      "name": "Kylian Mbappé",
-      "buzz": 42,
-      "reason": ""
-    },
-    {
-      "name": "Nayeon",
-      "buzz": 40,
-      "reason": ""
-    },
-    {
-      "name": "Christian Watson",
-      "buzz": 38,
-      "reason": "Included in NFL 2027 Pro Bowl fan voting"
-    },
-    {
-      "name": "Hoshi (South Korean singer)",
-      "buzz": 36,
-      "reason": ""
-    },
-    {
-      "name": "Ishan Kishan",
-      "buzz": 34,
-      "reason": "Scored 82 as India beat Sri Lanka by 30 runs in a T20I"
-    },
-    {
-      "name": "Cédric Doumbé",
-      "buzz": 32,
-      "reason": "Set to face Jake Paul in a boxing event in Dubai on 24 December"
-    },
-    {
-      "name": "Taylor Swift",
-      "buzz": 30,
+      "name": "Luiz Inácio Lula da Silva",
+      "buzz": 59,
       "reason": ""
     },
     {
       "name": "Jake Paul",
-      "buzz": 28,
-      "reason": "Set to face Cédric Doumbé in a boxing event in Dubai on 24 December"
+      "buzz": 59,
+      "reason": "Fought Cédric Doumbé in a cruiserweight boxing bout in Dubai"
     },
     {
-      "name": "Ariana Grande",
-      "buzz": 26,
+      "name": "Bola Tinubu",
+      "buzz": 58,
+      "reason": "Arrived in Lagos for the year-end break"
+    },
+    {
+      "name": "Cédric Doumbé",
+      "buzz": 57,
+      "reason": "Defeated Jake Paul by sixth-round knockout in Dubai"
+    },
+    {
+      "name": "V (singer)",
+      "buzz": 56,
       "reason": ""
     },
     {
-      "name": "Gadi Eisenkot",
+      "name": "Elon Musk",
+      "buzz": 53,
+      "reason": ""
+    },
+    {
+      "name": "Wizkid",
+      "buzz": 53,
+      "reason": ""
+    },
+    {
+      "name": "Peter Obi",
+      "buzz": 52,
+      "reason": ""
+    },
+    {
+      "name": "Lionel Messi",
+      "buzz": 51,
+      "reason": ""
+    },
+    {
+      "name": "Lee Know",
+      "buzz": 50,
+      "reason": "Released solo debut album material"
+    },
+    {
+      "name": "Shah Rukh Khan",
+      "buzz": 50,
+      "reason": "Starred in King, which opened in cinemas on Christmas Eve"
+    },
+    {
+      "name": "Haechan",
+      "buzz": 49,
+      "reason": "Appeared at the 2026 SBS Gayo Daejeon show"
+    },
+    {
+      "name": "Vladimir Putin",
+      "buzz": 47,
+      "reason": ""
+    },
+    {
+      "name": "RM (musician)",
+      "buzz": 44,
+      "reason": ""
+    },
+    {
+      "name": "Davido",
+      "buzz": 43,
+      "reason": ""
+    },
+    {
+      "name": "Jisoo",
+      "buzz": 41,
+      "reason": ""
+    },
+    {
+      "name": "Benjamin Netanyahu",
+      "buzz": 41,
+      "reason": ""
+    },
+    {
+      "name": "Volodymyr Zelenskyy",
+      "buzz": 36,
+      "reason": ""
+    },
+    {
+      "name": "Recep Tayyip Erdoğan",
+      "buzz": 35,
+      "reason": ""
+    },
+    {
+      "name": "Phuwin Tangsakyuen",
+      "buzz": 33,
+      "reason": ""
+    },
+    {
+      "name": "Qazi Touqeer",
+      "buzz": 31,
+      "reason": ""
+    },
+    {
+      "name": "Nayeon",
+      "buzz": 30,
+      "reason": ""
+    },
+    {
+      "name": "LeBron James",
+      "buzz": 30,
+      "reason": ""
+    },
+    {
+      "name": "Narendra Modi",
+      "buzz": 30,
+      "reason": ""
+    },
+    {
+      "name": "Emmanuel Macron",
+      "buzz": 29,
+      "reason": ""
+    },
+    {
+      "name": "Jang Won-young",
+      "buzz": 28,
+      "reason": "Appeared at the 2026 SBS Gayo Daejeon show"
+    },
+    {
+      "name": "Vinícius Júnior",
       "buzz": 24,
       "reason": ""
     },
     {
-      "name": "Beyoncé",
+      "name": "Kylian Mbappé",
+      "buzz": 23,
+      "reason": ""
+    },
+    {
+      "name": "Taylor Swift",
       "buzz": 22,
       "reason": ""
     },
     {
-      "name": "Louis Tomlinson",
-      "buzz": 20,
+      "name": "Gadi Eisenkot",
+      "buzz": 19,
       "reason": ""
     },
     {
-      "name": "Sabrina Carpenter",
-      "buzz": 18,
+      "name": "Beyoncé",
+      "buzz": 17,
+      "reason": ""
+    },
+    {
+      "name": "Rihanna",
+      "buzz": 17,
+      "reason": ""
+    },
+    {
+      "name": "Ariana Grande",
+      "buzz": 17,
+      "reason": "Reached top streaming charts with seasonal single Santa Tell Me"
+    },
+    {
+      "name": "Lamine Yamal",
+      "buzz": 15,
+      "reason": ""
+    },
+    {
+      "name": "Jin (singer)",
+      "buzz": 15,
       "reason": ""
     },
     {
       "name": "Mariah Carey",
-      "buzz": 16,
+      "buzz": 13,
       "reason": ""
     },
     {
-      "name": "Jihyo",
-      "buzz": 14,
+      "name": "Raphinha",
+      "buzz": 13,
       "reason": ""
     },
     {
-      "name": "Victor Wembanyama",
+      "name": "J-Hope",
       "buzz": 12,
       "reason": ""
     },
     {
-      "name": "JD Vance",
+      "name": "Sabrina Carpenter",
       "buzz": 10,
       "reason": ""
     },
     {
-      "name": "Lady Gaga",
-      "buzz": 8,
+      "name": "Jihyo",
+      "buzz": 7,
       "reason": ""
     },
     {
-      "name": "Giorgia Meloni",
+      "name": "Nicki Minaj",
       "buzz": 6,
       "reason": ""
     },
     {
-      "name": "Shreyas Iyer",
-      "buzz": 4,
+      "name": "Victor Wembanyama",
+      "buzz": 5,
+      "reason": "Posted 25 points and 16 rebounds as the Spurs beat the Nets"
+    },
+    {
+      "name": "JD Vance",
+      "buzz": 3,
       "reason": ""
     },
     {
-      "name": "Patrick Mahomes",
+      "name": "Kanye West",
       "buzz": 2,
-      "reason": "Kansas City Chiefs fell to 9-5 after a 23-20 loss to the Patriots"
+      "reason": ""
+    },
+    {
+      "name": "Giorgia Meloni",
+      "buzz": 2,
+      "reason": ""
     }
   ],
   "hide": []
