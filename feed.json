@@ -1,256 +1,256 @@
 {
   "version": 1,
-  "updated": "2026-12-26T08:01:48Z",
+  "updated": "2026-12-26T16:56:59Z",
   "people": [
     {
       "name": "Donald Trump",
       "buzz": 100,
-      "reason": "Hosted holiday NORAD calls on 24 December and announced U.S. aid for Ukraine via NATO"
-    },
-    {
-      "name": "Tamori",
-      "buzz": 88,
-      "reason": "Stepping down as host of Music Station after nearly 40 years on air"
-    },
-    {
-      "name": "Sanae Takaichi",
-      "buzz": 72,
-      "reason": "Japan's upper house passed a bill reducing lower house seats on 23 December"
-    },
-    {
-      "name": "Vladimir Putin",
-      "buzz": 64,
-      "reason": ""
-    },
-    {
-      "name": "Victor Wembanyama",
-      "buzz": 60,
-      "reason": "Scored 41 points in the Spurs' 93-91 Christmas Day win over the Knicks"
-    },
-    {
-      "name": "LeBron James",
-      "buzz": 60,
-      "reason": "Posted 24 points and 12 rebounds in his Christmas Day game return"
-    },
-    {
-      "name": "Lionel Messi",
-      "buzz": 59,
-      "reason": "Featured in Christmas X debate over career La Liga goal records"
-    },
-    {
-      "name": "Bola Tinubu",
-      "buzz": 58,
-      "reason": "Shared Christmas greetings in Nigeria as online focus turned to the 2027 election"
-    },
-    {
-      "name": "Cristiano Ronaldo",
-      "buzz": 56,
-      "reason": "Trending in football discussion as he nears 1,000 career goals"
-    },
-    {
-      "name": "Elon Musk",
-      "buzz": 53,
-      "reason": "SpaceX caught both Starship Flight 16 stages on 21 December"
-    },
-    {
-      "name": "Javier Milei",
-      "buzz": 53,
-      "reason": "Gave a two-hour streamed interview from the Casa Rosada on 23 December"
-    },
-    {
-      "name": "Josh Allen",
-      "buzz": 51,
-      "reason": "Threw a late 46-yard touchdown pass as the Bills beat the Broncos 24-20 on Christmas"
-    },
-    {
-      "name": "Jisoo",
-      "buzz": 50,
-      "reason": "Announced debut solo album blur for April 2027 and appeared at 2026 SBS Gayo Daejeon"
-    },
-    {
-      "name": "Shah Rukh Khan",
-      "buzz": 49,
-      "reason": "His film King, directed by Siddharth Anand, is in cinemas"
-    },
-    {
-      "name": "Benjamin Netanyahu",
-      "buzz": 45,
-      "reason": ""
-    },
-    {
-      "name": "Narendra Modi",
-      "buzz": 44,
-      "reason": ""
-    },
-    {
-      "name": "Jimin",
-      "buzz": 43,
-      "reason": "Featured in BTS tour clips and Run BTS Christmas episode discussions"
-    },
-    {
-      "name": "J. K. Rowling",
-      "buzz": 43,
-      "reason": "Shared Christmas posts about the new Harry Potter series"
+      "reason": "US warship sighted near Cuba on 26 December following his recent statements on Havana"
     },
     {
       "name": "Jung Kook",
-      "buzz": 42,
-      "reason": "Featured in the Run BTS 2.0 São Paulo Christmas episode"
-    },
-    {
-      "name": "Davido",
-      "buzz": 39,
-      "reason": ""
-    },
-    {
-      "name": "Wizkid",
-      "buzz": 38,
-      "reason": ""
-    },
-    {
-      "name": "Peter Obi",
-      "buzz": 36,
-      "reason": "Trending in Nigerian online discussion looking ahead to the 2027 election"
-    },
-    {
-      "name": "Volodymyr Zelenskyy",
-      "buzz": 35,
-      "reason": "Signed a law regulating cryptocurrencies in Ukraine"
+      "buzz": 99,
+      "reason": "Trending in global BTS fan discussions and holiday content"
     },
     {
       "name": "V (singer)",
+      "buzz": 95,
+      "reason": "Trending in global BTS fan discussions and holiday content"
+    },
+    {
+      "name": "Jimin",
+      "buzz": 94,
+      "reason": "Trending in global BTS fan discussions and holiday content"
+    },
+    {
+      "name": "Phuwin Tangsakyuen",
+      "buzz": 91,
+      "reason": "Appeared at the Avengers: Doomsday friends screening in Bangkok on 26 December"
+    },
+    {
+      "name": "Tanapon Sukumpantanasan",
+      "buzz": 89,
+      "reason": "Appeared at the Avengers: Doomsday friends screening in Bangkok on 26 December"
+    },
+    {
+      "name": "Sanae Takaichi",
+      "buzz": 87,
+      "reason": "Instructed Japan's government to shift to post-quantum cryptography on 26 December"
+    },
+    {
+      "name": "Naravit Lertratkosum",
+      "buzz": 76,
+      "reason": "Appeared at the Siam Paragon holiday event in Bangkok on 24 December"
+    },
+    {
+      "name": "IShowSpeed",
+      "buzz": 73,
+      "reason": "Filmed a K-drama-style skit with aespa's Giselle during his South Korea livestream"
+    },
+    {
+      "name": "Peter Obi",
+      "buzz": 71,
+      "reason": "Trending in Nigerian discussion looking ahead to the 2027 general election"
+    },
+    {
+      "name": "Cristiano Ronaldo",
+      "buzz": 69,
+      "reason": "Trending in football discussion as he approaches 1,000 career goals"
+    },
+    {
+      "name": "Bola Tinubu",
+      "buzz": 65,
+      "reason": "Trending in Nigerian discussion looking ahead to the 2027 general election"
+    },
+    {
+      "name": "Wizkid",
+      "buzz": 62,
+      "reason": ""
+    },
+    {
+      "name": "Shah Rukh Khan",
+      "buzz": 61,
+      "reason": "His film King is in cinemas worldwide, crossing 188 crore rupees globally"
+    },
+    {
+      "name": "Luiz Inácio Lula da Silva",
+      "buzz": 60,
+      "reason": ""
+    },
+    {
+      "name": "Vladimir Putin",
+      "buzz": 57,
+      "reason": ""
+    },
+    {
+      "name": "Tamori",
+      "buzz": 57,
+      "reason": "Stepping down as host of Music Station after nearly 40 years on air"
+    },
+    {
+      "name": "RM (musician)",
+      "buzz": 56,
+      "reason": "Trending in global BTS fan discussions and album rankings"
+    },
+    {
+      "name": "Jisoo",
+      "buzz": 56,
+      "reason": "Hosted and performed on Day 2 of the 2026 SBS Gayo Daejeon"
+    },
+    {
+      "name": "J-Hope",
+      "buzz": 55,
+      "reason": "Trending in global BTS fan discussions and holiday content"
+    },
+    {
+      "name": "Javier Milei",
+      "buzz": 55,
+      "reason": ""
+    },
+    {
+      "name": "Salman Khan",
+      "buzz": 55,
+      "reason": "Stepped out ahead of his 61st birthday on 27 December"
+    },
+    {
+      "name": "Lionel Messi",
+      "buzz": 53,
+      "reason": ""
+    },
+    {
+      "name": "Jin (singer)",
+      "buzz": 52,
+      "reason": "Trending in global BTS fan discussions and holiday content"
+    },
+    {
+      "name": "Elon Musk",
+      "buzz": 51,
+      "reason": ""
+    },
+    {
+      "name": "J. K. Rowling",
+      "buzz": 48,
+      "reason": "HBO's new Harry Potter television series premiered on Christmas Day"
+    },
+    {
+      "name": "Shinjirō Koizumi",
+      "buzz": 41,
+      "reason": ""
+    },
+    {
+      "name": "Davido",
+      "buzz": 41,
+      "reason": ""
+    },
+    {
+      "name": "LeBron James",
+      "buzz": 39,
+      "reason": "Set Christmas Day assists and steals records in the 76ers' win over the Lakers"
+    },
+    {
+      "name": "Freen Sarocha",
+      "buzz": 39,
+      "reason": "Co-hosted the Merry Little Moments with FreenBecky fan event in Bangkok"
+    },
+    {
+      "name": "Narendra Modi",
+      "buzz": 35,
+      "reason": ""
+    },
+    {
+      "name": "Volodymyr Zelenskyy",
       "buzz": 34,
-      "reason": "Featured in the Run BTS 2.0 São Paulo Christmas episode"
+      "reason": ""
     },
     {
-      "name": "Jordan Love",
+      "name": "Jair Bolsonaro",
       "buzz": 33,
-      "reason": "Played for the Packers in their 21-19 Christmas Day loss to the Bears"
+      "reason": ""
     },
     {
-      "name": "Christophe Lemaire",
-      "buzz": 33,
-      "reason": "Won the Grade 1 Hopeful Stakes riding Star Spot on 26 December"
-    },
-    {
-      "name": "Kylian Mbappé",
-      "buzz": 30,
-      "reason": "Included in end-of-year 2026 football team-of-the-year discussions"
-    },
-    {
-      "name": "Zaire Franklin",
-      "buzz": 29,
+      "name": "Recep Tayyip Erdoğan",
+      "buzz": 32,
       "reason": ""
     },
     {
       "name": "Emmanuel Macron",
-      "buzz": 27,
+      "buzz": 28,
+      "reason": ""
+    },
+    {
+      "name": "Nayeon",
+      "buzz": 26,
+      "reason": "Served as MC at the 2026 KBS Entertainment Awards"
+    },
+    {
+      "name": "Rahul Gandhi",
+      "buzz": 25,
+      "reason": ""
+    },
+    {
+      "name": "Christophe Lemaire",
+      "buzz": 22,
+      "reason": "Won the Grade 1 Hopeful Stakes aboard Star Spot on 26 December"
+    },
+    {
+      "name": "Robert Downey Jr.",
+      "buzz": 20,
+      "reason": "Stars as Doctor Doom in Avengers: Doomsday, now in cinemas"
+    },
+    {
+      "name": "Imran Khan",
+      "buzz": 20,
+      "reason": ""
+    },
+    {
+      "name": "Benjamin Netanyahu",
+      "buzz": 20,
       "reason": ""
     },
     {
       "name": "Suga",
-      "buzz": 27,
-      "reason": "Trending in BTS holiday discussions on X"
-    },
-    {
-      "name": "Recep Tayyip Erdoğan",
-      "buzz": 27,
-      "reason": ""
-    },
-    {
-      "name": "Jake Paul",
-      "buzz": 26,
-      "reason": "Lost to Cédric Doumbé by sixth-round knockout"
-    },
-    {
-      "name": "Becky Armstrong",
-      "buzz": 26,
-      "reason": "Co-hosted the Merry Little Moments with FreenBecky fan event in Bangkok"
-    },
-    {
-      "name": "Freen Sarocha",
-      "buzz": 26,
-      "reason": "Co-hosted the Merry Little Moments with FreenBecky fan event in Bangkok"
-    },
-    {
-      "name": "RM (musician)",
-      "buzz": 23,
-      "reason": "Trending in BTS holiday and social media updates on X"
-    },
-    {
-      "name": "Robert Downey Jr.",
-      "buzz": 23,
-      "reason": "Stars as Doctor Doom in Avengers: Doomsday"
-    },
-    {
-      "name": "Cédric Doumbé",
-      "buzz": 22,
-      "reason": "Knocked out Jake Paul in the sixth round"
-    },
-    {
-      "name": "Neymar",
-      "buzz": 22,
-      "reason": ""
-    },
-    {
-      "name": "Caleb Williams",
-      "buzz": 21,
-      "reason": "Led the Bears past the Packers 21-19 on Christmas to clinch a playoff spot"
-    },
-    {
-      "name": "Mohamed Salah",
       "buzz": 19,
-      "reason": ""
+      "reason": "Trending in global BTS fan discussions and holiday content"
     },
     {
       "name": "Taylor Swift",
-      "buzz": 17,
-      "reason": "Topped Spotify's daily artists chart for 897 days"
+      "buzz": 18,
+      "reason": ""
     },
     {
-      "name": "Rahul Gandhi",
+      "name": "Vinícius Júnior",
       "buzz": 17,
       "reason": ""
     },
     {
-      "name": "J-Hope",
+      "name": "Hokuto Matsumura",
       "buzz": 17,
-      "reason": "Trending in BTS holiday discussions on X"
+      "reason": "Featured in the final episode of 6SixTONES and #SixTONESANN broadcast"
     },
     {
-      "name": "Shinjirō Koizumi",
-      "buzz": 17,
-      "reason": ""
-    },
-    {
-      "name": "Erling Haaland",
-      "buzz": 16,
-      "reason": ""
-    },
-    {
-      "name": "Kaká",
+      "name": "Kylian Mbappé",
       "buzz": 14,
-      "reason": "Appeared with BTS in Run BTS 2.0 in São Paulo, released on Christmas Day"
+      "reason": ""
     },
     {
-      "name": "Gadi Eisenkot",
+      "name": "Pongsapak Udompoch",
+      "buzz": 14,
+      "reason": "Trending alongside Perth Tanapon after unveiling new profile photos"
+    },
+    {
+      "name": "Ariana Grande",
       "buzz": 13,
-      "reason": "Updated the public on U.S. talks following meetings in Mar-a-Lago"
+      "reason": "Topped Spotify's global Christmas Eve artists chart for the first time"
     },
     {
-      "name": "Nikola Jokić",
-      "buzz": 13,
-      "reason": "Recorded his 205th career triple-double in the Nuggets' 116-108 Christmas win over the Warriors"
-    },
-    {
-      "name": "Jin (singer)",
-      "buzz": 13,
-      "reason": "Trending in BTS holiday discussions on X"
-    },
-    {
-      "name": "Luiz Inácio Lula da Silva",
+      "name": "Neymar",
       "buzz": 12,
       "reason": ""
+    },
+    {
+      "name": "Bronny James",
+      "buzz": 12,
+      "reason": "Played in the Lakers' NBA Christmas Day game"
     }
   ],
   "hide": []
