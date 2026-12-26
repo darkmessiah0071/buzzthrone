@@ -1,255 +1,255 @@
 {
   "version": 1,
-  "updated": "2026-12-25T23:03:50Z",
+  "updated": "2026-12-26T08:01:48Z",
   "people": [
     {
       "name": "Donald Trump",
       "buzz": 100,
-      "reason": "Joined annual NORAD calls on 24 December and shared holiday messages on 25 December"
+      "reason": "Hosted holiday NORAD calls on 24 December and announced U.S. aid for Ukraine via NATO"
     },
     {
       "name": "Tamori",
-      "buzz": 85,
-      "reason": "Announced live on air that he is stepping down as Music Station host after nearly 40 years"
-    },
-    {
-      "name": "Jisoo",
-      "buzz": 77,
-      "reason": "Hosted and performed at the 2026 SBS Gayo Daejeon on 25 December"
-    },
-    {
-      "name": "Elon Musk",
-      "buzz": 62,
-      "reason": "SpaceX caught both Starship Flight 16 stages on 21 December"
-    },
-    {
-      "name": "Kaká",
-      "buzz": 61,
-      "reason": "Appeared with BTS in Run BTS 2.0 in São Paulo, released on Christmas Day"
-    },
-    {
-      "name": "Jung Kook",
-      "buzz": 59,
-      "reason": "Featured in the Run BTS 2.0 São Paulo Christmas episode"
-    },
-    {
-      "name": "Wizkid",
-      "buzz": 55,
-      "reason": ""
-    },
-    {
-      "name": "V (singer)",
-      "buzz": 53,
-      "reason": "Featured in the Run BTS 2.0 São Paulo Christmas episode"
-    },
-    {
-      "name": "Becky Armstrong",
-      "buzz": 52,
-      "reason": "Co-hosted the Merry Little Moments with FreenBecky fan event in Bangkok"
+      "buzz": 88,
+      "reason": "Stepping down as host of Music Station after nearly 40 years on air"
     },
     {
       "name": "Sanae Takaichi",
-      "buzz": 52,
+      "buzz": 72,
       "reason": "Japan's upper house passed a bill reducing lower house seats on 23 December"
     },
     {
-      "name": "Jimin",
-      "buzz": 50,
-      "reason": "BTS released Run BTS 2.0 in São Paulo and departed for Jakarta"
-    },
-    {
-      "name": "Javier Milei",
-      "buzz": 50,
-      "reason": ""
-    },
-    {
-      "name": "Cristiano Ronaldo",
-      "buzz": 45,
-      "reason": "Al-Nassr won the Saudi Super Cup 3-1 over Al-Ahli on 23 December"
-    },
-    {
-      "name": "Luiz Inácio Lula da Silva",
-      "buzz": 45,
-      "reason": "Announced a YouTube livestream scheduled for 26 December"
-    },
-    {
-      "name": "Peter Obi",
-      "buzz": 43,
-      "reason": ""
-    },
-    {
-      "name": "Bola Tinubu",
-      "buzz": 43,
-      "reason": ""
-    },
-    {
-      "name": "Freen Sarocha",
-      "buzz": 42,
-      "reason": "Co-hosted the Merry Little Moments with FreenBecky fan event in Bangkok"
-    },
-    {
       "name": "Vladimir Putin",
-      "buzz": 40,
-      "reason": ""
-    },
-    {
-      "name": "Lionel Messi",
-      "buzz": 39,
+      "buzz": 64,
       "reason": ""
     },
     {
       "name": "Victor Wembanyama",
-      "buzz": 38,
-      "reason": "Played in the NBA's 2026 Christmas Day slate"
-    },
-    {
-      "name": "RM (musician)",
-      "buzz": 37,
-      "reason": "Featured in the Run BTS 2.0 São Paulo Christmas episode"
-    },
-    {
-      "name": "Suga",
-      "buzz": 37,
-      "reason": "BTS released Run BTS 2.0 in São Paulo and won a Golden Disc popularity award"
-    },
-    {
-      "name": "Robert Downey Jr.",
-      "buzz": 35,
-      "reason": "Stars in Avengers: Doomsday, which passed $1 billion worldwide"
-    },
-    {
-      "name": "Haechan",
-      "buzz": 32,
-      "reason": ""
-    },
-    {
-      "name": "Shah Rukh Khan",
-      "buzz": 32,
-      "reason": "His film King, directed by Siddharth Anand, is in cinemas"
+      "buzz": 60,
+      "reason": "Scored 41 points in the Spurs' 93-91 Christmas Day win over the Knicks"
     },
     {
       "name": "LeBron James",
-      "buzz": 32,
-      "reason": "Played in a record 21st NBA Christmas Day game against the Lakers"
+      "buzz": 60,
+      "reason": "Posted 24 points and 12 rebounds in his Christmas Day game return"
     },
     {
-      "name": "Jin (singer)",
-      "buzz": 30,
-      "reason": "Featured in the Run BTS 2.0 São Paulo Christmas episode"
+      "name": "Lionel Messi",
+      "buzz": 59,
+      "reason": "Featured in Christmas X debate over career La Liga goal records"
     },
     {
-      "name": "Volodymyr Zelenskyy",
-      "buzz": 29,
+      "name": "Bola Tinubu",
+      "buzz": 58,
+      "reason": "Shared Christmas greetings in Nigeria as online focus turned to the 2027 election"
+    },
+    {
+      "name": "Cristiano Ronaldo",
+      "buzz": 56,
+      "reason": "Trending in football discussion as he nears 1,000 career goals"
+    },
+    {
+      "name": "Elon Musk",
+      "buzz": 53,
+      "reason": "SpaceX caught both Starship Flight 16 stages on 21 December"
+    },
+    {
+      "name": "Javier Milei",
+      "buzz": 53,
+      "reason": "Gave a two-hour streamed interview from the Casa Rosada on 23 December"
+    },
+    {
+      "name": "Josh Allen",
+      "buzz": 51,
+      "reason": "Threw a late 46-yard touchdown pass as the Bills beat the Broncos 24-20 on Christmas"
+    },
+    {
+      "name": "Jisoo",
+      "buzz": 50,
+      "reason": "Announced debut solo album blur for April 2027 and appeared at 2026 SBS Gayo Daejeon"
+    },
+    {
+      "name": "Shah Rukh Khan",
+      "buzz": 49,
+      "reason": "His film King, directed by Siddharth Anand, is in cinemas"
+    },
+    {
+      "name": "Benjamin Netanyahu",
+      "buzz": 45,
       "reason": ""
     },
     {
-      "name": "J-Hope",
-      "buzz": 29,
-      "reason": "Featured in the Run BTS 2.0 São Paulo Christmas episode"
-    },
-    {
-      "name": "Rahul Gandhi",
-      "buzz": 29,
+      "name": "Narendra Modi",
+      "buzz": 44,
       "reason": ""
     },
     {
-      "name": "Jake Paul",
-      "buzz": 28,
-      "reason": "Fought Cédric Doumbé in a cruiserweight boxing bout in Dubai"
+      "name": "Jimin",
+      "buzz": 43,
+      "reason": "Featured in BTS tour clips and Run BTS Christmas episode discussions"
+    },
+    {
+      "name": "J. K. Rowling",
+      "buzz": 43,
+      "reason": "Shared Christmas posts about the new Harry Potter series"
+    },
+    {
+      "name": "Jung Kook",
+      "buzz": 42,
+      "reason": "Featured in the Run BTS 2.0 São Paulo Christmas episode"
     },
     {
       "name": "Davido",
+      "buzz": 39,
+      "reason": ""
+    },
+    {
+      "name": "Wizkid",
+      "buzz": 38,
+      "reason": ""
+    },
+    {
+      "name": "Peter Obi",
+      "buzz": 36,
+      "reason": "Trending in Nigerian online discussion looking ahead to the 2027 election"
+    },
+    {
+      "name": "Volodymyr Zelenskyy",
+      "buzz": 35,
+      "reason": "Signed a law regulating cryptocurrencies in Ukraine"
+    },
+    {
+      "name": "V (singer)",
+      "buzz": 34,
+      "reason": "Featured in the Run BTS 2.0 São Paulo Christmas episode"
+    },
+    {
+      "name": "Jordan Love",
+      "buzz": 33,
+      "reason": "Played for the Packers in their 21-19 Christmas Day loss to the Bears"
+    },
+    {
+      "name": "Christophe Lemaire",
+      "buzz": 33,
+      "reason": "Won the Grade 1 Hopeful Stakes riding Star Spot on 26 December"
+    },
+    {
+      "name": "Kylian Mbappé",
+      "buzz": 30,
+      "reason": "Included in end-of-year 2026 football team-of-the-year discussions"
+    },
+    {
+      "name": "Zaire Franklin",
+      "buzz": 29,
+      "reason": ""
+    },
+    {
+      "name": "Emmanuel Macron",
       "buzz": 27,
       "reason": ""
     },
     {
-      "name": "J. K. Rowling",
-      "buzz": 26,
-      "reason": "Harry Potter trended globally during Christmas Day broadcasts"
+      "name": "Suga",
+      "buzz": 27,
+      "reason": "Trending in BTS holiday discussions on X"
     },
     {
-      "name": "Benjamin Netanyahu",
-      "buzz": 26,
+      "name": "Recep Tayyip Erdoğan",
+      "buzz": 27,
       "reason": ""
     },
     {
-      "name": "Cédric Doumbé",
-      "buzz": 25,
-      "reason": "Defeated Jake Paul by sixth-round knockout in Dubai"
+      "name": "Jake Paul",
+      "buzz": 26,
+      "reason": "Lost to Cédric Doumbé by sixth-round knockout"
     },
     {
-      "name": "Shinjirō Koizumi",
-      "buzz": 24,
-      "reason": "Retained as Japan's defense minister"
+      "name": "Becky Armstrong",
+      "buzz": 26,
+      "reason": "Co-hosted the Merry Little Moments with FreenBecky fan event in Bangkok"
     },
     {
-      "name": "Zaire Franklin",
-      "buzz": 24,
-      "reason": "Played in the Packers vs Bears NFL Christmas Day game"
+      "name": "Freen Sarocha",
+      "buzz": 26,
+      "reason": "Co-hosted the Merry Little Moments with FreenBecky fan event in Bangkok"
     },
     {
-      "name": "Narendra Modi",
+      "name": "RM (musician)",
       "buzz": 23,
-      "reason": "Scheduled to chair a national conference in Delhi on 26–27 December"
+      "reason": "Trending in BTS holiday and social media updates on X"
     },
     {
-      "name": "Emmanuel Macron",
+      "name": "Robert Downey Jr.",
+      "buzz": 23,
+      "reason": "Stars as Doctor Doom in Avengers: Doomsday"
+    },
+    {
+      "name": "Cédric Doumbé",
+      "buzz": 22,
+      "reason": "Knocked out Jake Paul in the sixth round"
+    },
+    {
+      "name": "Neymar",
       "buzz": 22,
       "reason": ""
     },
     {
       "name": "Caleb Williams",
-      "buzz": 22,
-      "reason": "Led the Bears to a 21-19 Christmas Day win over the Packers"
-    },
-    {
-      "name": "Jang Won-young",
-      "buzz": 22,
-      "reason": ""
-    },
-    {
-      "name": "Bang Chan",
       "buzz": 21,
+      "reason": "Led the Bears past the Packers 21-19 on Christmas to clinch a playoff spot"
+    },
+    {
+      "name": "Mohamed Salah",
+      "buzz": 19,
       "reason": ""
     },
     {
-      "name": "Recep Tayyip Erdoğan",
-      "buzz": 21,
+      "name": "Taylor Swift",
+      "buzz": 17,
+      "reason": "Topped Spotify's daily artists chart for 897 days"
+    },
+    {
+      "name": "Rahul Gandhi",
+      "buzz": 17,
       "reason": ""
     },
     {
-      "name": "Kim Junsu",
-      "buzz": 20,
-      "reason": "Fans marked his 23rd debut anniversary on X"
+      "name": "J-Hope",
+      "buzz": 17,
+      "reason": "Trending in BTS holiday discussions on X"
     },
     {
-      "name": "Jordan Love",
-      "buzz": 20,
-      "reason": "Started for the Packers against the Bears on NFL Christmas Day"
-    },
-    {
-      "name": "Phuwin Tangsakyuen",
-      "buzz": 20,
+      "name": "Shinjirō Koizumi",
+      "buzz": 17,
       "reason": ""
     },
     {
-      "name": "Kyle Monangai",
-      "buzz": 20,
+      "name": "Erling Haaland",
+      "buzz": 16,
       "reason": ""
     },
     {
-      "name": "Eden Hazard",
-      "buzz": 18,
-      "reason": "Appeared on The Bridge podcast discussing his playing career"
+      "name": "Kaká",
+      "buzz": 14,
+      "reason": "Appeared with BTS in Run BTS 2.0 in São Paulo, released on Christmas Day"
     },
     {
       "name": "Gadi Eisenkot",
-      "buzz": 17,
-      "reason": "Discussed U.S. talks after taking office as Israel's prime minister earlier this month"
+      "buzz": 13,
+      "reason": "Updated the public on U.S. talks following meetings in Mar-a-Lago"
     },
     {
-      "name": "Tiwa Savage",
-      "buzz": 17,
+      "name": "Nikola Jokić",
+      "buzz": 13,
+      "reason": "Recorded his 205th career triple-double in the Nuggets' 116-108 Christmas win over the Warriors"
+    },
+    {
+      "name": "Jin (singer)",
+      "buzz": 13,
+      "reason": "Trending in BTS holiday discussions on X"
+    },
+    {
+      "name": "Luiz Inácio Lula da Silva",
+      "buzz": 12,
       "reason": ""
     }
   ],
