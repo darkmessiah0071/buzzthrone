@@ -1,256 +1,251 @@
 {
   "version": 1,
-  "updated": "2026-12-27T10:58:50Z",
+  "updated": "2026-12-27T19:55:52Z",
   "people": [
     {
       "name": "Donald Trump",
       "buzz": 100,
-      "reason": "Cuba tops X trends with over a million posts amid reported US military activity near the island"
+      "reason": "Cuba tops X trends amid debate over possible US military action on the island"
     },
     {
-      "name": "Salman Khan",
-      "buzz": 95,
-      "reason": "Unveiled his look in Vamshi Paidipally's action film Monster on his 61st birthday"
+      "name": "Marcus Rashford",
+      "buzz": 98,
+      "reason": "Scored his first Manchester United goal since December 2024 in a 2-0 win over Nottingham Forest"
+    },
+    {
+      "name": "João Pedro (footballer, born 2001)",
+      "buzz": 96,
+      "reason": "Scored a hat-trick as Chelsea beat Coventry City 3-1 in the Premier League"
     },
     {
       "name": "Frank Ocean",
-      "buzz": 93,
-      "reason": "Top worldwide trend after sharing a new song snippet on Instagram"
+      "buzz": 94,
+      "reason": "Among X's top worldwide trends with more than 100,000 posts"
+    },
+    {
+      "name": "Salman Khan",
+      "buzz": 92,
+      "reason": "Released a first-look promo for his action film Monster on his 61st birthday"
     },
     {
       "name": "Virat Kohli",
       "buzz": 90,
-      "reason": "Trending worldwide; leads all batters with 14 ODI centuries this decade"
-    },
-    {
-      "name": "Miguel Díaz-Canel",
-      "buzz": 86,
-      "reason": "Cuba remains a top X trend amid tensions with the United States"
-    },
-    {
-      "name": "J. K. Rowling",
-      "buzz": 84,
-      "reason": "Trending as HBO's Harry Potter series drew 2.7 million UK viewers on Christmas Day"
-    },
-    {
-      "name": "Gianluigi Donnarumma",
-      "buzz": 82,
-      "reason": "Discussed in UK and Brazil after errors in Manchester City's recent Premier League games"
-    },
-    {
-      "name": "Shah Rukh Khan",
-      "buzz": 80,
-      "reason": "Trending in India as his film King continues its theatrical run"
-    },
-    {
-      "name": "Kirk Cousins",
-      "buzz": 78,
-      "reason": "Threw a late goal-line interception as the Commanders beat the Vikings 17-10"
-    },
-    {
-      "name": "Jayden Daniels",
-      "buzz": 76,
-      "reason": "Threw a 22-yard touchdown as the Commanders came back to beat the Vikings 17-10"
-    },
-    {
-      "name": "Alexander Isak",
-      "buzz": 74,
-      "reason": "Started Liverpool's 1-1 Boxing Day draw at Hull City"
-    },
-    {
-      "name": "Cooper Flagg",
-      "buzz": 72,
-      "reason": "Scored 41 points with 15 assists, the youngest player in NBA history to do so"
+      "reason": "Leads all batters for ODI centuries this decade with 14"
     },
     {
       "name": "Sheikh Hasina",
-      "buzz": 70,
-      "reason": "Her party announced a planned return to Bangladesh via Benapole port on 28 December"
+      "buzz": 88,
+      "reason": "Her Awami League party says she plans to return to Bangladesh by land on 28 December"
     },
     {
-      "name": "Narendra Modi",
-      "buzz": 68,
-      "reason": "Delivered the 141st Mann Ki Baat episode, the last of 2026"
+      "name": "Will Howard (American football)",
+      "buzz": 86,
+      "reason": "Made his first NFL start at quarterback for the Pittsburgh Steelers against the Carolina Panthers"
     },
     {
-      "name": "Emma Watson",
-      "buzz": 66,
-      "reason": "Completed a master's degree in creative writing at the University of Oxford"
+      "name": "Youri Tielemans",
+      "buzz": 84,
+      "reason": "Scored the opener as Manchester United beat Nottingham Forest 2-0"
     },
     {
-      "name": "Alexis Mac Allister",
+      "name": "Mikel Merino",
+      "buzz": 82,
+      "reason": "Trending as Premier League leaders Arsenal play Crystal Palace at Selhurst Park"
+    },
+    {
+      "name": "Mason Mount",
+      "buzz": 80,
+      "reason": "Started in attack as Manchester United beat Nottingham Forest 2-0"
+    },
+    {
+      "name": "Karan Veer Mehra",
+      "buzz": 78,
+      "reason": "Fans marked his birthday with a top trend in India"
+    },
+    {
+      "name": "Aaron Glenn",
+      "buzz": 76,
+      "reason": "Trending in the US as his New York Jets play on Sunday"
+    },
+    {
+      "name": "Bruno Fernandes",
+      "buzz": 73,
+      "reason": "Involved in the corner routine for Manchester United's opener in a 2-0 win over Nottingham Forest"
+    },
+    {
+      "name": "Mauricio Pochettino",
+      "buzz": 71,
+      "reason": "His Manchester United side beat Nottingham Forest 2-0 in the Premier League"
+    },
+    {
+      "name": "Xabi Alonso",
+      "buzz": 69,
+      "reason": "Managed Chelsea to a 3-1 Premier League win at Coventry City"
+    },
+    {
+      "name": "Cole Palmer",
+      "buzz": 67,
+      "reason": "Set up one of João Pedro's goals in Chelsea's 3-1 win at Coventry City"
+    },
+    {
+      "name": "Morgan Rogers",
+      "buzz": 65,
+      "reason": "Set up one of João Pedro's goals in Chelsea's 3-1 win at Coventry City"
+    },
+    {
+      "name": "Mikel Arteta",
       "buzz": 63,
-      "reason": "Headed Liverpool's opener in their 1-1 Boxing Day draw at Hull City"
+      "reason": "His Arsenal side, top of the Premier League, visit Crystal Palace on Sunday evening"
     },
     {
-      "name": "Jérémy Doku",
+      "name": "Gary Neville",
       "buzz": 61,
-      "reason": "Trending in UK football discussions after Manchester City's win over Newcastle"
+      "reason": "Discussed Marcus Rashford's Manchester United future as a pundit"
     },
     {
-      "name": "Gautam Adani",
-      "buzz": 60,
-      "reason": "Adani Group led India's 2026 stock market gains with a Rs 1.4 lakh crore rise"
+      "name": "Bryan Mbeumo",
+      "buzz": 59,
+      "reason": "Started in attack as Manchester United beat Nottingham Forest 2-0"
     },
     {
-      "name": "David Moyes",
-      "buzz": 58,
-      "reason": "Trending in UK football discussions over Everton's January transfer plans"
+      "name": "Senne Lammens",
+      "buzz": 57,
+      "reason": "Kept a clean sheet as Manchester United beat Nottingham Forest 2-0"
     },
     {
-      "name": "Seyi Makinde",
+      "name": "Patrick Dorgu",
       "buzz": 55,
-      "reason": "Marked his 59th birthday at an Oyo State agribusiness centre"
+      "reason": "Played in Manchester United's 2-0 Premier League win over Nottingham Forest"
     },
     {
-      "name": "Harry Brook",
+      "name": "Diogo Dalot",
       "buzz": 53,
-      "reason": "Trending during England's Test match against South Africa at Centurion"
+      "reason": "Played in Manchester United's 2-0 Premier League win over Nottingham Forest"
     },
     {
-      "name": "Steve Bannon",
+      "name": "William Saliba",
       "buzz": 51,
-      "reason": "Cautioned against US military action in Cuba on his WarRoom X account"
+      "reason": "Trending as Arsenal play Crystal Palace in the Premier League"
     },
     {
-      "name": "Remi Tinubu",
-      "buzz": 50,
-      "reason": "Addressed a South-West APC women's campaign event in Ibadan"
+      "name": "Oliver Glasner",
+      "buzz": 49,
+      "reason": "His Crystal Palace side host Premier League leaders Arsenal at Selhurst Park"
     },
     {
-      "name": "Kevin O'Connell",
-      "buzz": 48,
-      "reason": "Trending in the US after the Vikings' 17-10 home loss to the Commanders"
-    },
-    {
-      "name": "Mirco Demuro",
+      "name": "Jisoo",
       "buzz": 47,
-      "reason": "Trending in Japan on Arima Kinen race day"
+      "reason": "Co-hosted and performed at the 30th-anniversary SBS Gayo Daejeon"
     },
     {
-      "name": "Justin Jefferson",
-      "buzz": 46,
-      "reason": "Trending in the US after the Vikings' 17-10 home loss to the Commanders"
-    },
-    {
-      "name": "MS Dhoni",
+      "name": "Kobbie Mainoo",
       "buzz": 45,
-      "reason": "Trending in Indian cricket discussions on X"
-    },
-    {
-      "name": "Brian Flores",
-      "buzz": 44,
-      "reason": "Trending in the US after the Vikings' 17-10 home loss to the Commanders"
-    },
-    {
-      "name": "Frank Lampard",
-      "buzz": 43,
-      "reason": "Trending as his Coventry City side host Chelsea"
-    },
-    {
-      "name": "Allu Arjun",
-      "buzz": 42,
-      "reason": "Trending in Indian film discussions on X"
-    },
-    {
-      "name": "George Clooney",
-      "buzz": 41,
-      "reason": ""
-    },
-    {
-      "name": "Jamie Smith (cricketer)",
-      "buzz": 40,
-      "reason": "Trending during England's Test match against South Africa at Centurion"
-    },
-    {
-      "name": "Marcus Rashford",
-      "buzz": 39,
-      "reason": "Trending in Nigerian football discussions on X"
-    },
-    {
-      "name": "Bill Kristol",
-      "buzz": 38,
-      "reason": "Posted that US military action against Cuba would lack strategic value"
-    },
-    {
-      "name": "Enzo Maresca",
-      "buzz": 37,
-      "reason": "Trending ahead of Chelsea's Premier League match at Coventry City"
-    },
-    {
-      "name": "Dane Paterson",
-      "buzz": 36,
-      "reason": "Took an early wicket for South Africa against England at Centurion"
-    },
-    {
-      "name": "Jeremie Frimpong",
-      "buzz": 35,
-      "reason": "Started for Liverpool in their 1-1 Boxing Day draw at Hull City"
-    },
-    {
-      "name": "Federico Chiesa",
-      "buzz": 34,
-      "reason": "Came off the bench in Liverpool's 1-1 Boxing Day draw at Hull City"
-    },
-    {
-      "name": "Sone Aluko",
-      "buzz": 33,
-      "reason": "Became the first Nigerian to manage a Premier League side in Ipswich's 0-0 draw"
-    },
-    {
-      "name": "Paulo Gonet",
-      "buzz": 32,
-      "reason": "Trending in Brazilian politics discussions on X"
-    },
-    {
-      "name": "Ha Sung-woon",
-      "buzz": 31,
-      "reason": "Trending in South Korea among fans on X"
-    },
-    {
-      "name": "Marco Rubio",
-      "buzz": 30,
-      "reason": "Referenced in coverage of US-Cuba tensions"
-    },
-    {
-      "name": "Jung Kook",
-      "buzz": 29,
-      "reason": "Trending as BTS continue their three-night Jakarta concert run"
-    },
-    {
-      "name": "Mike Waltz",
-      "buzz": 28,
-      "reason": "Referenced in coverage of US-Cuba tensions as US Ambassador to the UN"
-    },
-    {
-      "name": "Ángel Di María",
-      "buzz": 27,
-      "reason": "Fans compared his big-match goals with those of Vinícius Júnior"
+      "reason": "Trending as Manchester United beat Nottingham Forest 2-0"
     },
     {
       "name": "Doja Cat",
-      "buzz": 25,
-      "reason": "Shared Christmas photos on Instagram"
+      "buzz": 43,
+      "reason": "Released her GIRLJUNK mixtape of previously unreleased songs on 26 December"
     },
     {
-      "name": "Prabhu Deva",
-      "buzz": 23,
-      "reason": "Stars in Christmas release Moonwalk, reuniting with A. R. Rahman after 30 years"
+      "name": "Noussair Mazraoui",
+      "buzz": 41,
+      "reason": "Started at right-back in Manchester United's 2-0 win over Nottingham Forest"
+    },
+    {
+      "name": "Elon Musk",
+      "buzz": 39,
+      "reason": ""
+    },
+    {
+      "name": "Volodymyr Zelenskyy",
+      "buzz": 37,
+      "reason": "Spoke publicly about US-led peace talks with Russia"
+    },
+    {
+      "name": "Gadi Eisenkot",
+      "buzz": 35,
+      "reason": "Named former IDF spokesperson Daniel Hagari as Israel's national spokesperson"
+    },
+    {
+      "name": "Erling Haaland",
+      "buzz": 33,
+      "reason": "Scored as Manchester City won 2-1 at Newcastle United on Boxing Day"
+    },
+    {
+      "name": "Jérémy Doku",
+      "buzz": 31,
+      "reason": "Scored the winner as Manchester City beat Newcastle United 2-1 on Boxing Day"
+    },
+    {
+      "name": "James Maddison",
+      "buzz": 29,
+      "reason": "Scored the only goal as Tottenham Hotspur beat Bournemouth 1-0 on Boxing Day"
+    },
+    {
+      "name": "Danny Welbeck",
+      "buzz": 27,
+      "reason": "Came on as a substitute in Chelsea's 3-1 win at Coventry City"
+    },
+    {
+      "name": "Malo Gusto",
+      "buzz": 24,
+      "reason": "Set up João Pedro's opener in Chelsea's 3-1 win at Coventry City"
+    },
+    {
+      "name": "David Lammy",
+      "buzz": 22,
+      "reason": "Answered radio callers' questions on Labour's energy bill pledge"
     },
     {
       "name": "Cristiano Ronaldo",
-      "buzz": 21,
-      "reason": "Trending in Nigerian football discussions on X"
+      "buzz": 20,
+      "reason": "In Kuwait with Al-Nassr for the Saudi Super Cup"
     },
     {
-      "name": "Fátima Bezerra",
-      "buzz": 19,
-      "reason": "Trending in Brazilian politics discussions on X"
+      "name": "Steve Bannon",
+      "buzz": 18,
+      "reason": "Cautioned supporters against backing US military action in Cuba"
     },
     {
-      "name": "Adekunle Gold",
-      "buzz": 17,
-      "reason": "Trending in Nigerian music discussions on X"
+      "name": "Qazi Touqeer",
+      "buzz": 16,
+      "reason": ""
+    },
+    {
+      "name": "Miguel Díaz-Canel",
+      "buzz": 14,
+      "reason": ""
+    },
+    {
+      "name": "Jamie Carragher",
+      "buzz": 12,
+      "reason": "Appeared in a Sky Sports interview series with Mikel Arteta"
+    },
+    {
+      "name": "Jair Renan Bolsonaro",
+      "buzz": 10,
+      "reason": ""
+    },
+    {
+      "name": "Nikolas Ferreira",
+      "buzz": 8,
+      "reason": ""
+    },
+    {
+      "name": "Dasun Shanaka",
+      "buzz": 6,
+      "reason": ""
+    },
+    {
+      "name": "Shivam Dube",
+      "buzz": 4,
+      "reason": ""
+    },
+    {
+      "name": "Mohammed Siraj",
+      "buzz": 2,
+      "reason": ""
     }
   ],
   "hide": []
