@@ -1,221 +1,246 @@
 {
   "version": 1,
-  "updated": "2026-12-28T14:20:00Z",
+  "updated": "2026-12-28T23:03:13Z",
   "people": [
     {
       "name": "Donald Trump",
       "buzz": 100,
-      "reason": "Announced US strikes on Cuban military sites in Havana as Cuba tops X trends worldwide"
+      "reason": "Ordered US strikes on Cuban military sites in Havana as Cuba tops X trends worldwide"
     },
     {
       "name": "Miguel Díaz-Canel",
-      "buzz": 96,
-      "reason": "Cuba's president rejected US claims about a Cuban drone and missile programme"
+      "buzz": 95,
+      "reason": "Cuba's president is at the centre of coverage after US strikes on military sites in Havana"
     },
     {
-      "name": "Raúl Castro",
+      "name": "Marco Rubio",
       "buzz": 92,
       "reason": "Trending in the US and UK as tensions between the US and Cuba escalate"
     },
     {
-      "name": "Marco Rubio",
+      "name": "Raúl Castro",
       "buzz": 89,
-      "reason": "Trending in the UK as tensions between the US and Cuba escalate"
+      "reason": "Trending in the US and UK as tensions between the US and Cuba escalate"
+    },
+    {
+      "name": "Cristiano Ronaldo",
+      "buzz": 86,
+      "reason": "Received The Greatest award at the 2026 Globe Soccer Awards in Dubai"
     },
     {
       "name": "Sheikh Hasina",
-      "buzz": 86,
-      "reason": "Attempted to return to Bangladesh from India after two years in exile"
+      "buzz": 83,
+      "reason": "Turned back at the India–Bangladesh border while attempting to return from exile"
     },
     {
-      "name": "Emmanuel Macron",
-      "buzz": 83,
-      "reason": "Among the top trends on X in the US and UK"
+      "name": "Jaxon Smith-Njigba",
+      "buzz": 80,
+      "reason": "Had a 121-yard game as the Seahawks moved to 10–5, adding to talk of an MVP case"
     },
     {
       "name": "Javier Milei",
-      "buzz": 80,
-      "reason": "Posted about Cuba and pledged Argentina's support to the Cuban people"
-    },
-    {
-      "name": "Roger Waters",
       "buzz": 77,
-      "reason": "Released a 13-minute Christmas video message about Cuba"
+      "reason": "Argentina's president backed the US airstrikes on Cuba"
     },
     {
-      "name": "Kai Havertz",
+      "name": "Emmanuel Macron",
       "buzz": 74,
-      "reason": "Scored as Premier League leaders Arsenal drew 1-1 at Crystal Palace"
+      "reason": "Trending in the US and UK"
     },
     {
-      "name": "William Saliba",
-      "buzz": 72,
-      "reason": "Returned to the Arsenal defence in a 1-1 draw at Crystal Palace"
+      "name": "Lamine Yamal",
+      "buzz": 71,
+      "reason": "Among the Barcelona players featured at the 2026 Globe Soccer Awards in Dubai"
     },
     {
-      "name": "Mikel Arteta",
-      "buzz": 70,
-      "reason": "His Arsenal side drew 1-1 with Crystal Palace at Selhurst Park"
-    },
-    {
-      "name": "Oliver Glasner",
+      "name": "Gary Anderson (darts player)",
       "buzz": 68,
-      "reason": "His Crystal Palace side drew 1-1 with Premier League leaders Arsenal"
+      "reason": "Beat Justin Hood 4–1 at the PDC World Darts Championship at Alexandra Palace"
     },
     {
-      "name": "Shah Rukh Khan",
+      "name": "Ross Smith (darts player)",
       "buzz": 66,
-      "reason": "Stars in King, directed by Siddharth Anand, in cinemas since 24 December"
+      "reason": "Reached his first World Darts Championship last 16 with a 4–1 win"
     },
     {
-      "name": "Abhishek Bachchan",
+      "name": "Daryl Gurney",
       "buzz": 64,
-      "reason": "Plays the villain in King, in cinemas since 24 December"
+      "reason": "Trending in the UK during the PDC World Darts Championship"
     },
     {
-      "name": "Marcus Rashford",
+      "name": "Gian van Veen",
       "buzz": 62,
-      "reason": "Scored in Manchester United's 2-0 win over Nottingham Forest"
+      "reason": "Trending in the UK during the PDC World Darts Championship"
     },
     {
-      "name": "João Pedro (footballer, born 2001)",
+      "name": "Martin Schindler",
       "buzz": 60,
-      "reason": "Scored a hat-trick as Chelsea beat Coventry City 3-1 in the Premier League"
+      "reason": "Hit a nine-dart finish at the PDC World Darts Championship"
     },
     {
-      "name": "Thomas Massie",
+      "name": "Luke Humphries",
       "buzz": 58,
-      "reason": "Called for a review of the Justice Department's handling of the Epstein files"
+      "reason": "Trending in the UK during the PDC World Darts Championship"
     },
     {
-      "name": "David Bedingham",
+      "name": "Luke Littler",
       "buzz": 56,
-      "reason": "Scored 182 for South Africa in the Test against England"
+      "reason": "Trending in the UK during the PDC World Darts Championship"
     },
     {
-      "name": "Frank Ocean",
+      "name": "Alan Soutar",
       "buzz": 54,
-      "reason": "Shared an untitled acoustic Christmas song on 27 December"
+      "reason": "Reached the last 16 of the World Darts Championship"
     },
     {
-      "name": "Ranveer Singh",
+      "name": "Didier Drogba",
       "buzz": 52,
-      "reason": "His spy thriller Dhurandhar drew praise from director Ram Gopal Varma"
+      "reason": "Received a career award at the 2026 Globe Soccer Awards in Dubai"
     },
     {
-      "name": "Akshay Kumar",
+      "name": "David Raya",
       "buzz": 50,
-      "reason": "The song Satya Hai from Golmaal 5 was released on Christmas Day"
+      "reason": "Named best goalkeeper at the 2026 Globe Soccer Awards"
     },
     {
-      "name": "Ajay Devgn",
+      "name": "Olamide",
       "buzz": 48,
-      "reason": "Unveiled a teaser for his action film Chauhaan"
+      "reason": "Handed out food and gifts at a community health event in Lagos"
     },
     {
-      "name": "Jamie Raskin",
+      "name": "Pramila Jayapal",
       "buzz": 46,
-      "reason": ""
+      "reason": "Met Cuban President Miguel Díaz-Canel in Havana"
     },
     {
-      "name": "Jayson Tatum",
+      "name": "Anita Anand",
       "buzz": 44,
-      "reason": "Leads early NBA Clutch Player of the Year odds during the Celtics' winning streak"
+      "reason": "Canada's foreign minister called for diplomacy amid US–Cuba tensions"
     },
     {
-      "name": "Lando Norris",
+      "name": "Ro Khanna",
+      "buzz": 42,
+      "reason": "Trending in the US"
+    },
+    {
+      "name": "Chuck Schumer",
       "buzz": 40,
-      "reason": "Watched the New York Knicks courtside"
+      "reason": "Trending in the US"
     },
     {
-      "name": "Jung Kook",
+      "name": "Jared Kushner",
       "buzz": 38,
-      "reason": "Love Is Blind, his collaboration with Code Kunst, won on SHOW K-POP"
+      "reason": ""
     },
     {
-      "name": "Suga",
+      "name": "Stephen Miller",
       "buzz": 36,
-      "reason": "His song Haegeum passed 900 million Spotify streams"
+      "reason": ""
     },
     {
-      "name": "J-Hope",
+      "name": "Julián Quiñones",
       "buzz": 34,
-      "reason": "Performed as BTS played three nights at Gelora Bung Karno Stadium in Jakarta"
+      "reason": ""
     },
     {
-      "name": "Kıvanç Tatlıtuğ",
+      "name": "Wout van Aert",
       "buzz": 32,
-      "reason": "Appears on the first Turkish cover of The Hollywood Reporter"
+      "reason": "Won the cyclo-cross World Cup round in Namur, his first win in 721 days"
     },
     {
-      "name": "Toyin Abraham",
+      "name": "Alexander Isak",
       "buzz": 30,
-      "reason": "Wrote, directed and stars in the Nollywood holiday film Bestie"
+      "reason": "An open-goal miss against Hull City was widely shared"
     },
     {
-      "name": "Junichi Okada",
+      "name": "Lady Gaga",
       "buzz": 28,
-      "reason": "Hosted Nippon TV's 2026 annual music awards show"
+      "reason": "The Fame reached 500 weeks on the Billboard 200 chart"
     },
     {
-      "name": "Yuta Kishi",
+      "name": "Ashe (singer)",
       "buzz": 26,
-      "reason": "Produced Number_i's single A.T.W., released on 21 December"
+      "reason": "Stop the Wedding! returned to number one on Spotify's global chart"
     },
     {
-      "name": "Erika Sawajiri",
+      "name": "Nathan Fielder",
       "buzz": 24,
-      "reason": ""
+      "reason": "His Elizabeth Holmes documentary is drawing awards buzz"
     },
     {
-      "name": "Mark Carney",
+      "name": "Lil Wayne",
       "buzz": 22,
-      "reason": "Said Canada is stronger than at the start of 2026"
+      "reason": "Hosted Skip Bayless for a Christmas conversation in the Hollywood Hills"
     },
     {
-      "name": "Todd Blanche",
+      "name": "Skip Bayless",
       "buzz": 20,
-      "reason": "Urged incoming House Democrats to keep investigations within oversight limits"
+      "reason": "Joined Lil Wayne for a Christmas conversation in the Hollywood Hills"
     },
     {
-      "name": "Emily Thornberry",
+      "name": "Jeremy Corbyn",
       "buzz": 18,
-      "reason": ""
+      "reason": "Trending in the UK"
     },
     {
-      "name": "Amad Diallo",
+      "name": "Kemi Badenoch",
       "buzz": 16,
       "reason": ""
     },
     {
-      "name": "Harry Cobden",
+      "name": "Tony Robinson",
+      "buzz": 15,
+      "reason": "Joined the cast of EastEnders"
+    },
+    {
+      "name": "Ethel Cain",
       "buzz": 14,
       "reason": ""
     },
     {
-      "name": "Elon Musk",
+      "name": "Jahmyr Gibbs",
+      "buzz": 13,
+      "reason": "Trending in the US"
+    },
+    {
+      "name": "Malik Nabers",
       "buzz": 12,
-      "reason": ""
+      "reason": "Trending in the US"
     },
     {
-      "name": "Cristiano Ronaldo",
+      "name": "Linus Torvalds",
+      "buzz": 11,
+      "reason": "Turned 57 as developers shared tributes"
+    },
+    {
+      "name": "Hayley Williams",
       "buzz": 10,
-      "reason": ""
+      "reason": "Fans marked her 38th birthday with career tributes"
     },
     {
-      "name": "Om Birla",
+      "name": "Gracie Abrams",
       "buzz": 8,
-      "reason": ""
+      "reason": "Shared new photoshoot images with fans"
     },
     {
-      "name": "Gautam Adani",
+      "name": "Bright Vachirawit",
       "buzz": 6,
+      "reason": "Celebrated his 29th birthday with fans, new music and charity"
+    },
+    {
+      "name": "Seungkwan",
+      "buzz": 5,
+      "reason": "Shared new photos on Instagram"
+    },
+    {
+      "name": "Kenny Mayne",
+      "buzz": 4,
       "reason": ""
     },
     {
-      "name": "Robinson Canó",
-      "buzz": 4,
-      "reason": "Homered in the Dominican Winter League round-robin opener"
+      "name": "Bill Simmons",
+      "buzz": 2,
+      "reason": ""
     }
   ],
   "hide": []
