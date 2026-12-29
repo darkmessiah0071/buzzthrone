@@ -1,221 +1,221 @@
 {
   "version": 1,
-  "updated": "2026-12-28T23:03:13Z",
+  "updated": "2026-12-29T07:58:12Z",
   "people": [
     {
       "name": "Donald Trump",
       "buzz": 100,
-      "reason": "Ordered US strikes on Cuban military sites in Havana as Cuba tops X trends worldwide"
+      "reason": "Ordered US strikes on a naval facility in Havana's port targeting Cuba's drone and missile programmes"
     },
     {
       "name": "Miguel Díaz-Canel",
-      "buzz": 95,
-      "reason": "Cuba's president is at the centre of coverage after US strikes on military sites in Havana"
+      "buzz": 98,
+      "reason": "Cuba's president is at the centre of coverage after US strikes on Havana's port"
     },
     {
       "name": "Marco Rubio",
-      "buzz": 92,
+      "buzz": 96,
       "reason": "Trending in the US and UK as tensions between the US and Cuba escalate"
     },
     {
       "name": "Raúl Castro",
+      "buzz": 94,
+      "reason": "Trending in the UK as tensions between the US and Cuba escalate"
+    },
+    {
+      "name": "Pete Hegseth",
+      "buzz": 91,
+      "reason": "In coverage of the US strikes on Cuban military sites in Havana"
+    },
+    {
+      "name": "Jahmyr Gibbs",
       "buzz": 89,
-      "reason": "Trending in the US and UK as tensions between the US and Cuba escalate"
-    },
-    {
-      "name": "Cristiano Ronaldo",
-      "buzz": 86,
-      "reason": "Received The Greatest award at the 2026 Globe Soccer Awards in Dubai"
-    },
-    {
-      "name": "Sheikh Hasina",
-      "buzz": 83,
-      "reason": "Turned back at the India–Bangladesh border while attempting to return from exile"
-    },
-    {
-      "name": "Jaxon Smith-Njigba",
-      "buzz": 80,
-      "reason": "Had a 121-yard game as the Seahawks moved to 10–5, adding to talk of an MVP case"
-    },
-    {
-      "name": "Javier Milei",
-      "buzz": 77,
-      "reason": "Argentina's president backed the US airstrikes on Cuba"
-    },
-    {
-      "name": "Emmanuel Macron",
-      "buzz": 74,
-      "reason": "Trending in the US and UK"
-    },
-    {
-      "name": "Lamine Yamal",
-      "buzz": 71,
-      "reason": "Among the Barcelona players featured at the 2026 Globe Soccer Awards in Dubai"
-    },
-    {
-      "name": "Gary Anderson (darts player)",
-      "buzz": 68,
-      "reason": "Beat Justin Hood 4–1 at the PDC World Darts Championship at Alexandra Palace"
-    },
-    {
-      "name": "Ross Smith (darts player)",
-      "buzz": 66,
-      "reason": "Reached his first World Darts Championship last 16 with a 4–1 win"
+      "reason": "Scored both touchdowns as the Lions beat the Giants 17–10 on Monday Night Football"
     },
     {
       "name": "Daryl Gurney",
-      "buzz": 64,
-      "reason": "Trending in the UK during the PDC World Darts Championship"
+      "buzz": 87,
+      "reason": "Beat world number two Gian van Veen 4–3 at the PDC World Darts Championship"
+    },
+    {
+      "name": "Jared Goff",
+      "buzz": 85,
+      "reason": "Threw for 275 yards and a touchdown in the Lions' 17–10 win over the Giants"
+    },
+    {
+      "name": "Malik Nabers",
+      "buzz": 83,
+      "reason": "Trending in the US during the Giants' 17–10 loss to the Lions"
     },
     {
       "name": "Gian van Veen",
-      "buzz": 62,
-      "reason": "Trending in the UK during the PDC World Darts Championship"
+      "buzz": 81,
+      "reason": "Lost 4–3 to Daryl Gurney at the PDC World Darts Championship"
     },
     {
-      "name": "Martin Schindler",
-      "buzz": 60,
-      "reason": "Hit a nine-dart finish at the PDC World Darts Championship"
+      "name": "Kai Havertz",
+      "buzz": 79,
+      "reason": "Scored Arsenal's opener in a 1–1 draw at Crystal Palace"
     },
     {
-      "name": "Luke Humphries",
-      "buzz": 58,
-      "reason": "Trending in the UK during the PDC World Darts Championship"
+      "name": "Mikel Arteta",
+      "buzz": 77,
+      "reason": "Trending in the UK after Arsenal's 1–1 draw at Crystal Palace"
     },
     {
-      "name": "Luke Littler",
-      "buzz": 56,
-      "reason": "Trending in the UK during the PDC World Darts Championship"
+      "name": "Gary Anderson (darts player)",
+      "buzz": 74,
+      "reason": "Beat Justin Hood 4–1 with a 103 average to reach the World Darts Championship last 16"
     },
     {
       "name": "Alan Soutar",
-      "buzz": 54,
-      "reason": "Reached the last 16 of the World Darts Championship"
+      "buzz": 72,
+      "reason": "Beat Niko Springer 4–1 to reach the World Darts Championship last 16"
     },
     {
-      "name": "Didier Drogba",
-      "buzz": 52,
-      "reason": "Received a career award at the 2026 Globe Soccer Awards in Dubai"
+      "name": "Ross Smith (darts player)",
+      "buzz": 70,
+      "reason": "Reached his first World Darts Championship last 16 with a 4–1 win"
     },
     {
-      "name": "David Raya",
-      "buzz": 50,
-      "reason": "Named best goalkeeper at the 2026 Globe Soccer Awards"
+      "name": "Cristiano Ronaldo",
+      "buzz": 68,
+      "reason": "Received The Greatest award at the 2026 Globe Soccer Awards in Dubai"
+    },
+    {
+      "name": "Javier Milei",
+      "buzz": 66,
+      "reason": "Argentina's president backed the US strikes on Cuba"
     },
     {
       "name": "Olamide",
-      "buzz": 48,
-      "reason": "Handed out food and gifts at a community health event in Lagos"
+      "buzz": 64,
+      "reason": "Handed out food and gifts at a community health outreach event in Lagos"
     },
     {
-      "name": "Pramila Jayapal",
-      "buzz": 46,
-      "reason": "Met Cuban President Miguel Díaz-Canel in Havana"
+      "name": "Payton Pritchard",
+      "buzz": 62,
+      "reason": "Scored 28 points off the bench as the Celtics beat the Cavaliers for a 12th straight win"
     },
     {
-      "name": "Anita Anand",
-      "buzz": 44,
-      "reason": "Canada's foreign minister called for diplomacy amid US–Cuba tensions"
+      "name": "Jayson Tatum",
+      "buzz": 60,
+      "reason": "Played as the Celtics beat the Cavaliers 134–120 for a 12th straight win"
     },
     {
-      "name": "Ro Khanna",
+      "name": "James Harden",
+      "buzz": 57,
+      "reason": "Trending in the US during the Cavaliers' 134–120 loss to the Celtics"
+    },
+    {
+      "name": "Cam Skattebo",
+      "buzz": 55,
+      "reason": "Trending in the US during the Giants' loss to the Lions"
+    },
+    {
+      "name": "Brian Branch",
+      "buzz": 53,
+      "reason": "Forced a fumble early in the Lions' 17–10 win over the Giants"
+    },
+    {
+      "name": "Jim Harbaugh",
+      "buzz": 51,
+      "reason": "Trending in the US"
+    },
+    {
+      "name": "Doc Rivers",
+      "buzz": 49,
+      "reason": "Worked as an analyst on the national NBA telecast of Cavaliers v Celtics"
+    },
+    {
+      "name": "Austin Rivers",
+      "buzz": 47,
+      "reason": "Worked as an analyst on the national NBA telecast of Cavaliers v Celtics"
+    },
+    {
+      "name": "Jamal Murray",
+      "buzz": 45,
+      "reason": "Scored 38 points as the Nuggets beat the Pacers 125–102 in ABA throwback uniforms"
+    },
+    {
+      "name": "David Raya",
       "buzz": 42,
-      "reason": "Trending in the US"
+      "reason": "Named best goalkeeper at the 2026 Globe Soccer Awards"
     },
     {
-      "name": "Chuck Schumer",
+      "name": "Kyle Kuzma",
       "buzz": 40,
-      "reason": "Trending in the US"
+      "reason": "Trending after posting about the US strikes on Cuba"
     },
     {
-      "name": "Jared Kushner",
+      "name": "Thomas Massie",
       "buzz": 38,
       "reason": ""
     },
     {
-      "name": "Stephen Miller",
+      "name": "Lamine Yamal",
       "buzz": 36,
-      "reason": ""
+      "reason": "Among the Barcelona players featured at the 2026 Globe Soccer Awards in Dubai"
     },
     {
-      "name": "Julián Quiñones",
+      "name": "Pitbull (rapper)",
       "buzz": 34,
       "reason": ""
     },
     {
-      "name": "Wout van Aert",
+      "name": "Stephen Miller",
       "buzz": 32,
+      "reason": ""
+    },
+    {
+      "name": "Bilawal Bhutto Zardari",
+      "buzz": 30,
+      "reason": "Laid the foundation stone for a 200-bed free urology hospital in Larkana"
+    },
+    {
+      "name": "Yoweri Museveni",
+      "buzz": 28,
+      "reason": "Due to give his end-of-year national address on 30 December"
+    },
+    {
+      "name": "GloRilla",
+      "buzz": 25,
+      "reason": "Discussed the state of rap music in a Boardroom Talks interview"
+    },
+    {
+      "name": "Omah Lay",
+      "buzz": 23,
+      "reason": "Passed 4 billion streams on Spotify"
+    },
+    {
+      "name": "Asake",
+      "buzz": 21,
+      "reason": "Teased a new track to fans"
+    },
+    {
+      "name": "Steve Smith (cricketer)",
+      "buzz": 19,
+      "reason": "Trending in India"
+    },
+    {
+      "name": "Yashasvi Jaiswal",
+      "buzz": 17,
+      "reason": "Trending in India"
+    },
+    {
+      "name": "Viswanathan Anand",
+      "buzz": 15,
+      "reason": "Trending in India"
+    },
+    {
+      "name": "Wout van Aert",
+      "buzz": 13,
       "reason": "Won the cyclo-cross World Cup round in Namur, his first win in 721 days"
     },
     {
-      "name": "Alexander Isak",
-      "buzz": 30,
-      "reason": "An open-goal miss against Hull City was widely shared"
-    },
-    {
       "name": "Lady Gaga",
-      "buzz": 28,
-      "reason": "The Fame reached 500 weeks on the Billboard 200 chart"
-    },
-    {
-      "name": "Ashe (singer)",
-      "buzz": 26,
-      "reason": "Stop the Wedding! returned to number one on Spotify's global chart"
-    },
-    {
-      "name": "Nathan Fielder",
-      "buzz": 24,
-      "reason": "His Elizabeth Holmes documentary is drawing awards buzz"
-    },
-    {
-      "name": "Lil Wayne",
-      "buzz": 22,
-      "reason": "Hosted Skip Bayless for a Christmas conversation in the Hollywood Hills"
-    },
-    {
-      "name": "Skip Bayless",
-      "buzz": 20,
-      "reason": "Joined Lil Wayne for a Christmas conversation in the Hollywood Hills"
-    },
-    {
-      "name": "Jeremy Corbyn",
-      "buzz": 18,
-      "reason": "Trending in the UK"
-    },
-    {
-      "name": "Kemi Badenoch",
-      "buzz": 16,
-      "reason": ""
-    },
-    {
-      "name": "Tony Robinson",
-      "buzz": 15,
-      "reason": "Joined the cast of EastEnders"
-    },
-    {
-      "name": "Ethel Cain",
-      "buzz": 14,
-      "reason": ""
-    },
-    {
-      "name": "Jahmyr Gibbs",
-      "buzz": 13,
-      "reason": "Trending in the US"
-    },
-    {
-      "name": "Malik Nabers",
-      "buzz": 12,
-      "reason": "Trending in the US"
-    },
-    {
-      "name": "Linus Torvalds",
       "buzz": 11,
-      "reason": "Turned 57 as developers shared tributes"
-    },
-    {
-      "name": "Hayley Williams",
-      "buzz": 10,
-      "reason": "Fans marked her 38th birthday with career tributes"
+      "reason": "The Fame reached 500 weeks on the Billboard 200 chart"
     },
     {
       "name": "Gracie Abrams",
@@ -223,19 +223,14 @@
       "reason": "Shared new photoshoot images with fans"
     },
     {
-      "name": "Bright Vachirawit",
+      "name": "Jane Remover",
       "buzz": 6,
-      "reason": "Celebrated his 29th birthday with fans, new music and charity"
+      "reason": "Released a new single"
     },
     {
-      "name": "Seungkwan",
-      "buzz": 5,
-      "reason": "Shared new photos on Instagram"
-    },
-    {
-      "name": "Kenny Mayne",
+      "name": "Jarrett Allen",
       "buzz": 4,
-      "reason": ""
+      "reason": "Wore vintage canvas Chuck Taylors in the Cavaliers' win over the Wizards"
     },
     {
       "name": "Bill Simmons",
