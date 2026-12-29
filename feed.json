@@ -1,239 +1,254 @@
 {
   "version": 1,
-  "updated": "2026-12-29T07:58:12Z",
+  "updated": "2026-12-29T16:55:31Z",
   "people": [
     {
       "name": "Donald Trump",
       "buzz": 100,
-      "reason": "Ordered US strikes on a naval facility in Havana's port targeting Cuba's drone and missile programmes"
+      "reason": "Ordered US strikes on a Cuban naval facility and signed a veterans benefits bill"
+    },
+    {
+      "name": "V (singer)",
+      "buzz": 98,
+      "reason": "Fans worldwide trended birthday tributes for the BTS member"
     },
     {
       "name": "Miguel Díaz-Canel",
-      "buzz": 98,
-      "reason": "Cuba's president is at the centre of coverage after US strikes on Havana's port"
-    },
-    {
-      "name": "Marco Rubio",
       "buzz": 96,
-      "reason": "Trending in the US and UK as tensions between the US and Cuba escalate"
+      "reason": "Cuba's president is in focus after US strikes on a naval facility in Havana"
     },
     {
       "name": "Raúl Castro",
       "buzz": 94,
-      "reason": "Trending in the UK as tensions between the US and Cuba escalate"
+      "reason": "Cuba's former leader is widely discussed after the US strikes on Havana"
     },
     {
-      "name": "Pete Hegseth",
-      "buzz": 91,
-      "reason": "In coverage of the US strikes on Cuban military sites in Havana"
+      "name": "Mike Waltz",
+      "buzz": 92,
+      "reason": ""
     },
     {
-      "name": "Jahmyr Gibbs",
-      "buzz": 89,
-      "reason": "Scored both touchdowns as the Lions beat the Giants 17–10 on Monday Night Football"
+      "name": "Harry Brook",
+      "buzz": 90,
+      "reason": "England batter in the Test that South Africa won at Centurion to level the series"
     },
     {
-      "name": "Daryl Gurney",
-      "buzz": 87,
-      "reason": "Beat world number two Gian van Veen 4–3 at the PDC World Darts Championship"
+      "name": "Joe Root",
+      "buzz": 88,
+      "reason": "England lost the Centurion Test to South Africa, leaving the series level"
     },
     {
-      "name": "Jared Goff",
-      "buzz": 85,
-      "reason": "Threw for 275 yards and a touchdown in the Lions' 17–10 win over the Giants"
-    },
-    {
-      "name": "Malik Nabers",
-      "buzz": 83,
-      "reason": "Trending in the US during the Giants' 17–10 loss to the Lions"
-    },
-    {
-      "name": "Gian van Veen",
-      "buzz": 81,
-      "reason": "Lost 4–3 to Daryl Gurney at the PDC World Darts Championship"
-    },
-    {
-      "name": "Kai Havertz",
-      "buzz": 79,
-      "reason": "Scored Arsenal's opener in a 1–1 draw at Crystal Palace"
-    },
-    {
-      "name": "Mikel Arteta",
-      "buzz": 77,
-      "reason": "Trending in the UK after Arsenal's 1–1 draw at Crystal Palace"
-    },
-    {
-      "name": "Gary Anderson (darts player)",
-      "buzz": 74,
-      "reason": "Beat Justin Hood 4–1 with a 103 average to reach the World Darts Championship last 16"
-    },
-    {
-      "name": "Alan Soutar",
-      "buzz": 72,
-      "reason": "Beat Niko Springer 4–1 to reach the World Darts Championship last 16"
-    },
-    {
-      "name": "Ross Smith (darts player)",
-      "buzz": 70,
-      "reason": "Reached his first World Darts Championship last 16 with a 4–1 win"
-    },
-    {
-      "name": "Cristiano Ronaldo",
-      "buzz": 68,
-      "reason": "Received The Greatest award at the 2026 Globe Soccer Awards in Dubai"
-    },
-    {
-      "name": "Javier Milei",
-      "buzz": 66,
-      "reason": "Argentina's president backed the US strikes on Cuba"
+      "name": "Alina Fernández",
+      "buzz": 86,
+      "reason": "Spoke publicly about the US strikes on Cuba"
     },
     {
       "name": "Olamide",
-      "buzz": 64,
-      "reason": "Handed out food and gifts at a community health outreach event in Lagos"
-    },
-    {
-      "name": "Payton Pritchard",
-      "buzz": 62,
-      "reason": "Scored 28 points off the bench as the Celtics beat the Cavaliers for a 12th straight win"
-    },
-    {
-      "name": "Jayson Tatum",
-      "buzz": 60,
-      "reason": "Played as the Celtics beat the Cavaliers 134–120 for a 12th straight win"
-    },
-    {
-      "name": "James Harden",
-      "buzz": 57,
-      "reason": "Trending in the US during the Cavaliers' 134–120 loss to the Celtics"
-    },
-    {
-      "name": "Cam Skattebo",
-      "buzz": 55,
-      "reason": "Trending in the US during the Giants' loss to the Lions"
-    },
-    {
-      "name": "Brian Branch",
-      "buzz": 53,
-      "reason": "Forced a fumble early in the Lions' 17–10 win over the Giants"
-    },
-    {
-      "name": "Jim Harbaugh",
-      "buzz": 51,
-      "reason": "Trending in the US"
-    },
-    {
-      "name": "Doc Rivers",
-      "buzz": 49,
-      "reason": "Worked as an analyst on the national NBA telecast of Cavaliers v Celtics"
-    },
-    {
-      "name": "Austin Rivers",
-      "buzz": 47,
-      "reason": "Worked as an analyst on the national NBA telecast of Cavaliers v Celtics"
-    },
-    {
-      "name": "Jamal Murray",
-      "buzz": 45,
-      "reason": "Scored 38 points as the Nuggets beat the Pacers 125–102 in ABA throwback uniforms"
-    },
-    {
-      "name": "David Raya",
-      "buzz": 42,
-      "reason": "Named best goalkeeper at the 2026 Globe Soccer Awards"
-    },
-    {
-      "name": "Kyle Kuzma",
-      "buzz": 40,
-      "reason": "Trending after posting about the US strikes on Cuba"
-    },
-    {
-      "name": "Thomas Massie",
-      "buzz": 38,
+      "buzz": 84,
       "reason": ""
     },
     {
-      "name": "Lamine Yamal",
-      "buzz": 36,
-      "reason": "Among the Barcelona players featured at the 2026 Globe Soccer Awards in Dubai"
+      "name": "Imran Khan",
+      "buzz": 82,
+      "reason": ""
+    },
+    {
+      "name": "Andy Burnham",
+      "buzz": 80,
+      "reason": "Labour published a campaign graphic featuring his new politics pledge"
+    },
+    {
+      "name": "Keir Starmer",
+      "buzz": 78,
+      "reason": "Reported to be negotiating with publishers over a memoir"
+    },
+    {
+      "name": "Anthony Albanese",
+      "buzz": 76,
+      "reason": "Said Australia does not back the US strikes on Cuba and urged diplomacy"
     },
     {
       "name": "Pitbull (rapper)",
+      "buzz": 74,
+      "reason": "Called for a free Cuba after the US strikes on Havana"
+    },
+    {
+      "name": "Paul Pogba",
+      "buzz": 72,
+      "reason": ""
+    },
+    {
+      "name": "Jessica Tarlov",
+      "buzz": 70,
+      "reason": ""
+    },
+    {
+      "name": "Palmer Luckey",
+      "buzz": 68,
+      "reason": ""
+    },
+    {
+      "name": "Jim Harbaugh",
+      "buzz": 66,
+      "reason": ""
+    },
+    {
+      "name": "Jameis Winston",
+      "buzz": 64,
+      "reason": ""
+    },
+    {
+      "name": "Jisoo",
+      "buzz": 62,
+      "reason": "Performed a medley at the 2026 SBS Gayo Daejeon"
+    },
+    {
+      "name": "Ben Duckett",
+      "buzz": 60,
+      "reason": "England lost the Centurion Test to South Africa, leaving the series level"
+    },
+    {
+      "name": "Jamie Smith (cricketer)",
+      "buzz": 58,
+      "reason": "England lost the Centurion Test to South Africa, leaving the series level"
+    },
+    {
+      "name": "Rayan Cherki",
+      "buzz": 56,
+      "reason": ""
+    },
+    {
+      "name": "Omar Marmoush",
+      "buzz": 54,
+      "reason": ""
+    },
+    {
+      "name": "Nick Timothy",
+      "buzz": 52,
+      "reason": ""
+    },
+    {
+      "name": "Elon Musk",
+      "buzz": 50,
+      "reason": "Gifted SpaceX shares to millions more Trump Accounts"
+    },
+    {
+      "name": "Cristiano Ronaldo",
+      "buzz": 48,
+      "reason": "Attended the Globe Soccer Awards"
+    },
+    {
+      "name": "Bernie Sanders",
+      "buzz": 46,
+      "reason": "Criticised the US strikes on Cuba"
+    },
+    {
+      "name": "Steve Kerr",
+      "buzz": 44,
+      "reason": "Spoke about the US strikes on Cuba"
+    },
+    {
+      "name": "Roger Waters",
+      "buzz": 42,
+      "reason": "Spoke about Cuba after the US strikes on Havana"
+    },
+    {
+      "name": "Brad Pitt",
+      "buzz": 40,
+      "reason": "Returns as Cliff Booth in a new Netflix film"
+    },
+    {
+      "name": "Jude Law",
+      "buzz": 38,
+      "reason": "Fans marked his 54th birthday with career tributes"
+    },
+    {
+      "name": "Ed Miliband",
+      "buzz": 36,
+      "reason": ""
+    },
+    {
+      "name": "Alberto Núñez Feijóo",
       "buzz": 34,
-      "reason": ""
+      "reason": "Nominated by King Felipe VI as the candidate for prime minister"
     },
     {
-      "name": "Stephen Miller",
+      "name": "Sydney Sweeney",
       "buzz": 32,
+      "reason": "A new campaign for her SYRN brand drew wide attention"
+    },
+    {
+      "name": "Jeongyeon",
+      "buzz": 30,
+      "reason": "Stars in her first film, opening in South Korean cinemas"
+    },
+    {
+      "name": "Shah Rukh Khan",
+      "buzz": 28,
+      "reason": "His film King continues to draw audiences at the box office"
+    },
+    {
+      "name": "Joe Burrow",
+      "buzz": 26,
+      "reason": "Briefly caught under a giant flag before the Bengals' win"
+    },
+    {
+      "name": "Jaxon Smith-Njigba",
+      "buzz": 24,
+      "reason": "Being discussed as a surprise NFL MVP contender"
+    },
+    {
+      "name": "Justin Timberlake",
+      "buzz": 22,
       "reason": ""
     },
     {
-      "name": "Bilawal Bhutto Zardari",
-      "buzz": 30,
-      "reason": "Laid the foundation stone for a 200-bed free urology hospital in Larkana"
+      "name": "Sylvester Stallone",
+      "buzz": 20,
+      "reason": "The biopic I Play Rocky, about making Rocky, drew strong reviews"
     },
     {
-      "name": "Yoweri Museveni",
-      "buzz": 28,
-      "reason": "Due to give his end-of-year national address on 30 December"
+      "name": "Hyoyeon",
+      "buzz": 18,
+      "reason": "Won at the 2026 MBC Entertainment Awards"
+    },
+    {
+      "name": "William Ruto",
+      "buzz": 16,
+      "reason": "Slipped while taking a penalty kick at a tournament in Migori"
+    },
+    {
+      "name": "Shafali Verma",
+      "buzz": 14,
+      "reason": "Scored 61 as India beat South Africa in a T20 international"
+    },
+    {
+      "name": "Rinku Singh (cricketer)",
+      "buzz": 12,
+      "reason": "Hit an unbeaten 125 for Uttar Pradesh in the Vijay Hazare Trophy"
+    },
+    {
+      "name": "Travis Head",
+      "buzz": 10,
+      "reason": "Turned 33 as fans posted cricket tributes"
+    },
+    {
+      "name": "Ahmed Musa",
+      "buzz": 8,
+      "reason": "Bid farewell as Kano Pillars sit top of the NPFL table"
+    },
+    {
+      "name": "Vijay Deverakonda",
+      "buzz": 6,
+      "reason": "Featured on the cover of Esquire India"
     },
     {
       "name": "GloRilla",
-      "buzz": 25,
-      "reason": "Discussed the state of rap music in a Boardroom Talks interview"
-    },
-    {
-      "name": "Omah Lay",
-      "buzz": 23,
-      "reason": "Passed 4 billion streams on Spotify"
-    },
-    {
-      "name": "Asake",
-      "buzz": 21,
-      "reason": "Teased a new track to fans"
-    },
-    {
-      "name": "Steve Smith (cricketer)",
-      "buzz": 19,
-      "reason": "Trending in India"
-    },
-    {
-      "name": "Yashasvi Jaiswal",
-      "buzz": 17,
-      "reason": "Trending in India"
-    },
-    {
-      "name": "Viswanathan Anand",
-      "buzz": 15,
-      "reason": "Trending in India"
-    },
-    {
-      "name": "Wout van Aert",
-      "buzz": 13,
-      "reason": "Won the cyclo-cross World Cup round in Namur, his first win in 721 days"
+      "buzz": 4,
+      "reason": "Spoke in an interview about the current rap scene"
     },
     {
       "name": "Lady Gaga",
-      "buzz": 11,
-      "reason": "The Fame reached 500 weeks on the Billboard 200 chart"
-    },
-    {
-      "name": "Gracie Abrams",
-      "buzz": 8,
-      "reason": "Shared new photoshoot images with fans"
-    },
-    {
-      "name": "Jane Remover",
-      "buzz": 6,
-      "reason": "Released a new single"
-    },
-    {
-      "name": "Jarrett Allen",
-      "buzz": 4,
-      "reason": "Wore vintage canvas Chuck Taylors in the Cavaliers' win over the Wizards"
-    },
-    {
-      "name": "Bill Simmons",
       "buzz": 2,
       "reason": ""
     }
