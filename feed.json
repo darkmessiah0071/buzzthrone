@@ -1,256 +1,256 @@
 {
   "version": 1,
-  "updated": "2026-12-29T16:55:31Z",
+  "updated": "2026-12-30T01:54:30Z",
   "people": [
     {
       "name": "Donald Trump",
       "buzz": 100,
-      "reason": "Ordered US strikes on a Cuban naval facility and signed a veterans benefits bill"
+      "reason": "Hosted Shield of the Americas leaders at Mar-a-Lago a day after US strikes on Cuba"
+    },
+    {
+      "name": "Draymond Green",
+      "buzz": 98,
+      "reason": "Trending across NBA conversation on X after a major Warriors trade story"
+    },
+    {
+      "name": "Stephen Curry",
+      "buzz": 96,
+      "reason": "Widely discussed after a major Golden State Warriors roster story"
     },
     {
       "name": "V (singer)",
-      "buzz": 98,
+      "buzz": 94,
       "reason": "Fans worldwide trended birthday tributes for the BTS member"
     },
     {
-      "name": "Miguel Díaz-Canel",
-      "buzz": 96,
-      "reason": "Cuba's president is in focus after US strikes on a naval facility in Havana"
-    },
-    {
-      "name": "Raúl Castro",
-      "buzz": 94,
-      "reason": "Cuba's former leader is widely discussed after the US strikes on Havana"
-    },
-    {
-      "name": "Mike Waltz",
+      "name": "Anthony Davis",
       "buzz": 92,
-      "reason": ""
+      "reason": "Trending across NBA conversation on X after a major Warriors–Wizards trade story"
     },
     {
-      "name": "Harry Brook",
+      "name": "Chuck Schumer",
       "buzz": 90,
-      "reason": "England batter in the Test that South Africa won at Centurion to level the series"
+      "reason": "Announced Senate Democratic committee assignments for the new Congress"
     },
     {
-      "name": "Joe Root",
+      "name": "John Fetterman",
       "buzz": 88,
-      "reason": "England lost the Centurion Test to South Africa, leaving the series level"
+      "reason": "Assigned a seat on the Senate Foreign Relations Committee"
     },
     {
-      "name": "Alina Fernández",
+      "name": "Miguel Díaz-Canel",
       "buzz": 86,
-      "reason": "Spoke publicly about the US strikes on Cuba"
-    },
-    {
-      "name": "Olamide",
-      "buzz": 84,
-      "reason": ""
-    },
-    {
-      "name": "Imran Khan",
-      "buzz": 82,
-      "reason": ""
-    },
-    {
-      "name": "Andy Burnham",
-      "buzz": 80,
-      "reason": "Labour published a campaign graphic featuring his new politics pledge"
-    },
-    {
-      "name": "Keir Starmer",
-      "buzz": 78,
-      "reason": "Reported to be negotiating with publishers over a memoir"
+      "reason": "Cuba's president is in focus after US strikes on Havana"
     },
     {
       "name": "Anthony Albanese",
-      "buzz": 76,
+      "buzz": 84,
       "reason": "Said Australia does not back the US strikes on Cuba and urged diplomacy"
     },
     {
+      "name": "Luke Littler",
+      "buzz": 82,
+      "reason": "Beat Cor Dekker 4-1 to advance at the PDC World Darts Championship"
+    },
+    {
+      "name": "Raúl Castro",
+      "buzz": 80,
+      "reason": "Cuba's former leader is widely discussed after the US strikes on Havana"
+    },
+    {
+      "name": "Dabo Swinney",
+      "buzz": 78,
+      "reason": ""
+    },
+    {
+      "name": "Carlos Alcaraz",
+      "buzz": 76,
+      "reason": "Lost to Lorenzo Musetti in the Six Kings Slam semi-final"
+    },
+    {
+      "name": "Novak Djokovic",
+      "buzz": 75,
+      "reason": "Beat Alexander Zverev to reach the Six Kings Slam final"
+    },
+    {
+      "name": "Enzo Maresca",
+      "buzz": 73,
+      "reason": "Manager of Manchester City in their 0-0 draw at Everton"
+    },
+    {
+      "name": "Pete Hegseth",
+      "buzz": 71,
+      "reason": "Outlined a security perimeter stretching from Greenland to the Panama Canal in a speech"
+    },
+    {
+      "name": "Antoine Semenyo",
+      "buzz": 69,
+      "reason": "Played in Manchester City's 0-0 draw with Everton"
+    },
+    {
+      "name": "Gerónimo Rulli",
+      "buzz": 67,
+      "reason": "Made key saves in the 0-0 draw between Manchester City and Everton"
+    },
+    {
+      "name": "Baekhyun",
+      "buzz": 65,
+      "reason": "Leaving EXO after his contract with the group's agency expired"
+    },
+    {
+      "name": "Frank Ocean",
+      "buzz": 63,
+      "reason": "Shared his first new song in six years on Instagram"
+    },
+    {
       "name": "Pitbull (rapper)",
-      "buzz": 74,
+      "buzz": 61,
       "reason": "Called for a free Cuba after the US strikes on Havana"
     },
     {
-      "name": "Paul Pogba",
-      "buzz": 72,
+      "name": "Alberto Núñez Feijóo",
+      "buzz": 59,
+      "reason": "Nominated by King Felipe VI as candidate for Prime Minister of Spain"
+    },
+    {
+      "name": "Mike Waltz",
+      "buzz": 57,
       "reason": ""
     },
     {
-      "name": "Jessica Tarlov",
-      "buzz": 70,
-      "reason": ""
+      "name": "Erling Haaland",
+      "buzz": 55,
+      "reason": "Played in Manchester City's 0-0 draw at Everton"
     },
     {
-      "name": "Palmer Luckey",
-      "buzz": 68,
-      "reason": ""
-    },
-    {
-      "name": "Jim Harbaugh",
-      "buzz": 66,
-      "reason": ""
-    },
-    {
-      "name": "Jameis Winston",
-      "buzz": 64,
-      "reason": ""
+      "name": "Martin Schindler",
+      "buzz": 53,
+      "reason": "Hit the first nine-darter at the World Darts Championship in over two years"
     },
     {
       "name": "Jisoo",
-      "buzz": 62,
+      "buzz": 51,
       "reason": "Performed a medley at the 2026 SBS Gayo Daejeon"
     },
     {
-      "name": "Ben Duckett",
-      "buzz": 60,
-      "reason": "England lost the Centurion Test to South Africa, leaving the series level"
+      "name": "Jung Kook",
+      "buzz": 49,
+      "reason": "Performed with BTS at their concert in Jakarta"
     },
     {
-      "name": "Jamie Smith (cricketer)",
-      "buzz": 58,
-      "reason": "England lost the Centurion Test to South Africa, leaving the series level"
+      "name": "Xiumin",
+      "buzz": 47,
+      "reason": "Leaving EXO after his contract with the group's agency expired"
     },
     {
-      "name": "Rayan Cherki",
-      "buzz": 56,
+      "name": "Mario Díaz-Balart",
+      "buzz": 45,
+      "reason": "Attended a bill signing at Mar-a-Lago after the US strikes on Cuba"
+    },
+    {
+      "name": "Mark Carney",
+      "buzz": 43,
+      "reason": "Set out his vision for a confident, independent Canada"
+    },
+    {
+      "name": "Felipe VI",
+      "buzz": 41,
+      "reason": "Nominated Alberto Núñez Feijóo as candidate for Prime Minister"
+    },
+    {
+      "name": "Hyoyeon",
+      "buzz": 39,
+      "reason": "Won an award at the 2026 MBC Entertainment Awards"
+    },
+    {
+      "name": "Bang Si-hyuk",
+      "buzz": 37,
       "reason": ""
     },
     {
-      "name": "Omar Marmoush",
-      "buzz": 54,
+      "name": "Rahul Gandhi",
+      "buzz": 35,
+      "reason": "Spoke in a Lok Sabha debate on tribal land rights"
+    },
+    {
+      "name": "Sidney Crosby",
+      "buzz": 33,
       "reason": ""
+    },
+    {
+      "name": "Joe Burrow",
+      "buzz": 31,
+      "reason": "Got caught under a giant flag before the Bengals–Colts game"
+    },
+    {
+      "name": "Keir Starmer",
+      "buzz": 29,
+      "reason": ""
+    },
+    {
+      "name": "Jeongyeon",
+      "buzz": 28,
+      "reason": "Featured in a Dazed Korea photoshoot"
+    },
+    {
+      "name": "Bilawal Bhutto Zardari",
+      "buzz": 26,
+      "reason": "Laid the foundation stone of a free urology hospital in Larkana"
     },
     {
       "name": "Nick Timothy",
-      "buzz": 52,
+      "buzz": 24,
+      "reason": ""
+    },
+    {
+      "name": "Sydney Sweeney",
+      "buzz": 22,
+      "reason": "Her SYRN lingerie campaign drew wide attention online"
+    },
+    {
+      "name": "Phil Foden",
+      "buzz": 20,
+      "reason": "Played in Manchester City's 0-0 draw at Everton"
+    },
+    {
+      "name": "Daniel Farke",
+      "buzz": 18,
+      "reason": ""
+    },
+    {
+      "name": "Malik Nabers",
+      "buzz": 16,
+      "reason": "Had three catches in the Giants' loss to the Lions"
+    },
+    {
+      "name": "Bo Nix",
+      "buzz": 14,
+      "reason": "Led the Denver Broncos as they build playoff momentum"
+    },
+    {
+      "name": "Vijay Deverakonda",
+      "buzz": 12,
+      "reason": "Appeared on the cover of Esquire India"
+    },
+    {
+      "name": "Eli Manning",
+      "buzz": 10,
+      "reason": ""
+    },
+    {
+      "name": "Paul Pierce",
+      "buzz": 8,
       "reason": ""
     },
     {
       "name": "Elon Musk",
-      "buzz": 50,
-      "reason": "Gifted SpaceX shares to millions more Trump Accounts"
-    },
-    {
-      "name": "Cristiano Ronaldo",
-      "buzz": 48,
-      "reason": "Attended the Globe Soccer Awards"
-    },
-    {
-      "name": "Bernie Sanders",
-      "buzz": 46,
-      "reason": "Criticised the US strikes on Cuba"
-    },
-    {
-      "name": "Steve Kerr",
-      "buzz": 44,
-      "reason": "Spoke about the US strikes on Cuba"
-    },
-    {
-      "name": "Roger Waters",
-      "buzz": 42,
-      "reason": "Spoke about Cuba after the US strikes on Havana"
-    },
-    {
-      "name": "Brad Pitt",
-      "buzz": 40,
-      "reason": "Returns as Cliff Booth in a new Netflix film"
-    },
-    {
-      "name": "Jude Law",
-      "buzz": 38,
-      "reason": "Fans marked his 54th birthday with career tributes"
-    },
-    {
-      "name": "Ed Miliband",
-      "buzz": 36,
-      "reason": ""
-    },
-    {
-      "name": "Alberto Núñez Feijóo",
-      "buzz": 34,
-      "reason": "Nominated by King Felipe VI as the candidate for prime minister"
-    },
-    {
-      "name": "Sydney Sweeney",
-      "buzz": 32,
-      "reason": "A new campaign for her SYRN brand drew wide attention"
-    },
-    {
-      "name": "Jeongyeon",
-      "buzz": 30,
-      "reason": "Stars in her first film, opening in South Korean cinemas"
-    },
-    {
-      "name": "Shah Rukh Khan",
-      "buzz": 28,
-      "reason": "His film King continues to draw audiences at the box office"
-    },
-    {
-      "name": "Joe Burrow",
-      "buzz": 26,
-      "reason": "Briefly caught under a giant flag before the Bengals' win"
-    },
-    {
-      "name": "Jaxon Smith-Njigba",
-      "buzz": 24,
-      "reason": "Being discussed as a surprise NFL MVP contender"
-    },
-    {
-      "name": "Justin Timberlake",
-      "buzz": 22,
-      "reason": ""
-    },
-    {
-      "name": "Sylvester Stallone",
-      "buzz": 20,
-      "reason": "The biopic I Play Rocky, about making Rocky, drew strong reviews"
-    },
-    {
-      "name": "Hyoyeon",
-      "buzz": 18,
-      "reason": "Won at the 2026 MBC Entertainment Awards"
-    },
-    {
-      "name": "William Ruto",
-      "buzz": 16,
-      "reason": "Slipped while taking a penalty kick at a tournament in Migori"
-    },
-    {
-      "name": "Shafali Verma",
-      "buzz": 14,
-      "reason": "Scored 61 as India beat South Africa in a T20 international"
-    },
-    {
-      "name": "Rinku Singh (cricketer)",
-      "buzz": 12,
-      "reason": "Hit an unbeaten 125 for Uttar Pradesh in the Vijay Hazare Trophy"
-    },
-    {
-      "name": "Travis Head",
-      "buzz": 10,
-      "reason": "Turned 33 as fans posted cricket tributes"
-    },
-    {
-      "name": "Ahmed Musa",
-      "buzz": 8,
-      "reason": "Bid farewell as Kano Pillars sit top of the NPFL table"
-    },
-    {
-      "name": "Vijay Deverakonda",
       "buzz": 6,
-      "reason": "Featured on the cover of Esquire India"
-    },
-    {
-      "name": "GloRilla",
-      "buzz": 4,
-      "reason": "Spoke in an interview about the current rap scene"
-    },
-    {
-      "name": "Lady Gaga",
-      "buzz": 2,
       "reason": ""
+    },
+    {
+      "name": "Joe Root",
+      "buzz": 4,
+      "reason": "England lost the Centurion Test to South Africa, leaving the series level"
     }
   ],
   "hide": []
