@@ -1,256 +1,256 @@
 {
   "version": 1,
-  "updated": "2026-12-30T10:51:15Z",
+  "updated": "2026-12-30T20:06:37Z",
   "people": [
     {
       "name": "Donald Trump",
       "buzz": 100,
-      "reason": "Ordered US strikes on Cuban military sites and hosted Shield of the Americas leaders at Mar-a-Lago"
+      "reason": "Signed a Shield of the Americas declaration on Cuba with 14 nations at Mar-a-Lago"
+    },
+    {
+      "name": "V (singer)",
+      "buzz": 99,
+      "reason": "Celebrated his 31st birthday on 30 December"
+    },
+    {
+      "name": "Bola Tinubu",
+      "buzz": 89,
+      "reason": "Urged Nigerians to judge his administration by its projects at an Abuja interchange launch"
     },
     {
       "name": "Draymond Green",
-      "buzz": 98,
+      "buzz": 85,
       "reason": "Traded by the Golden State Warriors to the Washington Wizards in a deal for Anthony Davis"
     },
     {
+      "name": "LeBron James",
+      "buzz": 83,
+      "reason": ""
+    },
+    {
+      "name": "Elon Musk",
+      "buzz": 80,
+      "reason": ""
+    },
+    {
       "name": "Baekhyun",
-      "buzz": 96,
-      "reason": "Set to leave EXO when his SM Entertainment contract ends on 7 January 2027"
+      "buzz": 79,
+      "reason": "Leaving EXO when his SM Entertainment contract ends on 7 January 2027"
     },
     {
-      "name": "Chen (singer)",
-      "buzz": 94,
-      "reason": "Set to leave EXO when his SM Entertainment contract ends on 7 January 2027"
+      "name": "Chuck Schumer",
+      "buzz": 78,
+      "reason": "Assigned John Fetterman a seat on the Senate Foreign Relations Committee"
     },
     {
-      "name": "Xiumin",
-      "buzz": 92,
-      "reason": "Set to leave EXO when his SM Entertainment contract ends on 7 January 2027"
+      "name": "Mikel Arteta",
+      "buzz": 75,
+      "reason": "Arsenal manager as the club sit top of the Premier League"
     },
     {
-      "name": "Anthony Davis",
-      "buzz": 90,
-      "reason": "Acquired by the Golden State Warriors from the Washington Wizards in a blockbuster trade"
-    },
-    {
-      "name": "Raúl Castro",
-      "buzz": 88,
+      "name": "Narendra Modi",
+      "buzz": 73,
       "reason": ""
     },
     {
       "name": "Seyi Vibez",
-      "buzz": 86,
-      "reason": "His track Korin with Burna Boy debuted at No. 3 on the UK Afrobeats chart"
+      "buzz": 71,
+      "reason": ""
     },
     {
-      "name": "Olamide",
-      "buzz": 84,
+      "name": "Peter Obi",
+      "buzz": 70,
+      "reason": "Donated ₦10 million to a nursing school in Enugu during campaign stops"
+    },
+    {
+      "name": "John Fetterman",
+      "buzz": 68,
+      "reason": "Given a seat on the Senate Foreign Relations Committee"
+    },
+    {
+      "name": "Bukayo Saka",
+      "buzz": 65,
       "reason": ""
     },
     {
       "name": "Nayib Bukele",
-      "buzz": 83,
-      "reason": "His Nuevas Ideas party leads polls ahead of El Salvador's February 2027 election"
-    },
-    {
-      "name": "John Fetterman",
-      "buzz": 81,
-      "reason": "Given a seat on the Senate Foreign Relations Committee"
-    },
-    {
-      "name": "Suho",
-      "buzz": 79,
-      "reason": "Widely discussed as SM Entertainment confirmed changes to EXO's line-up"
-    },
-    {
-      "name": "Chanyeol",
-      "buzz": 77,
-      "reason": "Widely discussed as SM Entertainment confirmed changes to EXO's line-up"
-    },
-    {
-      "name": "Doh Kyung-soo",
-      "buzz": 75,
-      "reason": "Widely discussed as SM Entertainment confirmed changes to EXO's line-up"
-    },
-    {
-      "name": "Sehun",
-      "buzz": 73,
-      "reason": "Widely discussed as SM Entertainment confirmed changes to EXO's line-up"
-    },
-    {
-      "name": "Lay Zhang",
-      "buzz": 71,
-      "reason": "Widely discussed as SM Entertainment confirmed changes to EXO's line-up"
-    },
-    {
-      "name": "Kristaps Porziņģis",
-      "buzz": 69,
-      "reason": "Part of the Warriors–Wizards trade involving Draymond Green and Anthony Davis"
-    },
-    {
-      "name": "Damian Lillard",
-      "buzz": 67,
+      "buzz": 64,
       "reason": ""
     },
     {
-      "name": "Bernie Sanders",
-      "buzz": 65,
-      "reason": "Criticised the US strikes on Cuba"
-    },
-    {
-      "name": "Anthony Albanese",
+      "name": "Drake (musician)",
       "buzz": 63,
-      "reason": "Rejected the US strikes on Cuba and urged diplomacy"
+      "reason": "Shared a snippet of a new track, Piece of Me"
     },
     {
-      "name": "Cooper Flagg",
-      "buzz": 61,
-      "reason": ""
-    },
-    {
-      "name": "Giannis Antetokounmpo",
+      "name": "Marcus Rashford",
       "buzz": 59,
+      "reason": "Scored inside the first minute for Manchester United against Sunderland"
+    },
+    {
+      "name": "Wizkid",
+      "buzz": 54,
       "reason": ""
     },
     {
-      "name": "LeBron James",
-      "buzz": 57,
-      "reason": "Praised Draymond Green's value to title contenders after a Sixers win"
-    },
-    {
-      "name": "Chuck Schumer",
-      "buzz": 55,
-      "reason": "Assigned John Fetterman a seat on the Senate Foreign Relations Committee"
-    },
-    {
-      "name": "Alperen Şengün",
+      "name": "Miguel Díaz-Canel",
       "buzz": 53,
-      "reason": ""
+      "reason": "Cuba's president as the US carried out strikes on Cuban military sites"
     },
     {
-      "name": "Moses Moody",
-      "buzz": 52,
-      "reason": "Part of the Warriors–Wizards trade involving Draymond Green and Anthony Davis"
+      "name": "Xiumin",
+      "buzz": 51,
+      "reason": "Leaving EXO when his SM Entertainment contract ends on 7 January 2027"
     },
     {
-      "name": "Stephen Miller",
-      "buzz": 50,
-      "reason": ""
+      "name": "Abdul El-Sayed",
+      "buzz": 46,
+      "reason": "Incoming Michigan senator assigned to Banking, Commerce, HELP and Small Business committees"
     },
     {
       "name": "Andy Burnham",
-      "buzz": 48,
-      "reason": ""
+      "buzz": 45,
+      "reason": "His government's Hope for Britain plan faces criticism amid rising energy bills"
     },
     {
-      "name": "Gerónimo Rulli",
-      "buzz": 46,
-      "reason": ""
-    },
-    {
-      "name": "Alberto Núñez Feijóo",
+      "name": "Anthony Davis",
       "buzz": 44,
-      "reason": "Nominated by King Felipe VI as candidate for Spanish prime minister"
+      "reason": "Acquired by the Golden State Warriors from the Washington Wizards in a blockbuster trade"
     },
     {
-      "name": "Felipe VI",
-      "buzz": 42,
-      "reason": "Nominated Alberto Núñez Feijóo as candidate for prime minister"
-    },
-    {
-      "name": "Antoine Semenyo",
-      "buzz": 40,
-      "reason": ""
-    },
-    {
-      "name": "Omar Marmoush",
-      "buzz": 38,
-      "reason": ""
-    },
-    {
-      "name": "Pedro Porro",
-      "buzz": 36,
-      "reason": ""
-    },
-    {
-      "name": "Jaxon Smith-Njigba",
-      "buzz": 34,
-      "reason": "Pushing into the NFL MVP race with a record-breaking season"
-    },
-    {
-      "name": "Alexandr Wang",
-      "buzz": 32,
+      "name": "Viktor Gyökeres",
+      "buzz": 43,
       "reason": ""
     },
     {
       "name": "Luke Littler",
-      "buzz": 30,
+      "buzz": 38,
       "reason": ""
     },
     {
-      "name": "Carlos Alcaraz",
+      "name": "Bryan Mbeumo",
+      "buzz": 37,
+      "reason": ""
+    },
+    {
+      "name": "Harry Maguire",
+      "buzz": 36,
+      "reason": ""
+    },
+    {
+      "name": "Raúl Castro",
+      "buzz": 35,
+      "reason": ""
+    },
+    {
+      "name": "Piero Hincapié",
+      "buzz": 29,
+      "reason": ""
+    },
+    {
+      "name": "Pope Leo XIV",
       "buzz": 28,
+      "reason": "Held his final general audience of 2026"
+    },
+    {
+      "name": "Stephen Curry",
+      "buzz": 25,
       "reason": ""
     },
     {
-      "name": "Rob Cross",
-      "buzz": 26,
+      "name": "Tom Holland",
+      "buzz": 23,
       "reason": ""
     },
     {
-      "name": "Wizkid",
-      "buzz": 24,
-      "reason": ""
-    },
-    {
-      "name": "Sabrina Carpenter",
+      "name": "Bruno Fernandes",
       "buzz": 22,
-      "reason": "Fans highlighted her fashion moments from 2026"
+      "reason": "Chasing Mesut Özil's Premier League assist record as United hosted Sunderland"
     },
     {
-      "name": "Jisoo",
+      "name": "Rema (musician)",
       "buzz": 21,
-      "reason": "Shared a dance rehearsal video ahead of Gayo Daejeon"
+      "reason": "Released the official music video for Velvet"
     },
     {
-      "name": "Xiao Zhan",
+      "name": "Myles Lewis-Skelly",
+      "buzz": 20,
+      "reason": ""
+    },
+    {
+      "name": "Mauricio Pochettino",
       "buzz": 19,
-      "reason": "Ending 2026 with fashion wins and drama buzz"
+      "reason": "Manchester United manager as the side hosted Sunderland at Old Trafford"
     },
     {
-      "name": "Sydney Sweeney",
-      "buzz": 17,
+      "name": "Kristaps Porziņģis",
+      "buzz": 18,
+      "reason": "Part of the Warriors–Wizards trade involving Draymond Green and Anthony Davis"
+    },
+    {
+      "name": "Ryan Gosling",
+      "buzz": 16,
+      "reason": "Leads Marvel's Ghost Rider film, with Connor Storrie cast as the villain"
+    },
+    {
+      "name": "Keir Starmer",
+      "buzz": 14,
       "reason": ""
     },
     {
-      "name": "Haruna Kawaguchi",
-      "buzz": 15,
-      "reason": ""
-    },
-    {
-      "name": "Hyoyeon",
+      "name": "Rupert Lowe",
       "buzz": 13,
-      "reason": "Won at the 2026 MBC Entertainment Awards"
+      "reason": "Named Politico's Backbencher of the Year"
     },
     {
-      "name": "Kwon Yu-ri",
+      "name": "Paul Pierce",
       "buzz": 11,
-      "reason": "Won at the 2026 MBC Entertainment Awards"
+      "reason": "Responded to a viral debate comparing his career with Draymond Green's"
     },
     {
-      "name": "Peggy Flanagan",
+      "name": "Connor Storrie",
+      "buzz": 10,
+      "reason": "Cast as the villain in Marvel's Ghost Rider opposite Ryan Gosling"
+    },
+    {
+      "name": "Mariah Carey",
       "buzz": 9,
-      "reason": ""
+      "reason": "Her Christmas hit is back at the top of the charts"
     },
     {
-      "name": "Josh Giddey",
+      "name": "Moses Moody",
       "buzz": 7,
+      "reason": "Part of the Warriors–Wizards trade involving Draymond Green and Anthony Davis"
+    },
+    {
+      "name": "Byrum Brown",
+      "buzz": 6,
       "reason": ""
     },
     {
-      "name": "Zach LaVine",
+      "name": "Ally McCoist",
       "buzz": 5,
       "reason": ""
+    },
+    {
+      "name": "Steve Kerr",
+      "buzz": 4,
+      "reason": "Coaches the Warriors after the Draymond Green–Anthony Davis trade"
+    },
+    {
+      "name": "Luca de Meo",
+      "buzz": 3,
+      "reason": "Apologised for remarks about Kering's top customers"
+    },
+    {
+      "name": "Gary Anderson (darts player)",
+      "buzz": 2,
+      "reason": ""
+    },
+    {
+      "name": "Lil Wayne",
+      "buzz": 1,
+      "reason": "Set to receive the first Hollywood Walk of Fame star of 2027"
     }
   ],
   "hide": []
