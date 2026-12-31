@@ -1,256 +1,256 @@
 {
   "version": 1,
-  "updated": "2026-12-31T14:04:58Z",
+  "updated": "2026-12-31T23:03:23Z",
   "people": [
     {
       "name": "Donald Trump",
       "buzz": 100,
-      "reason": "Hosted Latin American leaders at Mar-a-Lago who backed US action on Cuba"
+      "reason": "The White House shared a recap of the administration's 2026 actions on New Year's Eve"
     },
     {
-      "name": "Elon Musk",
-      "buzz": 95,
-      "reason": "xAI's new Grok 5 model is trending worldwide on X"
-    },
-    {
-      "name": "Jaehyun",
-      "buzz": 91,
+      "name": "Sanae Takaichi",
+      "buzz": 82,
       "reason": ""
-    },
-    {
-      "name": "Winter (singer)",
-      "buzz": 89,
-      "reason": "Fans are celebrating her birthday with worldwide trends on X"
-    },
-    {
-      "name": "Moisés Caicedo",
-      "buzz": 87,
-      "reason": ""
-    },
-    {
-      "name": "Florian Wirtz",
-      "buzz": 85,
-      "reason": "Scored once and set up two in Liverpool's 5-2 comeback win at Aston Villa"
     },
     {
       "name": "Masato Sakai",
-      "buzz": 83,
+      "buzz": 74,
       "reason": "Trending on X during NHK's year-end Kōhaku Uta Gassen broadcast"
     },
     {
-      "name": "Marcus Rashford",
-      "buzz": 81,
-      "reason": "Scored inside two minutes as Manchester United beat Sunderland 2-0"
+      "name": "Jimin",
+      "buzz": 69,
+      "reason": "Shared a New Year photo set on Instagram"
     },
     {
-      "name": "Kobbie Mainoo",
-      "buzz": 79,
+      "name": "Elon Musk",
+      "buzz": 64,
+      "reason": "xAI's new Grok 5 model is trending worldwide on X"
+    },
+    {
+      "name": "Javier Milei",
+      "buzz": 55,
+      "reason": "Joined Donald Trump at a Mar-a-Lago summit backing US action on Cuba"
+    },
+    {
+      "name": "Peter Obi",
+      "buzz": 54,
       "reason": ""
     },
     {
       "name": "Takanori Nishikawa",
-      "buzz": 77,
-      "reason": "Trending on X during NHK's year-end Kōhaku Uta Gassen broadcast"
-    },
-    {
-      "name": "Harry Maguire",
-      "buzz": 75,
-      "reason": "A Premier League panel ruled the penalty he won against Arsenal was wrongly given"
-    },
-    {
-      "name": "Hyde (musician)",
-      "buzz": 73,
-      "reason": "Trending on X during NHK's year-end Kōhaku Uta Gassen broadcast"
-    },
-    {
-      "name": "Karina (South Korean singer)",
-      "buzz": 71,
-      "reason": "Co-hosted MBC Gayo Daejejeon on New Year's Eve"
-    },
-    {
-      "name": "Bruno Fernandes",
-      "buzz": 69,
-      "reason": "Sealed Manchester United's 2-0 win over Sunderland"
-    },
-    {
-      "name": "Takuro Yoshida",
-      "buzz": 67,
-      "reason": "Trending on X during NHK's year-end Kōhaku Uta Gassen broadcast"
-    },
-    {
-      "name": "Sayuri Ishikawa",
-      "buzz": 65,
-      "reason": "Trending on X during NHK's year-end Kōhaku Uta Gassen broadcast"
-    },
-    {
-      "name": "Myles Lewis-Skelly",
-      "buzz": 63,
-      "reason": ""
-    },
-    {
-      "name": "Chanmina",
-      "buzz": 61,
-      "reason": "Trending on X during NHK's year-end Kōhaku Uta Gassen broadcast"
-    },
-    {
-      "name": "Koshi Inaba",
-      "buzz": 59,
-      "reason": "Trending on X during NHK's year-end Kōhaku Uta Gassen broadcast"
-    },
-    {
-      "name": "João Pedro (footballer, born 2001)",
-      "buzz": 57,
-      "reason": "Headed in with his first touch off the bench in Chelsea's 4-0 win over Ipswich"
-    },
-    {
-      "name": "Omoyele Sowore",
-      "buzz": 55,
-      "reason": ""
-    },
-    {
-      "name": "Alex Ferguson",
       "buzz": 53,
-      "reason": ""
+      "reason": "Trending on X during NHK's year-end Kōhaku Uta Gassen broadcast"
     },
     {
-      "name": "Rahul Gandhi",
+      "name": "Bola Tinubu",
       "buzz": 51,
       "reason": ""
     },
     {
-      "name": "Tetsuya Komuro",
-      "buzz": 49,
-      "reason": "Trending on X during NHK's year-end Kōhaku Uta Gassen broadcast"
-    },
-    {
-      "name": "Ruben Amorim",
-      "buzz": 47,
+      "name": "Marco Rubio",
+      "buzz": 50,
       "reason": ""
     },
     {
-      "name": "Mario Cristobal",
+      "name": "Winter (singer)",
+      "buzz": 49,
+      "reason": "Fans are celebrating her birthday with worldwide trends on X"
+    },
+    {
+      "name": "Barack Obama",
       "buzz": 45,
-      "reason": "His Miami side lost to Utah in the Fiesta Bowl playoff quarter-final"
+      "reason": ""
     },
     {
-      "name": "Victor Wembanyama",
+      "name": "Lionel Messi",
+      "buzz": 44,
+      "reason": ""
+    },
+    {
+      "name": "Vladimir Putin",
       "buzz": 43,
-      "reason": "Spurs' Christmas win over the Knicks set an NBA viewership record"
+      "reason": ""
     },
     {
-      "name": "Josh Allen",
+      "name": "IShowSpeed",
+      "buzz": 42,
+      "reason": ""
+    },
+    {
+      "name": "Jaehyun",
       "buzz": 41,
-      "reason": "Led a Christmas comeback win for the Buffalo Bills"
+      "reason": ""
     },
     {
-      "name": "Charles Soludo",
+      "name": "Benjamin Netanyahu",
       "buzz": 40,
       "reason": ""
     },
     {
-      "name": "Lil Wayne",
+      "name": "Karina (South Korean singer)",
       "buzz": 39,
-      "reason": "Will receive the first Hollywood Walk of Fame star of 2027"
+      "reason": "Co-hosted MBC Gayo Daejejeon on New Year's Eve"
     },
     {
-      "name": "Sergio Agüero",
+      "name": "Alberto Núñez Feijóo",
       "buzz": 38,
+      "reason": "Set out a position on Cuba ahead of his investiture as Spain's prime minister"
+    },
+    {
+      "name": "Wizkid",
+      "buzz": 37,
+      "reason": "Shared stills from his 'Feel Alright' music video on New Year's Eve"
+    },
+    {
+      "name": "Takuro Yoshida",
+      "buzz": 34,
+      "reason": "Trending on X during NHK's year-end Kōhaku Uta Gassen broadcast"
+    },
+    {
+      "name": "Koshi Inaba",
+      "buzz": 33,
+      "reason": "Trending on X during NHK's year-end Kōhaku Uta Gassen broadcast"
+    },
+    {
+      "name": "Cristiano Ronaldo",
+      "buzz": 32,
       "reason": ""
     },
     {
-      "name": "Jaxon Smith-Njigba",
-      "buzz": 37,
-      "reason": "Leads the NFL with 1,734 receiving yards through 15 games"
-    },
-    {
-      "name": "Odunlade Adekola",
-      "buzz": 36,
-      "reason": "Turned 50 on 31 December"
-    },
-    {
-      "name": "Femi Adebayo",
-      "buzz": 35,
-      "reason": "Turned 50 on 31 December"
-    },
-    {
-      "name": "Mike Brown (basketball, born 1970)",
-      "buzz": 34,
-      "reason": "Ejected during the Knicks' game against the Utah Jazz"
-    },
-    {
-      "name": "Sydney Sweeney",
-      "buzz": 33,
-      "reason": "Was the most-searched film actor on Google worldwide in 2026"
-    },
-    {
-      "name": "Thom Tillis",
-      "buzz": 32,
-      "reason": "Criticised the US military strikes on Cuba in his final days in the Senate"
-    },
-    {
-      "name": "Thibaut Courtois",
+      "name": "Narendra Modi",
       "buzz": 31,
       "reason": ""
     },
     {
-      "name": "IU (entertainer)",
-      "buzz": 30,
-      "reason": "Fans joined a thumbs-down challenge inspired by a lyric from her new album"
-    },
-    {
-      "name": "Kashim Shettima",
+      "name": "Chanmina",
       "buzz": 29,
-      "reason": ""
+      "reason": "Trending on X during NHK's year-end Kōhaku Uta Gassen broadcast"
     },
     {
-      "name": "Sanae Takaichi",
+      "name": "Zohran Mamdani",
       "buzz": 28,
       "reason": ""
     },
     {
-      "name": "Uba Sani",
+      "name": "Taylor Swift",
       "buzz": 27,
       "reason": ""
     },
     {
-      "name": "Ben Stokes",
-      "buzz": 26,
+      "name": "Kylian Mbappé",
+      "buzz": 25,
       "reason": ""
     },
     {
-      "name": "Park Bo-gum",
-      "buzz": 25,
-      "reason": "Shared New Year campaign images for Omega and Shinhan Life"
-    },
-    {
-      "name": "Joe Burrow",
+      "name": "Atiku Abubakar",
       "buzz": 24,
-      "reason": "His Bengals face the Ravens on New Year's Eve with the AFC North title at stake"
+      "reason": ""
     },
     {
-      "name": "Dan Campbell",
+      "name": "Moisés Caicedo",
       "buzz": 23,
-      "reason": "Voted by NFL players as the head coach they would most like to play for"
+      "reason": ""
     },
     {
-      "name": "Rayan Cherki",
+      "name": "Pete Hegseth",
       "buzz": 22,
       "reason": ""
     },
     {
-      "name": "Myles Garrett",
+      "name": "Volodymyr Zelenskyy",
       "buzz": 21,
       "reason": ""
     },
     {
-      "name": "Zia Yusuf",
+      "name": "Victor Wembanyama",
       "buzz": 20,
+      "reason": "Spurs' Christmas win over the Knicks set an NBA viewership record"
+    },
+    {
+      "name": "Marcus Rashford",
+      "buzz": 19,
+      "reason": "Scored inside two minutes as Manchester United beat Sunderland 2-0"
+    },
+    {
+      "name": "Ariana Grande",
+      "buzz": 18,
       "reason": ""
     },
     {
-      "name": "Javier Milei",
-      "buzz": 19,
-      "reason": "Joined Donald Trump at a Mar-a-Lago summit backing US action on Cuba"
+      "name": "Tetsuya Komuro",
+      "buzz": 17,
+      "reason": "Trending on X during NHK's year-end Kōhaku Uta Gassen broadcast"
+    },
+    {
+      "name": "João Pedro (footballer, born 2001)",
+      "buzz": 16,
+      "reason": "Headed in with his first touch off the bench in Chelsea's 4-0 win over Ipswich"
+    },
+    {
+      "name": "Omoyele Sowore",
+      "buzz": 15,
+      "reason": ""
+    },
+    {
+      "name": "Gavin Newsom",
+      "buzz": 14,
+      "reason": ""
+    },
+    {
+      "name": "Rahul Gandhi",
+      "buzz": 13,
+      "reason": ""
+    },
+    {
+      "name": "Lamine Yamal",
+      "buzz": 12,
+      "reason": ""
+    },
+    {
+      "name": "Dua Lipa",
+      "buzz": 11,
+      "reason": ""
+    },
+    {
+      "name": "Shah Rukh Khan",
+      "buzz": 10,
+      "reason": ""
+    },
+    {
+      "name": "Asuka Saitō",
+      "buzz": 9,
+      "reason": ""
+    },
+    {
+      "name": "Kobbie Mainoo",
+      "buzz": 8,
+      "reason": ""
+    },
+    {
+      "name": "Erling Haaland",
+      "buzz": 7,
+      "reason": ""
+    },
+    {
+      "name": "Florian Wirtz",
+      "buzz": 6,
+      "reason": "Scored once and set up two in Liverpool's 5-2 comeback win at Aston Villa"
+    },
+    {
+      "name": "Thibaut Courtois",
+      "buzz": 5,
+      "reason": ""
+    },
+    {
+      "name": "Alex Ferguson",
+      "buzz": 4,
+      "reason": ""
+    },
+    {
+      "name": "Delcy Rodríguez",
+      "buzz": 3,
+      "reason": ""
     }
   ],
   "hide": []
