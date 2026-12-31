@@ -1,256 +1,256 @@
 {
   "version": 1,
-  "updated": "2026-12-30T20:06:37Z",
+  "updated": "2026-12-31T04:56:07Z",
   "people": [
     {
       "name": "Donald Trump",
       "buzz": 100,
-      "reason": "Signed a Shield of the Americas declaration on Cuba with 14 nations at Mar-a-Lago"
-    },
-    {
-      "name": "V (singer)",
-      "buzz": 99,
-      "reason": "Celebrated his 31st birthday on 30 December"
-    },
-    {
-      "name": "Bola Tinubu",
-      "buzz": 89,
-      "reason": "Urged Nigerians to judge his administration by its projects at an Abuja interchange launch"
-    },
-    {
-      "name": "Draymond Green",
-      "buzz": 85,
-      "reason": "Traded by the Golden State Warriors to the Washington Wizards in a deal for Anthony Davis"
-    },
-    {
-      "name": "LeBron James",
-      "buzz": 83,
-      "reason": ""
+      "reason": "Ordered precision strikes on Cuban military sites and signed an Americas declaration on Cuba"
     },
     {
       "name": "Elon Musk",
-      "buzz": 80,
-      "reason": ""
+      "buzz": 93,
+      "reason": "Announced the Grok 5 AI model, now in beta for select users"
     },
     {
-      "name": "Baekhyun",
-      "buzz": 79,
-      "reason": "Leaving EXO when his SM Entertainment contract ends on 7 January 2027"
-    },
-    {
-      "name": "Chuck Schumer",
-      "buzz": 78,
-      "reason": "Assigned John Fetterman a seat on the Senate Foreign Relations Committee"
-    },
-    {
-      "name": "Mikel Arteta",
-      "buzz": 75,
-      "reason": "Arsenal manager as the club sit top of the Premier League"
-    },
-    {
-      "name": "Narendra Modi",
-      "buzz": 73,
-      "reason": ""
-    },
-    {
-      "name": "Seyi Vibez",
-      "buzz": 71,
-      "reason": ""
-    },
-    {
-      "name": "Peter Obi",
-      "buzz": 70,
-      "reason": "Donated ₦10 million to a nursing school in Enugu during campaign stops"
-    },
-    {
-      "name": "John Fetterman",
-      "buzz": 68,
-      "reason": "Given a seat on the Senate Foreign Relations Committee"
-    },
-    {
-      "name": "Bukayo Saka",
-      "buzz": 65,
-      "reason": ""
-    },
-    {
-      "name": "Nayib Bukele",
-      "buzz": 64,
-      "reason": ""
-    },
-    {
-      "name": "Drake (musician)",
-      "buzz": 63,
-      "reason": "Shared a snippet of a new track, Piece of Me"
+      "name": "V (singer)",
+      "buzz": 89,
+      "reason": "Fans marked his 31st birthday on 30 December with global tributes and trends"
     },
     {
       "name": "Marcus Rashford",
-      "buzz": 59,
-      "reason": "Scored inside the first minute for Manchester United against Sunderland"
+      "buzz": 86,
+      "reason": "Scored as Manchester United beat Sunderland 2-0 at Old Trafford"
     },
     {
-      "name": "Wizkid",
-      "buzz": 54,
+      "name": "Tyrone Mings",
+      "buzz": 83,
+      "reason": "Sent off as Aston Villa lost 5-2 to Liverpool at Villa Park"
+    },
+    {
+      "name": "Federico Chiesa",
+      "buzz": 81,
+      "reason": "Scored with his first touch in Liverpool's 5-2 comeback win at Aston Villa"
+    },
+    {
+      "name": "Florian Wirtz",
+      "buzz": 78,
+      "reason": "Matched Özil and De Bruyne for chances created in his first 50 Premier League games"
+    },
+    {
+      "name": "Mike Brown (basketball, born 1970)",
+      "buzz": 76,
+      "reason": "Ejected during the Knicks' game against the Utah Jazz in Salt Lake City"
+    },
+    {
+      "name": "Mikel Arteta",
+      "buzz": 74,
       "reason": ""
     },
     {
-      "name": "Miguel Díaz-Canel",
-      "buzz": 53,
-      "reason": "Cuba's president as the US carried out strikes on Cuban military sites"
-    },
-    {
-      "name": "Xiumin",
-      "buzz": 51,
-      "reason": "Leaving EXO when his SM Entertainment contract ends on 7 January 2027"
-    },
-    {
-      "name": "Abdul El-Sayed",
-      "buzz": 46,
-      "reason": "Incoming Michigan senator assigned to Banking, Commerce, HELP and Small Business committees"
-    },
-    {
-      "name": "Andy Burnham",
-      "buzz": 45,
-      "reason": "His government's Hope for Britain plan faces criticism amid rising energy bills"
-    },
-    {
-      "name": "Anthony Davis",
-      "buzz": 44,
-      "reason": "Acquired by the Golden State Warriors from the Washington Wizards in a blockbuster trade"
-    },
-    {
-      "name": "Viktor Gyökeres",
-      "buzz": 43,
+      "name": "Moisés Caicedo",
+      "buzz": 72,
       "reason": ""
     },
     {
-      "name": "Luke Littler",
-      "buzz": 38,
-      "reason": ""
-    },
-    {
-      "name": "Bryan Mbeumo",
-      "buzz": 37,
-      "reason": ""
-    },
-    {
-      "name": "Harry Maguire",
-      "buzz": 36,
-      "reason": ""
-    },
-    {
-      "name": "Raúl Castro",
-      "buzz": 35,
-      "reason": ""
-    },
-    {
-      "name": "Piero Hincapié",
-      "buzz": 29,
-      "reason": ""
-    },
-    {
-      "name": "Pope Leo XIV",
-      "buzz": 28,
-      "reason": "Held his final general audience of 2026"
-    },
-    {
-      "name": "Stephen Curry",
-      "buzz": 25,
-      "reason": ""
-    },
-    {
-      "name": "Tom Holland",
-      "buzz": 23,
-      "reason": ""
+      "name": "Mario Cristobal",
+      "buzz": 70,
+      "reason": "His Miami side lost 35-18 to Utah in the Fiesta Bowl playoff quarter-final"
     },
     {
       "name": "Bruno Fernandes",
-      "buzz": 22,
-      "reason": "Chasing Mesut Özil's Premier League assist record as United hosted Sunderland"
-    },
-    {
-      "name": "Rema (musician)",
-      "buzz": 21,
-      "reason": "Released the official music video for Velvet"
-    },
-    {
-      "name": "Myles Lewis-Skelly",
-      "buzz": 20,
-      "reason": ""
+      "buzz": 69,
+      "reason": "Scored in Manchester United's 2-0 win over Sunderland"
     },
     {
       "name": "Mauricio Pochettino",
-      "buzz": 19,
-      "reason": "Manchester United manager as the side hosted Sunderland at Old Trafford"
+      "buzz": 67,
+      "reason": "Earned back-to-back wins as Manchester United head coach"
     },
     {
-      "name": "Kristaps Porziņģis",
-      "buzz": 18,
-      "reason": "Part of the Warriors–Wizards trade involving Draymond Green and Anthony Davis"
+      "name": "Harry Maguire",
+      "buzz": 65,
+      "reason": "Involved in a debated penalty incident in United's 2-0 win over Sunderland"
     },
     {
-      "name": "Ryan Gosling",
-      "buzz": 16,
-      "reason": "Leads Marvel's Ghost Rider film, with Connor Storrie cast as the villain"
+      "name": "Alexander Isak",
+      "buzz": 63,
+      "reason": ""
     },
     {
-      "name": "Keir Starmer",
-      "buzz": 14,
+      "name": "Martin Ødegaard",
+      "buzz": 62,
+      "reason": ""
+    },
+    {
+      "name": "David Raya",
+      "buzz": 60,
+      "reason": ""
+    },
+    {
+      "name": "Alexis Mac Allister",
+      "buzz": 59,
+      "reason": "Was fouled in the incident that led to Tyrone Mings' red card at Villa Park"
+    },
+    {
+      "name": "Jeremie Frimpong",
+      "buzz": 58,
+      "reason": ""
+    },
+    {
+      "name": "Josh Allen",
+      "buzz": 56,
+      "reason": "Leads MVP talk as the Buffalo Bills top the NFL power rankings at 13-2"
+    },
+    {
+      "name": "Luka Dončić",
+      "buzz": 55,
+      "reason": "Scored 40 points as the Lakers beat the Rockets"
+    },
+    {
+      "name": "Bijan Robinson",
+      "buzz": 54,
+      "reason": "Set to return for the Falcons against the Saints"
+    },
+    {
+      "name": "Mikal Bridges",
+      "buzz": 52,
+      "reason": "Led the Knicks' hot start against the Utah Jazz"
+    },
+    {
+      "name": "Devin Booker",
+      "buzz": 51,
+      "reason": ""
+    },
+    {
+      "name": "Michael Irvin",
+      "buzz": 50,
       "reason": ""
     },
     {
       "name": "Rupert Lowe",
-      "buzz": 13,
+      "buzz": 48,
       "reason": "Named Politico's Backbencher of the Year"
     },
     {
-      "name": "Paul Pierce",
-      "buzz": 11,
-      "reason": "Responded to a viral debate comparing his career with Draymond Green's"
+      "name": "Thom Tillis",
+      "buzz": 47,
+      "reason": "Spoke out against the US military strikes on Cuba"
     },
     {
-      "name": "Connor Storrie",
-      "buzz": 10,
-      "reason": "Cast as the villain in Marvel's Ghost Rider opposite Ryan Gosling"
+      "name": "Bola Tinubu",
+      "buzz": 46,
+      "reason": "Urged peace ahead of Nigeria's January 2027 elections"
     },
     {
-      "name": "Mariah Carey",
-      "buzz": 9,
-      "reason": "Her Christmas hit is back at the top of the charts"
-    },
-    {
-      "name": "Moses Moody",
-      "buzz": 7,
-      "reason": "Part of the Warriors–Wizards trade involving Draymond Green and Anthony Davis"
-    },
-    {
-      "name": "Byrum Brown",
-      "buzz": 6,
+      "name": "Wizkid",
+      "buzz": 45,
       "reason": ""
     },
     {
-      "name": "Ally McCoist",
-      "buzz": 5,
+      "name": "Sanae Takaichi",
+      "buzz": 44,
       "reason": ""
     },
     {
-      "name": "Steve Kerr",
-      "buzz": 4,
-      "reason": "Coaches the Warriors after the Draymond Green–Anthony Davis trade"
+      "name": "Peter Obi",
+      "buzz": 42,
+      "reason": "Donated ₦10 million to a nursing school in Enugu"
     },
     {
-      "name": "Luca de Meo",
-      "buzz": 3,
-      "reason": "Apologised for remarks about Kering's top customers"
-    },
-    {
-      "name": "Gary Anderson (darts player)",
-      "buzz": 2,
+      "name": "Rahul Gandhi",
+      "buzz": 41,
       "reason": ""
     },
     {
-      "name": "Lil Wayne",
-      "buzz": 1,
-      "reason": "Set to receive the first Hollywood Walk of Fame star of 2027"
+      "name": "Ed Miliband",
+      "buzz": 40,
+      "reason": "Appeared on a podcast with Paloma Faith"
+    },
+    {
+      "name": "Muhoozi Kainerugaba",
+      "buzz": 39,
+      "reason": "Warned he would disable Starlink in Uganda over the US strikes on Cuba"
+    },
+    {
+      "name": "Palmer Luckey",
+      "buzz": 38,
+      "reason": "Responded to Emmanuel Macron with a Normandy landing photo"
+    },
+    {
+      "name": "Emmanuel Macron",
+      "buzz": 37,
+      "reason": ""
+    },
+    {
+      "name": "Lingling Kwong",
+      "buzz": 36,
+      "reason": "Topped Thailand's Suan Dusit celebrity poll for 2026"
+    },
+    {
+      "name": "IU (entertainer)",
+      "buzz": 35,
+      "reason": "Teased her sixth album ahead of a January release"
+    },
+    {
+      "name": "Lee Know",
+      "buzz": 34,
+      "reason": "Announced his debut solo album KNOW for 19 January"
+    },
+    {
+      "name": "Selena Gomez",
+      "buzz": 33,
+      "reason": "Her posts led Instagram's 2026 Top Nine with 119 million likes"
+    },
+    {
+      "name": "Odunlade Adekola",
+      "buzz": 32,
+      "reason": "Turned 50 on 31 December"
+    },
+    {
+      "name": "Femi Adebayo",
+      "buzz": 31,
+      "reason": "Turned 50 on 31 December"
+    },
+    {
+      "name": "Cha Eun-woo",
+      "buzz": 30,
+      "reason": "Fans are counting down to his military discharge and 2027 comeback"
+    },
+    {
+      "name": "Hudson Williams",
+      "buzz": 29,
+      "reason": "Named with Dylan O'Brien in a thriller on 2027 most-anticipated film lists"
+    },
+    {
+      "name": "Dylan O'Brien",
+      "buzz": 28,
+      "reason": "Named with Hudson Williams in a thriller on 2027 most-anticipated film lists"
+    },
+    {
+      "name": "Priya Bhavani Shankar",
+      "buzz": 27,
+      "reason": "Celebrated her 37th birthday on 31 December"
+    },
+    {
+      "name": "Eden Hazard",
+      "buzz": 26,
+      "reason": "Compared his dribbling to Cristiano Ronaldo's peak"
+    },
+    {
+      "name": "Dan Campbell",
+      "buzz": 25,
+      "reason": "Picked by NFL players as the top coach to play for"
+    },
+    {
+      "name": "Stephen Miller",
+      "buzz": 24,
+      "reason": ""
+    },
+    {
+      "name": "Clairo",
+      "buzz": 23,
+      "reason": "Teased a new album with an Instagram post"
     }
   ],
   "hide": []
