@@ -1,256 +1,251 @@
 {
   "version": 1,
-  "updated": "2027-01-01T07:55:26Z",
+  "updated": "2027-01-01T17:00:09Z",
   "people": [
     {
       "name": "Donald Trump",
       "buzz": 100,
-      "reason": "Hosted Javier Milei and Nayib Bukele at Mar-a-Lago for regional security talks"
-    },
-    {
-      "name": "Ariana Grande",
-      "buzz": 98,
-      "reason": "Released the complete live album of her petal tour on streaming platforms"
-    },
-    {
-      "name": "Joe Burrow",
-      "buzz": 97,
-      "reason": "Led the Bengals to an overtime win over the Ravens that clinched the AFC North title"
-    },
-    {
-      "name": "V (singer)",
-      "buzz": 95,
-      "reason": "His Harper's Bazaar Korea editorial photos were widely shared by fans"
+      "reason": "Delivered a New Year's address and raised tariffs on Canadian vehicles to 35 percent"
     },
     {
       "name": "Cristiano Ronaldo",
-      "buzz": 93,
-      "reason": "Al-Nassr is planning an on-pitch ceremony for when he reaches 1,000 official goals"
+      "buzz": 97,
+      "reason": "Scored twice as Al Nassr beat Al Hilal 2-0 in the Riyadh derby, moving closer to 1,000 career goals"
     },
     {
-      "name": "Lee Zeldin",
-      "buzz": 92,
-      "reason": "Named acting US ambassador to the United Nations by President Trump"
-    },
-    {
-      "name": "Ja'Marr Chase",
-      "buzz": 90,
-      "reason": "Trending after the Bengals' overtime win over the Ravens clinched the AFC North"
-    },
-    {
-      "name": "Winter (singer)",
-      "buzz": 89,
-      "reason": "Celebrated her 26th birthday and released a cover of a JANNABI song"
-    },
-    {
-      "name": "Anthony Hopkins",
-      "buzz": 87,
-      "reason": "Celebrated his 89th birthday"
-    },
-    {
-      "name": "Javier Milei",
-      "buzz": 85,
-      "reason": "Met Donald Trump and Nayib Bukele at Mar-a-Lago for regional security talks"
-    },
-    {
-      "name": "Nayib Bukele",
-      "buzz": 84,
-      "reason": "Met Donald Trump and Javier Milei at Mar-a-Lago for regional security talks"
+      "name": "Joe Burrow",
+      "buzz": 94,
+      "reason": "Led the Bengals to a 37-30 overtime win over the Ravens to clinch the AFC North"
     },
     {
       "name": "Elon Musk",
-      "buzz": 82,
-      "reason": "Trending on X alongside discussion of Grok 5"
+      "buzz": 92,
+      "reason": "Shared his outlook for 2027 as Grok 5 trended worldwide"
     },
     {
-      "name": "Karina (South Korean singer)",
-      "buzz": 80,
-      "reason": "Co-hosted the MBC Gayo Daejejeon year-end music show"
+      "name": "RM (musician)",
+      "buzz": 90,
+      "reason": ""
     },
     {
-      "name": "Xiao Zhan",
-      "buzz": 79,
-      "reason": "Performed at Dragon TV's 2027 New Year's Eve gala"
-    },
-    {
-      "name": "Moisés Caicedo",
-      "buzz": 77,
-      "reason": "Scored twice in Chelsea's 4-0 win over Ipswich Town"
-    },
-    {
-      "name": "Florian Wirtz",
-      "buzz": 76,
-      "reason": "Scored once and assisted twice in Liverpool's 5-2 win over Aston Villa"
-    },
-    {
-      "name": "Devin Booker",
-      "buzz": 74,
-      "reason": "Scored 37 points as the Suns beat the Knicks on New Year's Eve"
-    },
-    {
-      "name": "Andy Burnham",
-      "buzz": 72,
-      "reason": "Set out his Hope for Britain plan in a New Year message"
+      "name": "V (singer)",
+      "buzz": 88,
+      "reason": ""
     },
     {
       "name": "Volodymyr Zelenskyy",
-      "buzz": 71,
-      "reason": "Ukraine welcomed home prisoners freed in a US-brokered exchange with Russia"
+      "buzz": 86,
+      "reason": "Gave a New Year's address thanking Ukraine's defenders, rescuers and medics"
     },
     {
-      "name": "Luiz Inácio Lula da Silva",
-      "buzz": 69,
-      "reason": "His comments on Donald Trump during a Brazilian broadcast drew wide attention"
+      "name": "Wonwoo",
+      "buzz": 84,
+      "reason": ""
     },
     {
-      "name": "Taylor Swift",
-      "buzz": 67,
-      "reason": "Her song New Year's Day was widely shared by fans as 2027 began"
+      "name": "Erling Haaland",
+      "buzz": 82,
+      "reason": "Finished 2026 as the Premier League's top scorer of the calendar year with 24 goals"
     },
     {
-      "name": "Lil Wayne",
-      "buzz": 66,
-      "reason": "Announced as the first Hollywood Walk of Fame star recipient of 2027"
+      "name": "Moisés Caicedo",
+      "buzz": 80,
+      "reason": "Scored twice in Chelsea's 4-0 win over Ipswich Town"
     },
     {
-      "name": "Vidya Balan",
-      "buzz": 64,
-      "reason": "Celebrated her 48th birthday"
+      "name": "Bukayo Saka",
+      "buzz": 78,
+      "reason": ""
     },
     {
-      "name": "Hunter Schafer",
-      "buzz": 62,
-      "reason": "Celebrated her 28th birthday"
+      "name": "Jannik Sinner",
+      "buzz": 76,
+      "reason": ""
+    },
+    {
+      "name": "Carlos Alcaraz",
+      "buzz": 74,
+      "reason": "Awarded a gold medal by Spain's Consejo Superior de Deportes"
+    },
+    {
+      "name": "Nigel Farage",
+      "buzz": 72,
+      "reason": "Set out Reform UK's outlook for 2027 in a New Year message"
     },
     {
       "name": "Rupert Lowe",
-      "buzz": 61,
-      "reason": "Topped a GB Politics online poll of favourite politicians for 2026"
+      "buzz": 70,
+      "reason": "Outlined Restore Britain's priorities for 2027 in a New Year post"
     },
     {
-      "name": "Mark Carney",
-      "buzz": 59,
-      "reason": "Shared a New Year message reflecting on Canada's year"
+      "name": "Vidya Balan",
+      "buzz": 68,
+      "reason": "Marked her 48th birthday with tributes from fans and production houses"
     },
     {
-      "name": "William Ruto",
-      "buzz": 58,
-      "reason": "Delivered New Year messages from Kakamega"
+      "name": "Park Hyung-sik",
+      "buzz": 66,
+      "reason": "Marked the New Year with a post featuring a Jung Kook song"
     },
     {
-      "name": "Gadi Eisenkot",
-      "buzz": 56,
-      "reason": ""
+      "name": "Jisoo",
+      "buzz": 64,
+      "reason": "Shared New Year messages with fans on social media"
     },
     {
-      "name": "Benjamin Netanyahu",
-      "buzz": 54,
-      "reason": ""
+      "name": "Xabi Alonso",
+      "buzz": 62,
+      "reason": "Chelsea enter the January transfer window seventh in the Premier League under his management"
     },
     {
-      "name": "Jalen Brunson",
-      "buzz": 53,
-      "reason": "The Knicks fell to 17-17 after a New Year's Eve loss to the Suns"
-    },
-    {
-      "name": "Jamal Murray",
-      "buzz": 51,
-      "reason": "Scored 32 points in the Nuggets' win over the Timberwolves"
+      "name": "Mikel Arteta",
+      "buzz": 60,
+      "reason": "Arsenal start 2027 top of the Premier League as the January transfer window opens"
     },
     {
       "name": "Josh Allen",
-      "buzz": 49,
-      "reason": "Leads a survey of NFL executives in the MVP race"
+      "buzz": 58,
+      "reason": "The Bills enter 2027 at 13-2, top of the AFC East"
     },
     {
-      "name": "Narendra Modi",
+      "name": "Hannah Hidalgo",
+      "buzz": 56,
+      "reason": "Scored 33 points in Notre Dame's comeback win over Cal"
+    },
+    {
+      "name": "Luka Dončić",
+      "buzz": 54,
+      "reason": "Posted 36 points and 11 assists as the Lakers beat the Pelicans 116-111"
+    },
+    {
+      "name": "Austin Reaves",
+      "buzz": 52,
+      "reason": "Scored 33 points in the Lakers' win over the Pelicans"
+    },
+    {
+      "name": "Shai Gilgeous-Alexander",
+      "buzz": 50,
+      "reason": "Scored 40 points in the Thunder's 116-104 win over the Bucks"
+    },
+    {
+      "name": "Anthony Davis",
       "buzz": 48,
-      "reason": "Led birthday tributes to cabinet ministers on New Year's Day"
+      "reason": "Traded to the Warriors in a deal that sent Draymond Green to the Wizards"
     },
     {
-      "name": "Jyotiraditya Scindia",
+      "name": "Draymond Green",
       "buzz": 46,
-      "reason": "Celebrated his birthday on New Year's Day"
+      "reason": "Traded by the Warriors to the Wizards in a deal for Anthony Davis"
     },
     {
-      "name": "Pawan Kalyan",
+      "name": "William Ruto",
       "buzz": 44,
-      "reason": "Supporters highlighted his 2026 rural development record"
+      "reason": "Challenged the opposition on its agenda ahead of Kenya's 2027 election"
     },
     {
       "name": "Edwin Sifuna",
-      "buzz": 43,
-      "reason": "Building support in Western Kenya ahead of the 2027 election"
-    },
-    {
-      "name": "Rigathi Gachagua",
-      "buzz": 41,
-      "reason": "Delivered a live New Year address to Kenyans"
+      "buzz": 42,
+      "reason": ""
     },
     {
       "name": "Bola Tinubu",
       "buzz": 40,
-      "reason": "His party held a rally in Taraba ahead of Nigeria's 2027 election"
+      "reason": "Nigeria prepares for its presidential election on 16 January"
     },
     {
-      "name": "Atiku Abubakar",
+      "name": "Stephen Miller",
       "buzz": 38,
-      "reason": "Features in debate ahead of Nigeria's 2027 presidential election"
+      "reason": "Announced NSPM-7 as a White House priority for 2027"
     },
     {
-      "name": "Zhao Lusi",
+      "name": "Sanae Takaichi",
       "buzz": 36,
-      "reason": "Directing and starring in the Youku drama Farewell Letter"
+      "reason": ""
     },
     {
-      "name": "Park Hyung-sik",
-      "buzz": 35,
-      "reason": "Shared a New Year post that fans widely celebrated"
+      "name": "Miguel Díaz-Canel",
+      "buzz": 34,
+      "reason": "Marked the 68th anniversary of the Cuban Revolution"
     },
     {
-      "name": "Hudson Williams",
-      "buzz": 33,
-      "reason": "Photos from his Wonderland magazine cover shoot were shared by fans"
+      "name": "Pope Leo XIV",
+      "buzz": 32,
+      "reason": "Gave his first Angelus address of 2027"
     },
     {
-      "name": "Bruno Fernandes",
-      "buzz": 31,
-      "reason": "Ended 2026 with 19 Premier League assists, one short of the calendar-year record"
-    },
-    {
-      "name": "Mikel Arteta",
+      "name": "Robert Eggers",
       "buzz": 30,
-      "reason": "Arsenal began 2027 top of the Premier League"
+      "reason": "His film Werwulf has been banned in India over its graphic content"
     },
     {
-      "name": "Ken Paxton",
+      "name": "Ranveer Singh",
       "buzz": 28,
-      "reason": "Released a final record on his last day as Texas attorney general"
+      "reason": ""
     },
     {
-      "name": "Andy Beshear",
-      "buzz": 27,
-      "reason": "Preparing for a possible 2028 presidential run"
+      "name": "Jun (Chinese entertainer)",
+      "buzz": 26,
+      "reason": "Performed a duet with Hou Minghao on the music show Crush of Music"
     },
     {
-      "name": "Anderson Cooper",
-      "buzz": 25,
-      "reason": "Co-hosted CNN's New Year's Eve coverage"
+      "name": "Hou Minghao",
+      "buzz": 24,
+      "reason": "Performed a duet with Wen Junhui on the music show Crush of Music"
     },
     {
-      "name": "Andy Cohen",
-      "buzz": 23,
-      "reason": "Co-hosted CNN's New Year's Eve coverage"
-    },
-    {
-      "name": "Jools Holland",
+      "name": "Liu Yuning",
       "buzz": 22,
-      "reason": "Hosted his annual Hootenanny on New Year's Eve"
+      "reason": "Performed at Jiangsu TV's New Year's Eve gala"
     },
     {
-      "name": "Dua Lipa",
+      "name": "Taemin",
       "buzz": 20,
-      "reason": "Fans shared her 2026 highlights as New Year inspiration"
+      "reason": "Named by Forbes among the top K-pop albums of 2026"
+    },
+    {
+      "name": "Baekhyun",
+      "buzz": 18,
+      "reason": "SM Entertainment announced his departure from EXO"
+    },
+    {
+      "name": "Stonebwoy",
+      "buzz": 16,
+      "reason": "Released the single Can't Stop on Audiomack"
+    },
+    {
+      "name": "Elena Rybakina",
+      "buzz": 14,
+      "reason": "Top seed in the women's draw at the Brisbane International"
+    },
+    {
+      "name": "Vijay Antony",
+      "buzz": 12,
+      "reason": "Unveiled the first look of his film Karnan Family"
+    },
+    {
+      "name": "Santhanam (actor)",
+      "buzz": 10,
+      "reason": "His zombie comedy Love Bite continues its box-office run"
+    },
+    {
+      "name": "Femi Adebayo",
+      "buzz": 8,
+      "reason": "Celebrated his 50th birthday"
+    },
+    {
+      "name": "Odunlade Adekola",
+      "buzz": 6,
+      "reason": "Celebrated his 50th birthday"
+    },
+    {
+      "name": "Chuba Hubbard",
+      "buzz": 4,
+      "reason": "Left off the Pro Bowl roster after rushing for 1,478 yards"
+    },
+    {
+      "name": "Gary Anderson (darts player)",
+      "buzz": 2,
+      "reason": ""
     }
   ],
   "hide": []
