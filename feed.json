@@ -1,256 +1,256 @@
 {
   "version": 1,
-  "updated": "2026-12-31T23:03:23Z",
+  "updated": "2027-01-01T07:55:26Z",
   "people": [
     {
       "name": "Donald Trump",
       "buzz": 100,
-      "reason": "The White House shared a recap of the administration's 2026 actions on New Year's Eve"
+      "reason": "Hosted Javier Milei and Nayib Bukele at Mar-a-Lago for regional security talks"
     },
     {
-      "name": "Sanae Takaichi",
-      "buzz": 82,
-      "reason": ""
+      "name": "Ariana Grande",
+      "buzz": 98,
+      "reason": "Released the complete live album of her petal tour on streaming platforms"
     },
     {
-      "name": "Masato Sakai",
-      "buzz": 74,
-      "reason": "Trending on X during NHK's year-end Kōhaku Uta Gassen broadcast"
+      "name": "Joe Burrow",
+      "buzz": 97,
+      "reason": "Led the Bengals to an overtime win over the Ravens that clinched the AFC North title"
     },
     {
-      "name": "Jimin",
-      "buzz": 69,
-      "reason": "Shared a New Year photo set on Instagram"
+      "name": "V (singer)",
+      "buzz": 95,
+      "reason": "His Harper's Bazaar Korea editorial photos were widely shared by fans"
     },
     {
-      "name": "Elon Musk",
-      "buzz": 64,
-      "reason": "xAI's new Grok 5 model is trending worldwide on X"
+      "name": "Cristiano Ronaldo",
+      "buzz": 93,
+      "reason": "Al-Nassr is planning an on-pitch ceremony for when he reaches 1,000 official goals"
     },
     {
-      "name": "Javier Milei",
-      "buzz": 55,
-      "reason": "Joined Donald Trump at a Mar-a-Lago summit backing US action on Cuba"
+      "name": "Lee Zeldin",
+      "buzz": 92,
+      "reason": "Named acting US ambassador to the United Nations by President Trump"
     },
     {
-      "name": "Peter Obi",
-      "buzz": 54,
-      "reason": ""
-    },
-    {
-      "name": "Takanori Nishikawa",
-      "buzz": 53,
-      "reason": "Trending on X during NHK's year-end Kōhaku Uta Gassen broadcast"
-    },
-    {
-      "name": "Bola Tinubu",
-      "buzz": 51,
-      "reason": ""
-    },
-    {
-      "name": "Marco Rubio",
-      "buzz": 50,
-      "reason": ""
+      "name": "Ja'Marr Chase",
+      "buzz": 90,
+      "reason": "Trending after the Bengals' overtime win over the Ravens clinched the AFC North"
     },
     {
       "name": "Winter (singer)",
-      "buzz": 49,
-      "reason": "Fans are celebrating her birthday with worldwide trends on X"
+      "buzz": 89,
+      "reason": "Celebrated her 26th birthday and released a cover of a JANNABI song"
     },
     {
-      "name": "Barack Obama",
-      "buzz": 45,
-      "reason": ""
+      "name": "Anthony Hopkins",
+      "buzz": 87,
+      "reason": "Celebrated his 89th birthday"
     },
     {
-      "name": "Lionel Messi",
-      "buzz": 44,
-      "reason": ""
+      "name": "Javier Milei",
+      "buzz": 85,
+      "reason": "Met Donald Trump and Nayib Bukele at Mar-a-Lago for regional security talks"
     },
     {
-      "name": "Vladimir Putin",
-      "buzz": 43,
-      "reason": ""
+      "name": "Nayib Bukele",
+      "buzz": 84,
+      "reason": "Met Donald Trump and Javier Milei at Mar-a-Lago for regional security talks"
     },
     {
-      "name": "IShowSpeed",
-      "buzz": 42,
-      "reason": ""
+      "name": "Elon Musk",
+      "buzz": 82,
+      "reason": "Trending on X alongside discussion of Grok 5"
     },
     {
-      "name": "Jaehyun",
-      "buzz": 41,
+      "name": "Karina (South Korean singer)",
+      "buzz": 80,
+      "reason": "Co-hosted the MBC Gayo Daejejeon year-end music show"
+    },
+    {
+      "name": "Xiao Zhan",
+      "buzz": 79,
+      "reason": "Performed at Dragon TV's 2027 New Year's Eve gala"
+    },
+    {
+      "name": "Moisés Caicedo",
+      "buzz": 77,
+      "reason": "Scored twice in Chelsea's 4-0 win over Ipswich Town"
+    },
+    {
+      "name": "Florian Wirtz",
+      "buzz": 76,
+      "reason": "Scored once and assisted twice in Liverpool's 5-2 win over Aston Villa"
+    },
+    {
+      "name": "Devin Booker",
+      "buzz": 74,
+      "reason": "Scored 37 points as the Suns beat the Knicks on New Year's Eve"
+    },
+    {
+      "name": "Andy Burnham",
+      "buzz": 72,
+      "reason": "Set out his Hope for Britain plan in a New Year message"
+    },
+    {
+      "name": "Volodymyr Zelenskyy",
+      "buzz": 71,
+      "reason": "Ukraine welcomed home prisoners freed in a US-brokered exchange with Russia"
+    },
+    {
+      "name": "Luiz Inácio Lula da Silva",
+      "buzz": 69,
+      "reason": "His comments on Donald Trump during a Brazilian broadcast drew wide attention"
+    },
+    {
+      "name": "Taylor Swift",
+      "buzz": 67,
+      "reason": "Her song New Year's Day was widely shared by fans as 2027 began"
+    },
+    {
+      "name": "Lil Wayne",
+      "buzz": 66,
+      "reason": "Announced as the first Hollywood Walk of Fame star recipient of 2027"
+    },
+    {
+      "name": "Vidya Balan",
+      "buzz": 64,
+      "reason": "Celebrated her 48th birthday"
+    },
+    {
+      "name": "Hunter Schafer",
+      "buzz": 62,
+      "reason": "Celebrated her 28th birthday"
+    },
+    {
+      "name": "Rupert Lowe",
+      "buzz": 61,
+      "reason": "Topped a GB Politics online poll of favourite politicians for 2026"
+    },
+    {
+      "name": "Mark Carney",
+      "buzz": 59,
+      "reason": "Shared a New Year message reflecting on Canada's year"
+    },
+    {
+      "name": "William Ruto",
+      "buzz": 58,
+      "reason": "Delivered New Year messages from Kakamega"
+    },
+    {
+      "name": "Gadi Eisenkot",
+      "buzz": 56,
       "reason": ""
     },
     {
       "name": "Benjamin Netanyahu",
-      "buzz": 40,
+      "buzz": 54,
       "reason": ""
     },
     {
-      "name": "Karina (South Korean singer)",
-      "buzz": 39,
-      "reason": "Co-hosted MBC Gayo Daejejeon on New Year's Eve"
+      "name": "Jalen Brunson",
+      "buzz": 53,
+      "reason": "The Knicks fell to 17-17 after a New Year's Eve loss to the Suns"
     },
     {
-      "name": "Alberto Núñez Feijóo",
-      "buzz": 38,
-      "reason": "Set out a position on Cuba ahead of his investiture as Spain's prime minister"
+      "name": "Jamal Murray",
+      "buzz": 51,
+      "reason": "Scored 32 points in the Nuggets' win over the Timberwolves"
     },
     {
-      "name": "Wizkid",
-      "buzz": 37,
-      "reason": "Shared stills from his 'Feel Alright' music video on New Year's Eve"
-    },
-    {
-      "name": "Takuro Yoshida",
-      "buzz": 34,
-      "reason": "Trending on X during NHK's year-end Kōhaku Uta Gassen broadcast"
-    },
-    {
-      "name": "Koshi Inaba",
-      "buzz": 33,
-      "reason": "Trending on X during NHK's year-end Kōhaku Uta Gassen broadcast"
-    },
-    {
-      "name": "Cristiano Ronaldo",
-      "buzz": 32,
-      "reason": ""
+      "name": "Josh Allen",
+      "buzz": 49,
+      "reason": "Leads a survey of NFL executives in the MVP race"
     },
     {
       "name": "Narendra Modi",
-      "buzz": 31,
-      "reason": ""
+      "buzz": 48,
+      "reason": "Led birthday tributes to cabinet ministers on New Year's Day"
     },
     {
-      "name": "Chanmina",
-      "buzz": 29,
-      "reason": "Trending on X during NHK's year-end Kōhaku Uta Gassen broadcast"
+      "name": "Jyotiraditya Scindia",
+      "buzz": 46,
+      "reason": "Celebrated his birthday on New Year's Day"
     },
     {
-      "name": "Zohran Mamdani",
-      "buzz": 28,
-      "reason": ""
+      "name": "Pawan Kalyan",
+      "buzz": 44,
+      "reason": "Supporters highlighted his 2026 rural development record"
     },
     {
-      "name": "Taylor Swift",
-      "buzz": 27,
-      "reason": ""
+      "name": "Edwin Sifuna",
+      "buzz": 43,
+      "reason": "Building support in Western Kenya ahead of the 2027 election"
     },
     {
-      "name": "Kylian Mbappé",
-      "buzz": 25,
-      "reason": ""
+      "name": "Rigathi Gachagua",
+      "buzz": 41,
+      "reason": "Delivered a live New Year address to Kenyans"
+    },
+    {
+      "name": "Bola Tinubu",
+      "buzz": 40,
+      "reason": "His party held a rally in Taraba ahead of Nigeria's 2027 election"
     },
     {
       "name": "Atiku Abubakar",
-      "buzz": 24,
-      "reason": ""
+      "buzz": 38,
+      "reason": "Features in debate ahead of Nigeria's 2027 presidential election"
     },
     {
-      "name": "Moisés Caicedo",
+      "name": "Zhao Lusi",
+      "buzz": 36,
+      "reason": "Directing and starring in the Youku drama Farewell Letter"
+    },
+    {
+      "name": "Park Hyung-sik",
+      "buzz": 35,
+      "reason": "Shared a New Year post that fans widely celebrated"
+    },
+    {
+      "name": "Hudson Williams",
+      "buzz": 33,
+      "reason": "Photos from his Wonderland magazine cover shoot were shared by fans"
+    },
+    {
+      "name": "Bruno Fernandes",
+      "buzz": 31,
+      "reason": "Ended 2026 with 19 Premier League assists, one short of the calendar-year record"
+    },
+    {
+      "name": "Mikel Arteta",
+      "buzz": 30,
+      "reason": "Arsenal began 2027 top of the Premier League"
+    },
+    {
+      "name": "Ken Paxton",
+      "buzz": 28,
+      "reason": "Released a final record on his last day as Texas attorney general"
+    },
+    {
+      "name": "Andy Beshear",
+      "buzz": 27,
+      "reason": "Preparing for a possible 2028 presidential run"
+    },
+    {
+      "name": "Anderson Cooper",
+      "buzz": 25,
+      "reason": "Co-hosted CNN's New Year's Eve coverage"
+    },
+    {
+      "name": "Andy Cohen",
       "buzz": 23,
-      "reason": ""
+      "reason": "Co-hosted CNN's New Year's Eve coverage"
     },
     {
-      "name": "Pete Hegseth",
+      "name": "Jools Holland",
       "buzz": 22,
-      "reason": ""
-    },
-    {
-      "name": "Volodymyr Zelenskyy",
-      "buzz": 21,
-      "reason": ""
-    },
-    {
-      "name": "Victor Wembanyama",
-      "buzz": 20,
-      "reason": "Spurs' Christmas win over the Knicks set an NBA viewership record"
-    },
-    {
-      "name": "Marcus Rashford",
-      "buzz": 19,
-      "reason": "Scored inside two minutes as Manchester United beat Sunderland 2-0"
-    },
-    {
-      "name": "Ariana Grande",
-      "buzz": 18,
-      "reason": ""
-    },
-    {
-      "name": "Tetsuya Komuro",
-      "buzz": 17,
-      "reason": "Trending on X during NHK's year-end Kōhaku Uta Gassen broadcast"
-    },
-    {
-      "name": "João Pedro (footballer, born 2001)",
-      "buzz": 16,
-      "reason": "Headed in with his first touch off the bench in Chelsea's 4-0 win over Ipswich"
-    },
-    {
-      "name": "Omoyele Sowore",
-      "buzz": 15,
-      "reason": ""
-    },
-    {
-      "name": "Gavin Newsom",
-      "buzz": 14,
-      "reason": ""
-    },
-    {
-      "name": "Rahul Gandhi",
-      "buzz": 13,
-      "reason": ""
-    },
-    {
-      "name": "Lamine Yamal",
-      "buzz": 12,
-      "reason": ""
+      "reason": "Hosted his annual Hootenanny on New Year's Eve"
     },
     {
       "name": "Dua Lipa",
-      "buzz": 11,
-      "reason": ""
-    },
-    {
-      "name": "Shah Rukh Khan",
-      "buzz": 10,
-      "reason": ""
-    },
-    {
-      "name": "Asuka Saitō",
-      "buzz": 9,
-      "reason": ""
-    },
-    {
-      "name": "Kobbie Mainoo",
-      "buzz": 8,
-      "reason": ""
-    },
-    {
-      "name": "Erling Haaland",
-      "buzz": 7,
-      "reason": ""
-    },
-    {
-      "name": "Florian Wirtz",
-      "buzz": 6,
-      "reason": "Scored once and set up two in Liverpool's 5-2 comeback win at Aston Villa"
-    },
-    {
-      "name": "Thibaut Courtois",
-      "buzz": 5,
-      "reason": ""
-    },
-    {
-      "name": "Alex Ferguson",
-      "buzz": 4,
-      "reason": ""
-    },
-    {
-      "name": "Delcy Rodríguez",
-      "buzz": 3,
-      "reason": ""
+      "buzz": 20,
+      "reason": "Fans shared her 2026 highlights as New Year inspiration"
     }
   ],
   "hide": []
