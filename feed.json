@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated": "2027-01-02T01:53:59Z",
+  "updated": "2027-01-02T10:52:19Z",
   "people": [
     {
       "name": "Donald Trump",
       "buzz": 100,
-      "reason": "Described joint US and Israeli strikes on Iranian military sites as a major operation"
+      "reason": "Spoke with Qatar's emir about Iran as joint US and Israeli strikes on Iranian sites continued"
     },
     {
       "name": "Mojtaba Khamenei",
@@ -13,224 +13,234 @@
       "reason": ""
     },
     {
-      "name": "Elon Musk",
-      "buzz": 96,
-      "reason": "Announced that Grok 5 has entered beta"
-    },
-    {
       "name": "Benjamin Netanyahu",
-      "buzz": 93,
+      "buzz": 96,
       "reason": ""
     },
     {
-      "name": "Cristiano Ronaldo",
-      "buzz": 91,
-      "reason": "Captained Al Nassr in the Riyadh derby against Al Hilal"
-    },
-    {
-      "name": "Luke Littler",
-      "buzz": 89,
-      "reason": "Beat Rob Cross 5-3 to reach the PDC World Darts Championship semi-finals"
-    },
-    {
-      "name": "Dominic Calvert-Lewin",
-      "buzz": 87,
-      "reason": "Scored and assisted as Leeds United beat his former club Everton 3-1"
-    },
-    {
-      "name": "Masoud Pezeshkian",
-      "buzz": 85,
+      "name": "Elon Musk",
+      "buzz": 94,
       "reason": ""
     },
     {
       "name": "Reza Pahlavi",
-      "buzz": 83,
+      "buzz": 92,
+      "reason": "Posted a New Year message about Iran as US and Israeli strikes continued"
+    },
+    {
+      "name": "Masoud Pezeshkian",
+      "buzz": 90,
       "reason": ""
     },
     {
-      "name": "Rob Cross",
-      "buzz": 80,
-      "reason": "Lost 5-3 to Luke Littler in the World Darts Championship quarter-finals"
+      "name": "Wonwoo",
+      "buzz": 88,
+      "reason": "Completed his mandatory military service on 2 January"
     },
     {
-      "name": "Gadi Eisenkot",
+      "name": "Tucker Carlson",
+      "buzz": 86,
+      "reason": ""
+    },
+    {
+      "name": "Haruka Ayase",
+      "buzz": 84,
+      "reason": ""
+    },
+    {
+      "name": "Marco Rubio",
+      "buzz": 82,
+      "reason": ""
+    },
+    {
+      "name": "Pete Hegseth",
+      "buzz": 80,
+      "reason": ""
+    },
+    {
+      "name": "Stephen Miller",
       "buzz": 78,
       "reason": ""
     },
     {
-      "name": "David Moyes",
-      "buzz": 76,
-      "reason": "Everton lost 3-1 at Leeds United, extending their winless run to nine games"
+      "name": "Andy Burnham",
+      "buzz": 77,
+      "reason": "Set out his government's plans for 2027, starting with a £2 bus fare cap in England"
+    },
+    {
+      "name": "Paul George",
+      "buzz": 75,
+      "reason": "Led the Boston Celtics to a 14th straight win, against the Utah Jazz"
     },
     {
       "name": "Volodymyr Zelenskyy",
-      "buzz": 74,
-      "reason": "Gave a New Year's address thanking Ukraine's defenders, rescuers and medics"
+      "buzz": 73,
+      "reason": "Showed new Ukrainian ballistic missiles in his New Year's address"
     },
     {
-      "name": "Jordan Pickford",
-      "buzz": 72,
-      "reason": ""
+      "name": "Emma Raducanu",
+      "buzz": 71,
+      "reason": "Beat Diane Parry 7–5, 6–4 at the United Cup in her first match after a seven-month layoff"
     },
     {
-      "name": "Ryan Joyce",
-      "buzz": 70,
-      "reason": "Beat Alan Soutar 5-1 to reach his first World Darts Championship semi-final"
+      "name": "Mikel Arteta",
+      "buzz": 69,
+      "reason": "Arsenal host Ipswich Town while six points clear at the top of the Premier League"
     },
     {
       "name": "Ross Smith (darts player)",
       "buzz": 67,
-      "reason": "Beat Gary Anderson 5-2 in the World Darts Championship quarter-finals"
+      "reason": "Reached the semi-finals of the PDC World Darts Championship"
     },
     {
-      "name": "Gunner Stockton",
+      "name": "Ryan Joyce",
       "buzz": 65,
-      "reason": "Georgia beat BYU in the College Football Playoff quarter-final at the Peach Bowl"
+      "reason": "Reached the semi-finals of the PDC World Darts Championship"
     },
     {
-      "name": "Daniel Farke",
+      "name": "Taylor Swift",
       "buzz": 63,
-      "reason": "Signed a new contract with Leeds United until 2029"
+      "reason": "The Fate of Ophelia topped a 2026 global year-end singles chart"
     },
     {
-      "name": "Jack Grealish",
+      "name": "Kiefer Sutherland",
       "buzz": 61,
       "reason": ""
     },
     {
-      "name": "Mohsen Rezaei",
+      "name": "Mark Carney",
       "buzz": 59,
-      "reason": "Warned of an unprecedented response to any new attack on Iran"
+      "reason": "Marked the 160th anniversary of Canadian Confederation in a New Year message"
     },
     {
-      "name": "Diljit Dosanjh",
-      "buzz": 56,
-      "reason": "His song G.O.A.T. featured during London's New Year fireworks"
+      "name": "Stefanos Tsitsipas",
+      "buzz": 57,
+      "reason": "Forced a deciding match against the Czech Republic in a United Cup tie in Sydney"
     },
     {
-      "name": "Robert Eggers",
-      "buzz": 54,
-      "reason": "His film Werwulf has opened in cinemas"
+      "name": "Holger Rune",
+      "buzz": 55,
+      "reason": "Beat world No. 7 Flavio Cobolli as Denmark swept Italy at the United Cup"
+    },
+    {
+      "name": "Coco Gauff",
+      "buzz": 53,
+      "reason": "Won her opening singles match as the 2027 United Cup began"
+    },
+    {
+      "name": "Moisés Caicedo",
+      "buzz": 51,
+      "reason": "Won the Premier League Player of the Matchweek vote after scoring twice for Chelsea"
     },
     {
       "name": "Rupert Lowe",
-      "buzz": 52,
+      "buzz": 49,
+      "reason": "Received an endorsement from John Cleese for his party Restore Britain"
+    },
+    {
+      "name": "John Cleese",
+      "buzz": 47,
+      "reason": "Endorsed Rupert Lowe's party Restore Britain"
+    },
+    {
+      "name": "Luiz Inácio Lula da Silva",
+      "buzz": 45,
       "reason": ""
     },
     {
-      "name": "Willem Dafoe",
-      "buzz": 50,
-      "reason": "Stars in Robert Eggers' Werwulf, now in cinemas"
-    },
-    {
-      "name": "Louis Tomlinson",
-      "buzz": 48,
-      "reason": ""
-    },
-    {
-      "name": "XQc",
-      "buzz": 46,
-      "reason": "Drew around 700,000 viewers for a New Year's stream"
-    },
-    {
-      "name": "Shai Gilgeous-Alexander",
+      "name": "Jaylen Brown",
       "buzz": 43,
-      "reason": "Scored 40 points in the Thunder's win over the Bucks"
+      "reason": ""
     },
     {
-      "name": "Alia Bhatt",
+      "name": "Robert Downey Jr.",
       "buzz": 41,
-      "reason": "Features in the new teaser song for Love & War"
+      "reason": ""
+    },
+    {
+      "name": "RM (musician)",
+      "buzz": 39,
+      "reason": "Hosted a New Year's live stream for BTS fans on Weverse"
+    },
+    {
+      "name": "Tamim bin Hamad Al Thani",
+      "buzz": 37,
+      "reason": "Urged de-escalation in a call with Donald Trump about Iran"
+    },
+    {
+      "name": "Lil Wayne",
+      "buzz": 35,
+      "reason": ""
+    },
+    {
+      "name": "Joe Burrow",
+      "buzz": 33,
+      "reason": "Named among the leading contenders in the NFL MVP race"
+    },
+    {
+      "name": "Josh Allen",
+      "buzz": 31,
+      "reason": "Named among the leading contenders in the NFL MVP race"
     },
     {
       "name": "Taemin",
-      "buzz": 39,
-      "reason": "Named by Forbes among the top K-pop albums of 2026"
-    },
-    {
-      "name": "Ranveer Singh",
-      "buzz": 37,
-      "reason": ""
-    },
-    {
-      "name": "Park Hyung-sik",
-      "buzz": 35,
-      "reason": "Marked the New Year with a post featuring a Jung Kook song"
-    },
-    {
-      "name": "Vidya Balan",
-      "buzz": 32,
-      "reason": "Marked her 48th birthday with tributes from fans and production houses"
-    },
-    {
-      "name": "Asake",
       "buzz": 30,
-      "reason": ""
+      "reason": "Forbes named Phase 1: Soft Violence the top K-pop solo album of 2026"
     },
     {
-      "name": "Kirk Ferentz",
+      "name": "Vernon (rapper)",
       "buzz": 28,
-      "reason": "Iowa lost to Notre Dame in the College Football Playoff quarter-final at the Cotton Bowl"
+      "reason": "V8, his SEVENTEEN sub-unit album with The 8, topped a Forbes list of 2026 K-pop albums"
     },
     {
-      "name": "Kalani Sitake",
+      "name": "Kyle Fletcher",
       "buzz": 26,
-      "reason": "BYU lost to Georgia in the College Football Playoff quarter-final at the Peach Bowl"
+      "reason": "Won the AEW TNT Championship at New Year's Smash"
     },
     {
-      "name": "Scott Parker",
+      "name": "Damian Priest",
       "buzz": 24,
-      "reason": "West Ham beat Bristol City 2-1 with a late winner"
+      "reason": "Retained the WWE United States Championship against Rey Fénix on SmackDown"
     },
     {
-      "name": "James Tarkowski",
+      "name": "Daniel Farke",
       "buzz": 22,
+      "reason": "Signed a new contract as Leeds United manager until 2029"
+    },
+    {
+      "name": "Virat Kohli",
+      "buzz": 20,
       "reason": ""
     },
     {
-      "name": "Jensen Huang",
-      "buzz": 19,
+      "name": "Gianni Infantino",
+      "buzz": 18,
       "reason": ""
     },
     {
-      "name": "Kieran Trippier",
-      "buzz": 17,
+      "name": "Travis Head",
+      "buzz": 16,
       "reason": ""
     },
     {
-      "name": "Gary Anderson (darts player)",
-      "buzz": 15,
-      "reason": "Lost 5-2 to Ross Smith in the World Darts Championship quarter-finals"
-    },
-    {
-      "name": "Masih Alinejad",
-      "buzz": 13,
+      "name": "Oscar Piastri",
+      "buzz": 14,
       "reason": ""
     },
     {
-      "name": "Nawaf Salam",
-      "buzz": 11,
-      "reason": "Urged unity in southern Lebanon amid regional tensions"
+      "name": "Aaron Glenn",
+      "buzz": 12,
+      "reason": "Led the New York Jets to a 34–0 win over the New England Patriots"
     },
     {
-      "name": "Tony Evers",
-      "buzz": 9,
+      "name": "Hasan Piker",
+      "buzz": 10,
       "reason": ""
     },
     {
-      "name": "Josh Hart",
-      "buzz": 6,
-      "reason": ""
-    },
-    {
-      "name": "Tyronn Lue",
-      "buzz": 4,
-      "reason": ""
-    },
-    {
-      "name": "Alperen Şengün",
-      "buzz": 2,
-      "reason": ""
+      "name": "Alexandra Eala",
+      "buzz": 8,
+      "reason": "Opens her 2027 season as third seed at the ASB Classic in Auckland"
     }
   ],
   "hide": []
