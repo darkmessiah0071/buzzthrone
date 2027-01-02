@@ -1,249 +1,234 @@
 {
   "version": 1,
-  "updated": "2027-01-01T17:00:09Z",
+  "updated": "2027-01-02T01:53:59Z",
   "people": [
     {
       "name": "Donald Trump",
       "buzz": 100,
-      "reason": "Delivered a New Year's address and raised tariffs on Canadian vehicles to 35 percent"
+      "reason": "Described joint US and Israeli strikes on Iranian military sites as a major operation"
     },
     {
-      "name": "Cristiano Ronaldo",
-      "buzz": 97,
-      "reason": "Scored twice as Al Nassr beat Al Hilal 2-0 in the Riyadh derby, moving closer to 1,000 career goals"
-    },
-    {
-      "name": "Joe Burrow",
-      "buzz": 94,
-      "reason": "Led the Bengals to a 37-30 overtime win over the Ravens to clinch the AFC North"
+      "name": "Mojtaba Khamenei",
+      "buzz": 98,
+      "reason": ""
     },
     {
       "name": "Elon Musk",
-      "buzz": 92,
-      "reason": "Shared his outlook for 2027 as Grok 5 trended worldwide"
+      "buzz": 96,
+      "reason": "Announced that Grok 5 has entered beta"
     },
     {
-      "name": "RM (musician)",
-      "buzz": 90,
+      "name": "Benjamin Netanyahu",
+      "buzz": 93,
       "reason": ""
     },
     {
-      "name": "V (singer)",
-      "buzz": 88,
+      "name": "Cristiano Ronaldo",
+      "buzz": 91,
+      "reason": "Captained Al Nassr in the Riyadh derby against Al Hilal"
+    },
+    {
+      "name": "Luke Littler",
+      "buzz": 89,
+      "reason": "Beat Rob Cross 5-3 to reach the PDC World Darts Championship semi-finals"
+    },
+    {
+      "name": "Dominic Calvert-Lewin",
+      "buzz": 87,
+      "reason": "Scored and assisted as Leeds United beat his former club Everton 3-1"
+    },
+    {
+      "name": "Masoud Pezeshkian",
+      "buzz": 85,
       "reason": ""
     },
     {
-      "name": "Volodymyr Zelenskyy",
-      "buzz": 86,
-      "reason": "Gave a New Year's address thanking Ukraine's defenders, rescuers and medics"
-    },
-    {
-      "name": "Wonwoo",
-      "buzz": 84,
+      "name": "Reza Pahlavi",
+      "buzz": 83,
       "reason": ""
     },
     {
-      "name": "Erling Haaland",
-      "buzz": 82,
-      "reason": "Finished 2026 as the Premier League's top scorer of the calendar year with 24 goals"
-    },
-    {
-      "name": "Moisés Caicedo",
+      "name": "Rob Cross",
       "buzz": 80,
-      "reason": "Scored twice in Chelsea's 4-0 win over Ipswich Town"
+      "reason": "Lost 5-3 to Luke Littler in the World Darts Championship quarter-finals"
     },
     {
-      "name": "Bukayo Saka",
+      "name": "Gadi Eisenkot",
       "buzz": 78,
       "reason": ""
     },
     {
-      "name": "Jannik Sinner",
+      "name": "David Moyes",
       "buzz": 76,
-      "reason": ""
+      "reason": "Everton lost 3-1 at Leeds United, extending their winless run to nine games"
     },
     {
-      "name": "Carlos Alcaraz",
+      "name": "Volodymyr Zelenskyy",
       "buzz": 74,
-      "reason": "Awarded a gold medal by Spain's Consejo Superior de Deportes"
+      "reason": "Gave a New Year's address thanking Ukraine's defenders, rescuers and medics"
     },
     {
-      "name": "Nigel Farage",
+      "name": "Jordan Pickford",
       "buzz": 72,
-      "reason": "Set out Reform UK's outlook for 2027 in a New Year message"
+      "reason": ""
     },
     {
-      "name": "Rupert Lowe",
+      "name": "Ryan Joyce",
       "buzz": 70,
-      "reason": "Outlined Restore Britain's priorities for 2027 in a New Year post"
+      "reason": "Beat Alan Soutar 5-1 to reach his first World Darts Championship semi-final"
     },
     {
-      "name": "Vidya Balan",
-      "buzz": 68,
-      "reason": "Marked her 48th birthday with tributes from fans and production houses"
+      "name": "Ross Smith (darts player)",
+      "buzz": 67,
+      "reason": "Beat Gary Anderson 5-2 in the World Darts Championship quarter-finals"
     },
     {
-      "name": "Park Hyung-sik",
-      "buzz": 66,
-      "reason": "Marked the New Year with a post featuring a Jung Kook song"
+      "name": "Gunner Stockton",
+      "buzz": 65,
+      "reason": "Georgia beat BYU in the College Football Playoff quarter-final at the Peach Bowl"
     },
     {
-      "name": "Jisoo",
-      "buzz": 64,
-      "reason": "Shared New Year messages with fans on social media"
+      "name": "Daniel Farke",
+      "buzz": 63,
+      "reason": "Signed a new contract with Leeds United until 2029"
     },
     {
-      "name": "Xabi Alonso",
-      "buzz": 62,
-      "reason": "Chelsea enter the January transfer window seventh in the Premier League under his management"
+      "name": "Jack Grealish",
+      "buzz": 61,
+      "reason": ""
     },
     {
-      "name": "Mikel Arteta",
-      "buzz": 60,
-      "reason": "Arsenal start 2027 top of the Premier League as the January transfer window opens"
+      "name": "Mohsen Rezaei",
+      "buzz": 59,
+      "reason": "Warned of an unprecedented response to any new attack on Iran"
     },
     {
-      "name": "Josh Allen",
-      "buzz": 58,
-      "reason": "The Bills enter 2027 at 13-2, top of the AFC East"
-    },
-    {
-      "name": "Hannah Hidalgo",
+      "name": "Diljit Dosanjh",
       "buzz": 56,
-      "reason": "Scored 33 points in Notre Dame's comeback win over Cal"
-    },
-    {
-      "name": "Luka Dončić",
-      "buzz": 54,
-      "reason": "Posted 36 points and 11 assists as the Lakers beat the Pelicans 116-111"
-    },
-    {
-      "name": "Austin Reaves",
-      "buzz": 52,
-      "reason": "Scored 33 points in the Lakers' win over the Pelicans"
-    },
-    {
-      "name": "Shai Gilgeous-Alexander",
-      "buzz": 50,
-      "reason": "Scored 40 points in the Thunder's 116-104 win over the Bucks"
-    },
-    {
-      "name": "Anthony Davis",
-      "buzz": 48,
-      "reason": "Traded to the Warriors in a deal that sent Draymond Green to the Wizards"
-    },
-    {
-      "name": "Draymond Green",
-      "buzz": 46,
-      "reason": "Traded by the Warriors to the Wizards in a deal for Anthony Davis"
-    },
-    {
-      "name": "William Ruto",
-      "buzz": 44,
-      "reason": "Challenged the opposition on its agenda ahead of Kenya's 2027 election"
-    },
-    {
-      "name": "Edwin Sifuna",
-      "buzz": 42,
-      "reason": ""
-    },
-    {
-      "name": "Bola Tinubu",
-      "buzz": 40,
-      "reason": "Nigeria prepares for its presidential election on 16 January"
-    },
-    {
-      "name": "Stephen Miller",
-      "buzz": 38,
-      "reason": "Announced NSPM-7 as a White House priority for 2027"
-    },
-    {
-      "name": "Sanae Takaichi",
-      "buzz": 36,
-      "reason": ""
-    },
-    {
-      "name": "Miguel Díaz-Canel",
-      "buzz": 34,
-      "reason": "Marked the 68th anniversary of the Cuban Revolution"
-    },
-    {
-      "name": "Pope Leo XIV",
-      "buzz": 32,
-      "reason": "Gave his first Angelus address of 2027"
+      "reason": "His song G.O.A.T. featured during London's New Year fireworks"
     },
     {
       "name": "Robert Eggers",
-      "buzz": 30,
-      "reason": "His film Werwulf has been banned in India over its graphic content"
+      "buzz": 54,
+      "reason": "His film Werwulf has opened in cinemas"
     },
     {
-      "name": "Ranveer Singh",
-      "buzz": 28,
+      "name": "Rupert Lowe",
+      "buzz": 52,
       "reason": ""
     },
     {
-      "name": "Jun (Chinese entertainer)",
-      "buzz": 26,
-      "reason": "Performed a duet with Hou Minghao on the music show Crush of Music"
+      "name": "Willem Dafoe",
+      "buzz": 50,
+      "reason": "Stars in Robert Eggers' Werwulf, now in cinemas"
     },
     {
-      "name": "Hou Minghao",
-      "buzz": 24,
-      "reason": "Performed a duet with Wen Junhui on the music show Crush of Music"
+      "name": "Louis Tomlinson",
+      "buzz": 48,
+      "reason": ""
     },
     {
-      "name": "Liu Yuning",
-      "buzz": 22,
-      "reason": "Performed at Jiangsu TV's New Year's Eve gala"
+      "name": "XQc",
+      "buzz": 46,
+      "reason": "Drew around 700,000 viewers for a New Year's stream"
+    },
+    {
+      "name": "Shai Gilgeous-Alexander",
+      "buzz": 43,
+      "reason": "Scored 40 points in the Thunder's win over the Bucks"
+    },
+    {
+      "name": "Alia Bhatt",
+      "buzz": 41,
+      "reason": "Features in the new teaser song for Love & War"
     },
     {
       "name": "Taemin",
-      "buzz": 20,
+      "buzz": 39,
       "reason": "Named by Forbes among the top K-pop albums of 2026"
     },
     {
-      "name": "Baekhyun",
-      "buzz": 18,
-      "reason": "SM Entertainment announced his departure from EXO"
+      "name": "Ranveer Singh",
+      "buzz": 37,
+      "reason": ""
     },
     {
-      "name": "Stonebwoy",
-      "buzz": 16,
-      "reason": "Released the single Can't Stop on Audiomack"
+      "name": "Park Hyung-sik",
+      "buzz": 35,
+      "reason": "Marked the New Year with a post featuring a Jung Kook song"
     },
     {
-      "name": "Elena Rybakina",
-      "buzz": 14,
-      "reason": "Top seed in the women's draw at the Brisbane International"
+      "name": "Vidya Balan",
+      "buzz": 32,
+      "reason": "Marked her 48th birthday with tributes from fans and production houses"
     },
     {
-      "name": "Vijay Antony",
-      "buzz": 12,
-      "reason": "Unveiled the first look of his film Karnan Family"
+      "name": "Asake",
+      "buzz": 30,
+      "reason": ""
     },
     {
-      "name": "Santhanam (actor)",
-      "buzz": 10,
-      "reason": "His zombie comedy Love Bite continues its box-office run"
+      "name": "Kirk Ferentz",
+      "buzz": 28,
+      "reason": "Iowa lost to Notre Dame in the College Football Playoff quarter-final at the Cotton Bowl"
     },
     {
-      "name": "Femi Adebayo",
-      "buzz": 8,
-      "reason": "Celebrated his 50th birthday"
+      "name": "Kalani Sitake",
+      "buzz": 26,
+      "reason": "BYU lost to Georgia in the College Football Playoff quarter-final at the Peach Bowl"
     },
     {
-      "name": "Odunlade Adekola",
-      "buzz": 6,
-      "reason": "Celebrated his 50th birthday"
+      "name": "Scott Parker",
+      "buzz": 24,
+      "reason": "West Ham beat Bristol City 2-1 with a late winner"
     },
     {
-      "name": "Chuba Hubbard",
-      "buzz": 4,
-      "reason": "Left off the Pro Bowl roster after rushing for 1,478 yards"
+      "name": "James Tarkowski",
+      "buzz": 22,
+      "reason": ""
+    },
+    {
+      "name": "Jensen Huang",
+      "buzz": 19,
+      "reason": ""
+    },
+    {
+      "name": "Kieran Trippier",
+      "buzz": 17,
+      "reason": ""
     },
     {
       "name": "Gary Anderson (darts player)",
+      "buzz": 15,
+      "reason": "Lost 5-2 to Ross Smith in the World Darts Championship quarter-finals"
+    },
+    {
+      "name": "Masih Alinejad",
+      "buzz": 13,
+      "reason": ""
+    },
+    {
+      "name": "Nawaf Salam",
+      "buzz": 11,
+      "reason": "Urged unity in southern Lebanon amid regional tensions"
+    },
+    {
+      "name": "Tony Evers",
+      "buzz": 9,
+      "reason": ""
+    },
+    {
+      "name": "Josh Hart",
+      "buzz": 6,
+      "reason": ""
+    },
+    {
+      "name": "Tyronn Lue",
+      "buzz": 4,
+      "reason": ""
+    },
+    {
+      "name": "Alperen Şengün",
       "buzz": 2,
       "reason": ""
     }
